@@ -1,4 +1,4 @@
-// Lune & Foret — checkout links.
+// Digitix — checkout links.
 // Replace the empty strings with the real Whop / FedaPay URLs before launching.
 // Examples:
 // international: "https://whop.com/checkout/plan_xxxxxxx"
@@ -28,7 +28,7 @@ const PRODUCT_NAMES = {
   "moon-mountain": "Moon & Mountain",
   "violet-nebula": "Violet Nebula",
   "wet-forest": "Wet Forest",
-  "calm-wall-collection": "The Calm Wall Collection",
+  "calm-wall-collection": "The Calm Wall",
 };
 
 function buy(key, region) {
