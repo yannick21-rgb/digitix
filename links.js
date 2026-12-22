@@ -5,7 +5,7 @@
 // local:         "https://pay.fedapay.com/..." or a Yaburu.shop product link
 const LINKS = {
   "moon-mountain": {
-    international: "",
+    international: "https://whop.com/checkout/plan_5vbMsc7nlyasm",
     local: "",
   },
   "violet-nebula": {
