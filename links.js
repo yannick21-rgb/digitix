@@ -1,4 +1,4 @@
-// Digitix — checkout links.
+// Digitixx — checkout links.
 // Replace the empty strings with the real Whop / FedaPay URLs before launching.
 // Examples:
 // international: "https://whop.com/checkout/plan_xxxxxxx"
