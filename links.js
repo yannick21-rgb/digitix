@@ -6,41 +6,47 @@
 const LINKS = {
   "moon-mountain": {
     international: "https://whop.com/checkout/plan_5vbMsc7nlyasm",
-    local: "",
+    local: ""
   },
   "violet-nebula": {
     international: "",
-    local: "",
+    local: ""
   },
   "wet-forest": {
     international: "",
-    local: "",
+    local: ""
   },
   "calm-wall-collection": {
     international: "",
-    local: "",
-  },
+    local: ""
+  }
 };
 
 const CONTACT_EMAIL = "yannickhoundonou11@gmail.com";
 
-const PRODUCT_NAMES = {
-  "moon-mountain": "Moon & Mountain",
-  "violet-nebula": "Violet Nebula",
-  "wet-forest": "Wet Forest",
-  "calm-wall-collection": "The Calm Wall",
-};
+function currentT() {
+  const lang = document.documentElement.lang || "en";
+  return (window.I18N && window.I18N[lang]) || window.I18N.en;
+}
 
 function buy(key, region) {
+  const t = currentT();
   const url = LINKS[key] && LINKS[key][region];
   if (!url) {
-    const name = PRODUCT_NAMES[key] || key;
-    const regionLabel = region === "international" ? "international (US/Europe)" : "Bénin / Afrique de l'Ouest";
-    const subject = encodeURIComponent(`Commande ${name} — ${regionLabel}`);
-    const body = encodeURIComponent(
-      `Bonjour,\n\nJe souhaite acquérir : ${name}\nZone : ${regionLabel}\n\nMerci de me confirmer le paiement et le lien de téléchargement.\n\n`
-    );
-    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+    const product = (t.products && t.products[key]) || { name: key };
+    const regionLabel = region === "international" ? t.region.international : t.region.local;
+    const subject = t.mail.subject.replace("{name}", product.name).replace("{region}", regionLabel);
+    const body = [
+      t.mail.greeting,
+      "",
+      t.mail.line1.replace("{name}", product.name),
+      t.mail.line2.replace("{region}", regionLabel),
+      "",
+      t.mail.line3,
+      ""
+    ].join("\n");
+    window.location.href =
+      "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     return;
   }
   window.open(url, "_blank", "noopener");

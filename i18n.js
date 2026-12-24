@@ -1,0 +1,560 @@
+/* Digitixx — single content source for the whole site.
+   Every user-facing string lives here, per language. app.js renders the page
+   from this object, so switching language updates everything at once.
+   To change a description: edit it in this file, in every language. */
+window.I18N = {
+  en: {
+    meta: {
+      title: "Digitixx — Minimalist digital wall art",
+      description: "Three collections of minimalist wall art prints — moon, nebula and forest — with four prints in each. 300 dpi PDFs and JPGs, US sizes and A4/A3. Instant digital download.",
+      ogTitle: "Digitixx — Minimalist digital wall art",
+      ogDescription: "Three collections, four prints each: a pastel moon, a violet nebula and a quiet forest. 300 dpi, US and A-series, instant download."
+    },
+    banner: "Three collections are live — four prints in each. The Calm Wall bundle has all twelve.",
+    brandTagline: "Digital wall art",
+    nav: { collections: "Collections", sizes: "Sizes", how: "How it works" },
+    hero: {
+      eyebrow: "Digital prints · 4 per collection · 300 dpi",
+      title: "Wall art that makes a room slower.",
+      lead: "Three collections — a moon, a nebula and a forest — with four prints in each. Made for bedrooms, offices and living rooms. Download, print, frame.",
+      shop: "Shop the collections",
+      sizes: "See sizes",
+      note: "Instant digital download. Personal use only. No physical item is shipped.",
+      imageAlt: "Twelve minimalist prints hanging together on a wall",
+      imageNote: "The Calm Wall: 3 collections, 12 prints."
+    },
+    collections: {
+      eyebrow: "Collections",
+      title: "Three collections",
+      intro: "Four prints in each. Pick one collection or all twelve in the bundle. Every file is 300 dpi, with no text, signature or frame."
+    },
+    products: {
+      "moon-mountain": {
+        name: "Moon & Mountain",
+        description: "Four quiet moon-and-mountain prints: the original minimal peak, a full moon, a crescent over a lake and a dusk ridge. For a bedroom or reading nook.",
+        alts: ["Moon and mountain print 1", "Full moon print", "Crescent moon over a lake", "Dusk mountain ridge"],
+        price: { eur: "8,99 €", xof: "5 500 XOF" },
+        count: "4 prints",
+        buyInternational: "Buy international",
+        buyLocal: "Benin / AOF"
+      },
+      "violet-nebula": {
+        name: "Violet Nebula",
+        description: "Four cosmic prints: a swirling nebula, a ringed planet, a spiral galaxy and the original star field. A small piece of cosmos for a living room or office.",
+        alts: ["Violet nebula print 1", "Swirling nebula", "Ringed planet", "Spiral galaxy"],
+        price: { eur: "6,99 €", xof: "4 500 XOF" },
+        count: "4 prints",
+        buyInternational: "Buy international",
+        buyLocal: "Benin / AOF"
+      },
+      "wet-forest": {
+        name: "Wet Forest",
+        description: "Four wet-forest scenes: misty pines, a river through the trees, moss and ferns, and the original humid landscape. Quiet, moody, gallery quality.",
+        alts: ["Wet forest print 1", "Misty pines", "River through the forest", "Moss and ferns"],
+        price: { eur: "14,99 €", xof: "9 000 XOF" },
+        count: "4 prints",
+        buyInternational: "Buy international",
+        buyLocal: "Benin / AOF"
+      },
+      "calm-wall-collection": {
+        name: "The Calm Wall",
+        description: "All twelve prints: Moon & Mountain (4), Violet Nebula (4) and Wet Forest (4). One wall, three moods, a whole room.",
+        alts: ["Twelve prints from the three collections shown together"],
+        price: { eur: "24,99 €", xof: "15 000 XOF" },
+        badge: "Best value",
+        count: "12 prints",
+        save: "Save vs. singles",
+        buyBundle: "Buy the bundle",
+        buyLocal: "Benin / AOF"
+      }
+    },
+    sizes: {
+      eyebrow: "Sizes & files",
+      title: "Every print, five sizes.",
+      intro: "Each of the four prints in a collection includes PDFs for 8x10, 11x14, 16x20, A4 and A3 at 300 dpi, plus a JPG for digital use. The art keeps a 4:5 proportion; A4/A3 PDFs include white margins.",
+      th: { size: "Size", use: "Use case", aspect: "Aspect" },
+      rows: [
+        ["8x10 in", "Small prints, desks, galleries", "4:5"],
+        ["11x14 in", "Standard framed prints", "~8:11"],
+        ["16x20 in", "Large walls, sofas, beds", "4:5"],
+        ["A4", "Europe / A-series frames", "1:1.414"],
+        ["A3", "Large Europe / A-series frames", "1:1.414"]
+      ],
+      note: "Print at 100% / actual size. Do not use “fit to page” if you need the exact printed size; check your printer margins."
+    },
+    how: {
+      eyebrow: "How it works",
+      title: "How it works",
+      intro: "Digital download. No shipping, no inventory.",
+      steps: [
+        { title: "Choose a collection", text: "Pick one collection of four prints or the twelve-print bundle. Choose US or A-series sizes inside the files." },
+        { title: "Pay", text: "International: card / PayPal through Whop. Benin / AOF: mobile money or card through FedaPay." },
+        { title: "Download", text: "International checkout: instant access. Local checkout: we send the download link by email or WhatsApp within a few hours (usually minutes)." }
+      ],
+      noteTitle: "What’s included:",
+      note: "Each print comes as PDF 8x10, 11x14, 16x20, A4 and A3 at 300 dpi, plus a JPG 3000x3750. A collection has four prints; the bundle has twelve. Personal, non-commercial use only. Files are not resalable or redistributable."
+    },
+    footer: {
+      tagline: "Digital wall art. © 2026. All rights reserved.",
+      collections: "Collections",
+      sizes: "Sizes",
+      license: "Personal use license.",
+      contact: "Contact:"
+    },
+    region: {
+      international: "international (US/Europe)",
+      local: "Benin / West Africa"
+    },
+    mail: {
+      subject: "Order {name} — {region}",
+      greeting: "Hello,",
+      line1: "I would like to purchase: {name}",
+      line2: "Region: {region}",
+      line3: "Please confirm payment and the download link."
+    }
+  },
+
+  fr: {
+    meta: {
+      title: "Digitixx — Art mural numérique minimaliste",
+      description: "Trois collections d’affiches murales minimalistes — lune, nébuleuse et forêt — avec quatre impressions par collection. PDFs 300 dpi et JPG, tailles US et A4/A3. Téléchargement immédiat.",
+      ogTitle: "Digitixx — Art mural numérique minimaliste",
+      ogDescription: "Trois collections, quatre impressions chacune : une lune pastel, une nébuleuse violette et une forêt tranquille. 300 dpi, tailles US et A, téléchargement immédiat."
+    },
+    banner: "Trois collections en ligne — quatre impressions chacune. Le bundle Le Mur Calme contient les douze.",
+    brandTagline: "Art mural numérique",
+    nav: { collections: "Collections", sizes: "Tailles", how: "Comment ça marche" },
+    hero: {
+      eyebrow: "Impressions numériques · 4 par collection · 300 dpi",
+      title: "Des affiches qui rendent une pièce plus calme.",
+      lead: "Trois collections — une lune, une nébuleuse et une forêt — avec quatre impressions chacune. Pour les chambres, les bureaux et les séjours. Téléchargez, imprimez, encadrez.",
+      shop: "Voir les collections",
+      sizes: "Voir les tailles",
+      note: "Téléchargement immédiat. Usage personnel uniquement. Aucun objet physique n’est expédié.",
+      imageAlt: "Douze impressions minimalistes accrochées ensemble",
+      imageNote: "Le Mur Calme : 3 collections, 12 impressions."
+    },
+    collections: {
+      eyebrow: "Collections",
+      title: "Trois collections",
+      intro: "Quatre impressions par collection. Choisissez une collection ou les douze dans le bundle. Tous les fichiers sont en 300 dpi, sans texte, signature ni cadre."
+    },
+    products: {
+      "moon-mountain": {
+        name: "Lune sur la Montagne",
+        description: "Quatre affiches tranquilles lune et montagne : le sommet minimaliste d’origine, une pleine lune, un croissant sur un lac et une cime au crépuscule. Pour une chambre ou un coin lecture.",
+        alts: ["Affiche lune et montagne 1", "Pleine lune", "Croissant de lune sur un lac", "Cime au crépuscule"],
+        price: { eur: "8,99 €", xof: "5 500 XOF" },
+        count: "4 impressions",
+        buyInternational: "Acheter international",
+        buyLocal: "Bénin / AOF"
+      },
+      "violet-nebula": {
+        name: "Nebuleuse Violette",
+        description: "Quatre impressions cosmiques : une nébuleuse en tourbillon, une planète avec anneaux, une galaxie en spirale et le champ d’étoiles d’origine. Un petit morceau de cosmos pour le salon ou le bureau.",
+        alts: ["Affiche nébuleuse violette 1", "Nébuleuse en tourbillon", "Planète avec anneaux", "Galaxie en spirale"],
+        price: { eur: "6,99 €", xof: "4 500 XOF" },
+        count: "4 impressions",
+        buyInternational: "Acheter international",
+        buyLocal: "Bénin / AOF"
+      },
+      "wet-forest": {
+        name: "Forêt Humide",
+        description: "Quatre scènes de forêt humide : pinés en brouillard, une rivière à travers les arbres, mousse et fougères, et le paysage humide d’origine. Tranquille, mélancolique, qualité galerie.",
+        alts: ["Affiche forêt humide 1", "Pinés en brouillard", "Rivière à travers la forêt", "Mousse et fougères"],
+        price: { eur: "14,99 €", xof: "9 000 XOF" },
+        count: "4 impressions",
+        buyInternational: "Acheter international",
+        buyLocal: "Bénin / AOF"
+      },
+      "calm-wall-collection": {
+        name: "Le Mur Calme",
+        description: "Les douze impressions : Lune sur la Montagne (4), Nebuleuse Violette (4) et Forêt Humide (4). Un mur, trois ambiances, une pièce entière.",
+        alts: ["Les douze impressions des trois collections accrochées ensemble"],
+        price: { eur: "24,99 €", xof: "15 000 XOF" },
+        badge: "La meilleure valeur",
+        count: "12 impressions",
+        save: "Économie vs. unités",
+        buyBundle: "Acheter le bundle",
+        buyLocal: "Bénin / AOF"
+      }
+    },
+    sizes: {
+      eyebrow: "Tailles & fichiers",
+      title: "Chaque impression, cinq tailles.",
+      intro: "Chacune des quatre impressions d’une collection inclut des PDF 8x10, 11x14, 16x20, A4 et A3 en 300 dpi, plus un JPG pour un usage numérique. L’image garde un ratio 4:5 ; les PDF A4/A3 incluent des marges blanches.",
+      th: { size: "Taille", use: "Usage", aspect: "Ratio" },
+      rows: [
+        ["8x10 po", "Petites impressions, bureaux, galeries", "4:5"],
+        ["11x14 po", "Impressions encadrées standard", "~8:11"],
+        ["16x20 po", "Grands murs, canapés, lits", "4:5"],
+        ["A4", "Cadres Europe / série A", "1:1.414"],
+        ["A3", "Grands cadres Europe / série A", "1:1.414"]
+      ],
+      note: "Imprimez à 100 % / taille réelle. N’utilisez pas « ajuster à la page » si vous voulez la taille exacte ; vérifiez les marges de votre imprimante."
+    },
+    how: {
+      eyebrow: "Comment ça marche",
+      title: "Comment ça marche",
+      intro: "Téléchargement numérique. Aucune livraison, aucun stock.",
+      steps: [
+        { title: "Choisissez une collection", text: "Une collection de quatre impressions ou le bundle de douze. Choisissez les tailles US ou A dans les fichiers." },
+        { title: "Payez", text: "International : carte / PayPal via Whop. Bénin / AOF : mobile money ou carte via FedaPay." },
+        { title: "Téléchargez", text: "Paiement international : accès immédiat. Paiement local : nous envoyons le lien par email ou WhatsApp dans les heures qui suivent (souvent en minutes)." }
+      ],
+      noteTitle: "Ce qui est inclus :",
+      note: "Chaque impression est fournie en PDF 8x10, 11x14, 16x20, A4 et A3 en 300 dpi, plus un JPG 3000x3750. Une collection contient quatre impressions ; le bundle, douze. Usage personnel et non commercial uniquement. Les fichiers ne peuvent ni être revendus ni être redistribués."
+    },
+    footer: {
+      tagline: "Art mural numérique. © 2026. Tous droits réservés.",
+      collections: "Collections",
+      sizes: "Tailles",
+      license: "Licence d’usage personnel.",
+      contact: "Contact :"
+    },
+    region: {
+      international: "international (UE/États-Unis)",
+      local: "Bénin / Afrique de l’Ouest"
+    },
+    mail: {
+      subject: "Commande {name} — {region}",
+      greeting: "Bonjour,",
+      line1: "Je souhaite acquérir : {name}",
+      line2: "Zone : {region}",
+      line3: "Merci de me confirmer le paiement et le lien de téléchargement."
+    }
+  },
+
+  es: {
+    meta: {
+      title: "Digitixx — Arte mural digital minimalista",
+      description: "Tres colecciones de estampas murales minimalistas — luna, nebulosa y bosque — con cuatro estampas cada una. PDF 300 dpi y JPG, tamaños US y A4/A3. Descarga inmediata.",
+      ogTitle: "Digitixx — Arte mural digital minimalista",
+      ogDescription: "Tres colecciones, cuatro estampas cada una: una luna pastel, una nebulosa violeta y un bosque tranquilo. 300 dpi, tamaños US y A, descarga inmediata."
+    },
+    banner: "Tres colecciones en línea — cuatro estampas cada una. El pack The Calm Wall incluye las doce.",
+    brandTagline: "Arte mural digital",
+    nav: { collections: "Colecciones", sizes: "Tamaños", how: "Cómo funciona" },
+    hero: {
+      eyebrow: "Estampas digitales · 4 por colección · 300 dpi",
+      title: "Arte mural que hace más lenta una habitación.",
+      lead: "Tres colecciones — una luna, una nebulosa y un bosque — con cuatro estampas cada una. Para dormitorios, escritorios y salones. Descarga, imprime, enmarca.",
+      shop: "Ver las colecciones",
+      sizes: "Ver tamaños",
+      note: "Descarga inmediata. Uso personal único. No se envía ningún objeto físico.",
+      imageAlt: "Doce estampas minimalistas colgadas juntas en una pared",
+      imageNote: "The Calm Wall: 3 colecciones, 12 estampas."
+    },
+    collections: {
+      eyebrow: "Colecciones",
+      title: "Tres colecciones",
+      intro: "Cuatro estampas por colección. Elige una colección o las doce del pack. Todos los archivos son 300 dpi, sin texto, firma ni marco."
+    },
+    products: {
+      "moon-mountain": {
+        name: "Luna y Montaña",
+        description: "Cuatro estampas tranquilas de luna y montaña: el pico minimalista original, una luna llena, un creciente sobre un lago y una cumbre al atardecer. Para un dormitorio o un rincón de lectura.",
+        alts: ["Estampa de luna y montaña 1", "Luna llena", "Creciente de luna sobre un lago", "Cumbre al atardecer"],
+        price: { eur: "8,99 €", xof: "5 500 XOF" },
+        count: "4 estampas",
+        buyInternational: "Comprar internacional",
+        buyLocal: "Benin / UEMOA"
+      },
+      "violet-nebula": {
+        name: "Nebulosa Violeta",
+        description: "Cuatro estampas cósmicas: una nebulosa en torbellino, un planeta con anillos, una galaxia espiral y el campo de estrellas original. Un pequeño pedazo de cosmos para un salón o un escritorio.",
+        alts: ["Estampa de nebulosa violeta 1", "Nebulosa en torbellino", "Planeta con anillos", "Galaxia espiral"],
+        price: { eur: "6,99 €", xof: "4 500 XOF" },
+        count: "4 estampas",
+        buyInternational: "Comprar internacional",
+        buyLocal: "Benin / UEMOA"
+      },
+      "wet-forest": {
+        name: "Bosque Húmedo",
+        description: "Cuatro escenas de bosque húmedo: pinos con niebla, un río entre los árboles, musgo y helechos, y el paisaje húmedo original. Tranquilo, melancólico, calidad de galería.",
+        alts: ["Estampa de bosque húmedo 1", "Pinos con niebla", "Río entre el bosque", "Musgo y helechos"],
+        price: { eur: "14,99 €", xof: "9 000 XOF" },
+        count: "4 estampas",
+        buyInternational: "Comprar internacional",
+        buyLocal: "Benin / UEMOA"
+      },
+      "calm-wall-collection": {
+        name: "La Pared Calma",
+        description: "Las doce estampas: Luna y Montaña (4), Nebulosa Violeta (4) y Bosque Húmedo (4). Una pared, tres atmósferas, una habitación entera.",
+        alts: ["Las doce estampas de las tres colecciones colgadas juntas"],
+        price: { eur: "24,99 €", xof: "15 000 XOF" },
+        badge: "La mejor relación calidad-precio",
+        count: "12 estampas",
+        save: "Ahorro frente a por separado",
+        buyBundle: "Comprar el pack",
+        buyLocal: "Benin / UEMOA"
+      }
+    },
+    sizes: {
+      eyebrow: "Tamaños y archivos",
+      title: "Cada estampa, cinco tamaños.",
+      intro: "Cada una de las cuatro estampas de una colección incluye PDF de 8x10, 11x14, 16x20, A4 y A3 a 300 dpi, más un JPG para uso digital. El arte mantiene una proporción 4:5; los PDF A4/A3 incluyen márgenes blancos.",
+      th: { size: "Tamaño", use: "Uso", aspect: "Proporción" },
+      rows: [
+        ["8x10 pulg.", "Estampas pequeñas, escritorios, galerías", "4:5"],
+        ["11x14 pulg.", "Estampas enmarcadas estándar", "~8:11"],
+        ["16x20 pulg.", "Grandes paredes, sofás, camas", "4:5"],
+        ["A4", "Marcos europeos / serie A", "1:1.414"],
+        ["A3", "Grandes marcos europeos / serie A", "1:1.414"]
+      ],
+      note: "Imprime al 100% / tamaño real. No uses “ajustar a la página” si necesitas el tamaño importe exacto; revisa los márgenes de tu impresora."
+    },
+    how: {
+      eyebrow: "Cómo funciona",
+      title: "Cómo funciona",
+      intro: "Descarga digital. Sin envío, sin inventario.",
+      steps: [
+        { title: "Elige una colección", text: "Elige una colección de cuatro estampas o el pack de doce. Elige tamaños US o serie A dentro de los archivos." },
+        { title: "Paga", text: "Internacional: tarjeta / PayPal mediante Whop. Benin / UEMOA: dinero móvil o tarjeta mediante FedaPay." },
+        { title: "Descarga", text: "Compra internacional: acceso inmediato. Compra local: enviamos el enlace por correo o WhatsApp en horario (a menudo minutos)." }
+      ],
+      noteTitle: "Qué incluye:",
+      note: "Cada estampa incluye PDF 8x10, 11x14, 16x20, A4 y A3 a 300 dpi, más un JPG 3000x3750. Una colección tiene cuatro estampas; el pack, doce. Uso personal y no comercial único. Los archivos no se pueden revender ni redistribuir."
+    },
+    footer: {
+      tagline: "Arte mural digital. © 2026. Todos los derechos reservados.",
+      collections: "Colecciones",
+      sizes: "Tamaños",
+      license: "Licencia de uso personal.",
+      contact: "Contacto:"
+    },
+    region: {
+      international: "internacional (EE. UU./Europa)",
+      local: "Benin / África Occidental"
+    },
+    mail: {
+      subject: "Pedido {name} — {region}",
+      greeting: "Hola,",
+      line1: "Quisiera comprar: {name}",
+      line2: "Zona: {region}",
+      line3: "Por favor, confirma el pago y el enlace de descarga."
+    }
+  },
+
+  pt: {
+    meta: {
+      title: "Digitixx — Arte mural digital minimalista",
+      description: "Três coleções de impressões mural minimalistas — lua, nebulosa e floresta — com quatro impressões cada uma. PDF 300 dpi e JPG, tamanhos US e A4/A3. Download imediato.",
+      ogTitle: "Digitixx — Arte mural digital minimalista",
+      ogDescription: "Três coleções, quatro impressões cada uma: uma lua pastel, uma nebulosa violeta e uma floresta tranquila. 300 dpi, tamanhos US e A, download imediato."
+    },
+    banner: "Três coleções no ar — quatro impressões cada uma. O pacote The Calm Wall traz as doze.",
+    brandTagline: "Arte mural digital",
+    nav: { collections: "Coleções", sizes: "Tamanhos", how: "Como funciona" },
+    hero: {
+      eyebrow: "Impressões digitais · 4 por coleção · 300 dpi",
+      title: "Arte mural que deixa um ambiente mais calmo.",
+      lead: "Três coleções — uma lua, uma nebulosa e uma floresta — com quatro impressões cada uma. Para quartos, escritórios e salas. Baixe, imprima, enquadre.",
+      shop: "Ver as coleções",
+      sizes: "Ver tamanhos",
+      note: "Download imediato. Uso pessoal apenas. Nenhum item físico é enviado.",
+      imageAlt: "Doze impressões minimalistas penduradas juntas em uma parede",
+      imageNote: "The Calm Wall: 3 coleções, 12 impressões."
+    },
+    collections: {
+      eyebrow: "Coleções",
+      title: "Três coleções",
+      intro: "Quatro impressões por coleção. Escolha uma coleção ou as doze no pacote. Todos os arquivos são 300 dpi, sem texto, assinatura ou moldura."
+    },
+    products: {
+      "moon-mountain": {
+        name: "Lua e Montanha",
+        description: "Quatro impressões tranquilas de lua e montanha: o pico minimalista original, uma lua cheia, um crescente sobre um lago e uma cadeia ao pôr do sol. Para um quarto ou um canto de leitura.",
+        alts: ["Impressão de lua e montanha 1", "Lua cheia", "Crescente sobre um lago", "Cadeia ao pôr do sol"],
+        price: { eur: "8,99 €", xof: "5 500 XOF" },
+        count: "4 impressões",
+        buyInternational: "Comprar internacional",
+        buyLocal: "Benin / AOF"
+      },
+      "violet-nebula": {
+        name: "Nebulosa Violeta",
+        description: "Quatro impressões cósmicas: uma nebulosa em espiral, um planeta com anéis, uma galáxia espiral e o campo de estrelas original. Um pedaço de cosmos para a sala ou o escritório.",
+        alts: ["Impressão de nebulosa violeta 1", "Nebulosa em espiral", "Planeta com anéis", "Galáxia espiral"],
+        price: { eur: "6,99 €", xof: "4 500 XOF" },
+        count: "4 impressões",
+        buyInternational: "Comprar internacional",
+        buyLocal: "Benin / AOF"
+      },
+      "wet-forest": {
+        name: "Floresta Úmida",
+        description: "Quatro cenas de floresta úmida: pinos com névoa, um rio entre as árvores, musgo e samambaias, e a paisagem úmida original. Tranquila, melancólica, qualidade de galeria.",
+        alts: ["Impressão de floresta úmida 1", "Pinos com névoa", "Rio entre a floresta", "Musgo e samambaias"],
+        price: { eur: "14,99 €", xof: "9 000 XOF" },
+        count: "4 impressões",
+        buyInternational: "Comprar internacional",
+        buyLocal: "Benin / AOF"
+      },
+      "calm-wall-collection": {
+        name: "A Parede Calma",
+        description: "As doze impressões: Lua e Montanha (4), Nebulosa Violeta (4) e Floresta Úmida (4). Uma parede, três atmosferas, um ambiente inteiro.",
+        alts: ["As doze impressões das três coleções penduradas juntas"],
+        price: { eur: "24,99 €", xof: "15 000 XOF" },
+        badge: "Melhor relação custo-benefício",
+        count: "12 impressões",
+        save: "Economize vs. unitários",
+        buyBundle: "Comprar o pacote",
+        buyLocal: "Benin / AOF"
+      }
+    },
+    sizes: {
+      eyebrow: "Tamanhos e arquivos",
+      title: "Cada impressão, cinco tamanhos.",
+      intro: "Cada uma das quatro impressões de uma coleção inclui PDFs de 8x10, 11x14, 16x20, A4 e A3 em 300 dpi, além de um JPG para uso digital. A arte mantém a proporção 4:5; os PDF A4/A3 incluem margens brancas.",
+      th: { size: "Tamanho", use: "Uso", aspect: "Proporção" },
+      rows: [
+        ["8x10 pol.", "Impressões pequenas, escritórios, galerias", "4:5"],
+        ["11x14 pol.", "Impressões emolduradas padrão", "~8:11"],
+        ["16x20 pol.", "Paredes grandes, sofás, camas", "4:5"],
+        ["A4", "Molduras europeias / série A", "1:1.414"],
+        ["A3", "Grandes molduras europeias / série A", "1:1.414"]
+      ],
+      note: "Imprima a 100% / tamanho real. Não use “ajustar à página” se você precisa do tamanho impresso exato; confira as margens da sua impressora."
+    },
+    how: {
+      eyebrow: "Como funciona",
+      title: "Como funciona",
+      intro: "Download digital. Sem envio, sem estoque.",
+      steps: [
+        { title: "Escolha uma coleção", text: "Escolha uma coleção de quatro impressões ou o pacote de doze. Escolha tamanhos US ou série A nos arquivos." },
+        { title: "Pague", text: "Internacional: cartão / PayPal via Whop. Benin / AOF: dinheiro móvel ou cartão via FedaPay." },
+        { title: "Baixe", text: "Compra internacional: acesso imediato. Compra local: enviamos o link por e-mail ou WhatsApp em poucas horas (geralmente minutos)." }
+      ],
+      noteTitle: "O que está incluído:",
+      note: "Cada impressão vem em PDF 8x10, 11x14, 16x20, A4 e A3 em 300 dpi, mais um JPG 3000x3750. Uma coleção tem quatro impressões; o pacote, doze. Uso pessoal e não comercial apenas. Os arquivos não podem ser revendidos ou redistribuídos."
+    },
+    footer: {
+      tagline: "Arte mural digital. © 2026. Todos os direitos reservados.",
+      collections: "Coleções",
+      sizes: "Tamanhos",
+      license: "Licença de uso pessoal.",
+      contact: "Contato:"
+    },
+    region: {
+      international: "internacional (EU/Europa)",
+      local: "Benin / África Ocidental"
+    },
+    mail: {
+      subject: "Pedido {name} — {region}",
+      greeting: "Olá,",
+      line1: "Gostaria de comprar: {name}",
+      line2: "Região: {region}",
+      line3: "Por favor, confirme o pagamento e o link de download."
+    }
+  },
+
+  it: {
+    meta: {
+      title: "Digitixx — Arte murale digitale minimalista",
+      description: "Tre collezioni di stampe murali minimaliste — luna, nebulosa e bosco — con quattro stampe ciascuna. PDF 300 dpi e JPG, dimensioni US e A4/A3. Download immediato.",
+      ogTitle: "Digitixx — Arte murale digitale minimalista",
+      ogDescription: "Tre collezioni, quattro stampe ciascuna: una luna pastel, una nebulosa violetta e un bosco tranquillo. 300 dpi, dimensioni US e A, download immediato."
+    },
+    banner: "Tre collezioni in linea — quattro stampe ciascuna. Il pacchetto The Calm Wall include le dodici.",
+    brandTagline: "Arte murale digital",
+    nav: { collections: "Collezioni", sizes: "Dimensioni", how: "Come funziona" },
+    hero: {
+      eyebrow: "Stampe digitali · 4 per collezione · 300 dpi",
+      title: "Arte murale che rende una stanza più lenta.",
+      lead: "Tre collezioni — una luna, una nebulosa e un bosco — con quattro stampe ciascuna. Per camere, uffici e salotti. Scarica, stampa, inquadra.",
+      shop: "Scopri le collezioni",
+      sizes: "Vedi le dimensioni",
+      note: "Download immediato. Uso personale solo. Nessun oggetto fisico viene spedito.",
+      imageAlt: "Dodici stampe minimaliste appese insieme su un muro",
+      imageNote: "The Calm Wall: 3 collezioni, 12 stampe."
+    },
+    collections: {
+      eyebrow: "Collezioni",
+      title: "Tre collezioni",
+      intro: "Quattro stampe per collezione. Scegli una collezione o tutte e dodici nel pacchetto. Tutti i file sono 300 dpi, senza testo, firma o cornice."
+    },
+    products: {
+      "moon-mountain": {
+        name: "Luna e Montagna",
+        description: "Quattro stampe tranquille di luna e montagna: la cima minimalista originale, una luna piena, un falange su un lago e una cresta al tramonto. Per una camera o un angolo di lettura.",
+        alts: ["Stampa di luna e montagna 1", "Luna piena", "Falange su un lago", "Cresta al tramonto"],
+        price: { eur: "8,99 €", xof: "5 500 XOF" },
+        count: "4 stampe",
+        buyInternational: "Acquista internazionale",
+        buyLocal: "Benin / CAF"
+      },
+      "violet-nebula": {
+        name: "Nebulosa Violetta",
+        description: "Quattro stampe cosmiche: una nebulosa a vortice, un pianeta con anelli, una galassia a spirale e il campo di stelle originale. Un piccolo pezzo di cosmos per un salotto o un ufficio.",
+        alts: ["Stampa di nebulosa violetta 1", "Nebulosa a vortice", "Pianeta con anelli", "Galassia a spirale"],
+        price: { eur: "6,99 €", xof: "4 500 XOF" },
+        count: "4 stampe",
+        buyInternational: "Acquista internazionale",
+        buyLocal: "Benin / CAF"
+      },
+      "wet-forest": {
+        name: "Bosco Umido",
+        description: "Quattro scene di bosco umido: pini con nebbia, un fiume tra gli alberi, musgo e felci, e il paesaggio umido originale. Tranquillo, malinconico, qualità da galleria.",
+        alts: ["Stampa di bosco umido 1", "Pini con nebbia", "Fiume nel bosco", "Musgo e felci"],
+        price: { eur: "14,99 €", xof: "9 000 XOF" },
+        count: "4 stampe",
+        buyInternational: "Acquista internazionale",
+        buyLocal: "Benin / CAF"
+      },
+      "calm-wall-collection": {
+        name: "Il Muro Calmo",
+        description: "Tutte e dodici le stampe: Luna e Montagna (4), Nebulosa Violetta (4) e Bosco Umido (4). Un muro, tre atmosfere, una stanza intera.",
+        alts: ["Tutte e dodici le stampe delle tre collezioni appese insieme"],
+        price: { eur: "24,99 €", xof: "15 000 XOF" },
+        badge: "La migliore relazione qualità-prezzo",
+        count: "12 stampe",
+        save: "Risparmio vs. singoli",
+        buyBundle: "Acquista il pacchetto",
+        buyLocal: "Benin / CAF"
+      }
+    },
+    sizes: {
+      eyebrow: "Dimensioni e file",
+      title: "Ogni stampa, cinque dimensioni.",
+      intro: "Ogni una delle quattro stampe di una collezione include PDF in 8x10, 11x14, 16x20, A4 e A3 a 300 dpi, più un JPG per uso digitale. L’arte mantiene il rapporto 4:5; i PDF A4/A3 includono margini bianchi.",
+      th: { size: "Dimensione", use: "Utilizzo", aspect: "Rapporto" },
+      rows: [
+        ["8x10 pol", "Stampe piccole, scrivanie, gallerie", "4:5"],
+        ["11x14 pol", "Stampe in cornice standard", "~8:11"],
+        ["16x20 pol", "Muri grandi, divani, letti", "4:5"],
+        ["A4", "Cornici europee / serie A", "1:1.414"],
+        ["A3", "Grandi cornici europee / serie A", "1:1.414"]
+      ],
+      note: "Stampa al 100% / dimensione reale. Non usare “adatta alla pagina” se ti serve la dimensione esatta; controlla i margini della tua stampante."
+    },
+    how: {
+      eyebrow: "Come funziona",
+      title: "Come funziona",
+      intro: "Download digital. Nessuna spedizione, nessun magazzino.",
+      steps: [
+        { title: "Scegli una collezione", text: "Scegli una collezione di quattro stampe o il pacchetto di dodici. Scegli dimensioni US o serie A nei file." },
+        { title: "Paga", text: "Internazionale: carta / PayPal tramite Whop. Benin / CAF: denaro mobile o carta tramite FedaPay." },
+        { title: "Scarica", text: "Acquisto internazionale: accesso immediato. Acquisto locale: inviamo il link via e-mail o WhatsApp entro pochi ore (spesso minuti)." }
+      ],
+      noteTitle: "Cosa è incluso:",
+      note: "Ogni stampa è disponibile in PDF 8x10, 11x14, 16x20, A4 e A3 a 300 dpi, più un JPG 3000x3750. Una collezione ha quattro stampe; il pacchetto, dodici. Uso personale e non commerciale solo. I file non sono rivendibili né ridistribuibili."
+    },
+    footer: {
+      tagline: "Arte murale digital. © 2026. Tutti i diritti riservati.",
+      collections: "Collezioni",
+      sizes: "Dimensioni",
+      license: "Licenza d’uso personale.",
+      contact: "Contatto:"
+    },
+    region: {
+      international: "internazionale (USA/Europa)",
+      local: "Benin / Africa occidentale"
+    },
+    mail: {
+      subject: "Ordine {name} — {region}",
+      greeting: "Ciao,",
+      line1: "Vorrei acquistare: {name}",
+      line2: "Zona: {region}",
+      line3: "Conferma il pagamento e il link di download."
+    }
+  }
+};

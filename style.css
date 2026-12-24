@@ -388,6 +388,31 @@ footer {
 
 .footer-inner a:hover { color: var(--ink); }
 
+.lang {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+  margin-left: 6px;
+}
+
+.lang button {
+  background: none;
+  border: 1px solid transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 13px;
+  padding: 6px 8px;
+  cursor: pointer;
+}
+
+.lang button:hover { color: var(--ink); }
+
+.lang button[aria-current="true"] {
+  color: var(--ink);
+  background: var(--white);
+  border-color: var(--line);
+}
+
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; padding: 38px 0 46px; }
   .hero-image { order: -1; }
@@ -398,7 +423,8 @@ footer {
   .two-col { grid-template-columns: 1fr; }
   .section-head { display: block; }
   .section-head p { margin-top: 12px; }
-  .nav { display: none; }
+  .header-inner { flex-wrap: wrap; }
+  .nav { display: flex; flex-wrap: wrap; gap: 14px 18px; font-size: 13px; }
 }
 
 @media (max-width: 560px) {
