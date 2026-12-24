@@ -10,13 +10,13 @@ window.I18N = {
       ogTitle: "Digitixx — Minimalist digital wall art",
       ogDescription: "Three collections, four prints each: a pastel moon, a violet nebula and a quiet forest. 300 dpi, US and A-series, instant download."
     },
-    banner: "Four collections are live — four prints in each, plus a five-print wildlife set. The Calm Wall bundle has the first twelve.",
+    banner: "Five collections are live — four prints in each, plus a five-print wildlife set. The Calm Wall bundle has the first twelve.",
     brandTagline: "Digital wall art",
     nav: { collections: "Collections", sizes: "Sizes", how: "How it works" },
     hero: {
       eyebrow: "Digital prints · 4 or 5 per collection · 300 dpi",
       title: "Wall art that makes a room slower.",
-      lead: "Four collections — a moon, a nebula, a forest and a wildlife series — with four prints in each, plus five wildlife prints. Made for bedrooms, offices and living rooms. Download, print, frame.",
+      lead: "Five collections — a moon, a nebula, a forest, a wedding dress and a wildlife series — with four prints in each, plus five wildlife prints. Made for bedrooms, offices and living rooms. Download, print, frame.",
       shop: "Shop the collections",
       sizes: "See sizes",
       note: "Instant digital download. Personal use only. No physical item is shipped.",
@@ -25,14 +25,14 @@ window.I18N = {
     },
     collections: {
       eyebrow: "Collections",
-      title: "Four collections",
+      title: "Five collections",
       intro: "Four or five prints in each. Pick one collection, the twelve-print bundle, or the wildlife set. Every file is 300 dpi, with no text, signature or frame."
     },
     products: {
       "moon-mountain": {
         name: "Moon & Mountain",
-        description: "Four quiet moon-and-mountain prints: the original minimal peak, a full moon, a crescent over a lake and a dusk ridge. For a bedroom or reading nook.",
-        alts: ["Moon and mountain print 1", "Full moon print", "Crescent moon over a lake", "Dusk mountain ridge"],
+        description: "Four quiet moon-and-mountain prints: a full moon among the stars, a close lunar surface, a moon above a mountain landscape and a peak at twilight. For a bedroom or reading nook.",
+        alts: ["Full moon and stars", "Lunar surface", "Moon above a mountain landscape", "Mountain peak at twilight"],
         price: { eur: "8,99 €", xof: "5 500 XOF" },
         count: "4 prints",
         buyInternational: "Buy international",
@@ -74,6 +74,15 @@ window.I18N = {
         alts: ["Bird in the evening sky", "Deer in the forest", "Elephant in the savanna", "Lion portrait", "Sea turtle surfacing"],
         price: { eur: "11,99 €", xof: "7 000 XOF" },
         count: "5 prints",
+        buyInternational: "Buy international",
+        buyLocal: "Benin / AOF"
+      },
+      "wedding-dress": {
+        name: "The Wedding Dress",
+        description: "Four wedding-dress artworks: gowns I to IV in an ivory and champagne palette. Calm, editorial illustrations with a clear subject, for a bedroom, an office or a bridal corner.",
+        alts: ["Wedding dress 01", "Wedding dress 02", "Wedding dress 03", "Wedding dress 04"],
+        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        count: "4 prints",
         buyInternational: "Buy international",
         buyLocal: "Benin / AOF"
       },
@@ -131,13 +140,13 @@ window.I18N = {
       ogTitle: "Digitixx — Art mural numérique minimaliste",
       ogDescription: "Trois collections, quatre impressions chacune : une lune pastel, une nébuleuse violette et une forêt tranquille. 300 dpi, tailles US et A, téléchargement immédiat."
     },
-    banner: "Quatre collections en ligne — quatre impressions chacune, plus une série de cinq impressions faune sauvage. Le bundle Le Mur Calme contient les douze premières.",
+    banner: "Cinq collections en ligne — quatre impressions chacune, plus une série de cinq impressions faune sauvage. Le bundle Le Mur Calme contient les douze premières.",
     brandTagline: "Art mural numérique",
     nav: { collections: "Collections", sizes: "Tailles", how: "Comment ça marche" },
     hero: {
       eyebrow: "Impressions numériques · 4 ou 5 par collection · 300 dpi",
       title: "Des affiches qui rendent une pièce plus calme.",
-      lead: "Quatre collections — une lune, une nébuleuse, une forêt et une série faune sauvage — avec quatre impressions chacune, plus cinq impressions de faune. Pour les chambres, les bureaux et les séjours. Téléchargez, imprimez, encadrez.",
+      lead: "Cinq collections — une lune, une nébuleuse, une forêt, une robe de mariage et une série faune sauvage — avec quatre impressions chacune, plus cinq impressions de faune. Pour les chambres, les bureaux et les séjours. Téléchargez, imprimez, encadrez.",
       shop: "Voir les collections",
       sizes: "Voir les tailles",
       note: "Téléchargement immédiat. Usage personnel uniquement. Aucun objet physique n’est expédié.",
@@ -146,14 +155,14 @@ window.I18N = {
     },
     collections: {
       eyebrow: "Collections",
-      title: "Quatre collections",
+      title: "Cinq collections",
       intro: "Quatre ou cinq impressions par collection. Choisissez une collection, le bundle de douze ou la série faune sauvage. Tous les fichiers sont en 300 dpi, sans texte, signature ni cadre."
     },
     products: {
       "moon-mountain": {
         name: "Lune sur la Montagne",
-        description: "Quatre affiches tranquilles lune et montagne : le sommet minimaliste d’origine, une pleine lune, un croissant sur un lac et une cime au crépuscule. Pour une chambre ou un coin lecture.",
-        alts: ["Affiche lune et montagne 1", "Pleine lune", "Croissant de lune sur un lac", "Cime au crépuscule"],
+        description: "Quatre affiches tranquilles lune et montagne : une pleine lune parmi les étoiles, une surface lunaire au rapproché, une lune au-dessus d’un paysage montagneux et une cime au crépuscule. Pour une chambre ou un coin lecture.",
+        alts: ["Pleine lune et étoiles", "Surface lunaire", "Lune au-dessus d’un paysage montagneux", "Cime au crépuscule"],
         price: { eur: "8,99 €", xof: "5 500 XOF" },
         count: "4 impressions",
         buyInternational: "Acheter international",
@@ -195,6 +204,15 @@ window.I18N = {
         alts: ["Oiseau dans un ciel du soir", "Cerf dans une forêt", "Éléphant en savane", "Portrait de lion", "Tortue marine"],
         price: { eur: "11,99 €", xof: "7 000 XOF" },
         count: "5 impressions",
+        buyInternational: "Acheter international",
+        buyLocal: "Bénin / AOF"
+      },
+      "wedding-dress": {
+        name: "La Robe de Mariage",
+        description: "Quatre artworks de robe de mariage : robes I à IV dans une palette ivoire et champagne. Des illustrations éditoriales calmes et détaillées, pour une chambre, un bureau ou un coin mariage.",
+        alts: ["Robe de mariage 01", "Robe de mariage 02", "Robe de mariage 03", "Robe de mariage 04"],
+        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        count: "4 impressions",
         buyInternational: "Acheter international",
         buyLocal: "Bénin / AOF"
       },
@@ -252,13 +270,13 @@ window.I18N = {
       ogTitle: "Digitixx — Arte mural digital minimalista",
       ogDescription: "Tres colecciones, cuatro estampas cada una: una luna pastel, una nebulosa violeta y un bosque tranquilo. 300 dpi, tamaños US y A, descarga inmediata."
     },
-    banner: "Cuatro colecciones en línea — cuatro estampas cada una, más un set de cinco estampas de fauna silvestre. El pack The Calm Wall incluye las doce primeras.",
+    banner: "Cinco colecciones en línea — cuatro estampas cada una, más un set de cinco estampas de fauna silvestre. El pack The Calm Wall incluye las doce primeras.",
     brandTagline: "Arte mural digital",
     nav: { collections: "Colecciones", sizes: "Tamaños", how: "Cómo funciona" },
     hero: {
       eyebrow: "Estampas digitales · 4 o 5 por colección · 300 dpi",
       title: "Arte mural que hace más lenta una habitación.",
-      lead: "Cuatro colecciones — una luna, una nebulosa, un bosque y una serie de fauna silvestre — con cuatro estampas cada una, más cinco estampas de fauna. Para dormitorios, escritorios y salones. Descarga, imprime, enmarca.",
+      lead: "Cinco colecciones — una luna, una nebulosa, un bosque, un vestido de novia y una serie de fauna silvestre — con cuatro estampas cada una, más cinco estampas de fauna. Para dormitorios, escritorios y salones. Descarga, imprime, enmarca.",
       shop: "Ver las colecciones",
       sizes: "Ver tamaños",
       note: "Descarga inmediata. Uso personal único. No se envía ningún objeto físico.",
@@ -267,14 +285,14 @@ window.I18N = {
     },
     collections: {
       eyebrow: "Colecciones",
-      title: "Cuatro colecciones",
+      title: "Cinco colecciones",
       intro: "Cuatro o cinco estampas por colección. Elige una colección, el pack de doce o el set de fauna. Todos los archivos son 300 dpi, sin texto, firma ni marco."
     },
     products: {
       "moon-mountain": {
         name: "Luna y Montaña",
-        description: "Cuatro estampas tranquilas de luna y montaña: el pico minimalista original, una luna llena, un creciente sobre un lago y una cumbre al atardecer. Para un dormitorio o un rincón de lectura.",
-        alts: ["Estampa de luna y montaña 1", "Luna llena", "Creciente de luna sobre un lago", "Cumbre al atardecer"],
+        description: "Cuatro estampas tranquilas de luna y montaña: una luna llena entre estrellas, una superficie lunar de cerca, una luna sobre un paisaje montañoso y una cumbre al atardecer. Para un dormitorio o un rincón de lectura.",
+        alts: ["Luna llena y estrellas", "Superficie lunar", "Luna sobre un paisaje montañoso", "Cumbre al atardecer"],
         price: { eur: "8,99 €", xof: "5 500 XOF" },
         count: "4 estampas",
         buyInternational: "Comprar internacional",
@@ -316,6 +334,15 @@ window.I18N = {
         alts: ["Ave en el cielo del atardecer", "Ciervo en un bosque", "Elefante en la sabana", "Retrato de león", "Tortuga marina"],
         price: { eur: "11,99 €", xof: "7 000 XOF" },
         count: "5 estampas",
+        buyInternational: "Comprar internacional",
+        buyLocal: "Benin / UEMOA"
+      },
+      "wedding-dress": {
+        name: "El Vestido de Novia",
+        description: "Cuatro ilustraciones de vestido de novia: vestidos I a IV en una paleta de huevo y champán. Ilustraciones editoriales tranquilas y detalladas, para un dormitorio, un escritorio o un rincón de boda.",
+        alts: ["Vestido de novia 01", "Vestido de novia 02", "Vestido de novia 03", "Vestido de novia 04"],
+        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        count: "4 estampas",
         buyInternational: "Comprar internacional",
         buyLocal: "Benin / UEMOA"
       },
@@ -373,13 +400,13 @@ window.I18N = {
       ogTitle: "Digitixx — Arte mural digital minimalista",
       ogDescription: "Três coleções, quatro impressões cada uma: uma lua pastel, uma nebulosa violeta e uma floresta tranquila. 300 dpi, tamanhos US e A, transferência imediata."
     },
-    banner: "Quatro coleções online — quatro impressões cada uma, mais um conjunto de cinco impressões de fauna selvagem. O pacote The Calm Wall traz as doze primeiras.",
+    banner: "Cinco coleções online — quatro impressões cada uma, mais um conjunto de cinco impressões de fauna selvagem. O pacote The Calm Wall traz as doze primeiras.",
     brandTagline: "Arte mural digital",
     nav: { collections: "Coleções", sizes: "Tamanhos", how: "Como funciona" },
     hero: {
       eyebrow: "Impressões digitais · 4 ou 5 por coleção · 300 dpi",
       title: "Arte mural que deixa um ambiente mais calmo.",
-      lead: "Quatro coleções — uma lua, uma nebulosa, uma floresta e uma série de fauna selvagem — com quatro impressões cada uma, mais cinco impressões de fauna. Para quartos, escritórios e salas. Transfira, imprima, enquadre.",
+      lead: "Cinco coleções — uma lua, uma nebulosa, uma floresta, um vestido de casamento e uma série de fauna selvagem — com quatro impressões cada uma, mais cinco impressões de fauna. Para quartos, escritórios e salas. Transfira, imprima, enquadre.",
       shop: "Ver as coleções",
       sizes: "Ver tamanhos",
       note: "Transferência imediata. Uso pessoal apenas. Nenhum artigo físico é enviado.",
@@ -388,14 +415,14 @@ window.I18N = {
     },
     collections: {
       eyebrow: "Coleções",
-      title: "Quatro coleções",
+      title: "Cinco coleções",
       intro: "Quatro ou cinco impressões por coleção. Escolha uma coleção, o pacote de doze ou o conjunto de fauna. Todos os ficheiros são 300 dpi, sem texto, assinatura ou moldura."
     },
     products: {
       "moon-mountain": {
         name: "Lua e Montanha",
-        description: "Quatro impressões tranquilas de lua e montanha: o cume minimalista original, uma lua cheia, um crescente sobre um lago e uma cresta ao pôr do sol. Para um quarto ou um canto de leitura.",
-        alts: ["Impressão de lua e montanha 1", "Lua cheia", "Crescente sobre um lago", "Cresta ao pôr do sol"],
+        description: "Quatro impressões tranquilas de lua e montanha: uma lua cheia entre estrelas, uma superfície lunar de perto, uma lua sobre um paisagem montanhosa e uma cresta ao pôr do sol. Para um quarto ou um canto de leitura.",
+        alts: ["Lua cheia e estrelas", "Superfície lunar", "Lua sobre um paisagem montanhosa", "Cresta ao pôr do sol"],
         price: { eur: "8,99 €", xof: "5 500 XOF" },
         count: "4 impressões",
         buyInternational: "Comprar internacional",
@@ -437,6 +464,15 @@ window.I18N = {
         alts: ["Ave no céu do fim de dia", "Cervo numa floresta", "Elefante na savana", "Retrato de leão", "Tartaruga marina"],
         price: { eur: "11,99 €", xof: "7 000 XOF" },
         count: "5 impressões",
+        buyInternational: "Comprar internacional",
+        buyLocal: "Benin / AOF"
+      },
+      "wedding-dress": {
+        name: "O Vestido de Casamento",
+        description: "Quatro ilustrações de vestido de casamento: vestidos I a IV numa paleta de branco cortento e champanhe. Ilustrações editoriais calmas e detalhadas, para um quarto, uma escritório ou um canto de casamento.",
+        alts: ["Vestido de casamento 01", "Vestido de casamento 02", "Vestido de casamento 03", "Vestido de casamento 04"],
+        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        count: "4 impressões",
         buyInternational: "Comprar internacional",
         buyLocal: "Benin / AOF"
       },
@@ -493,13 +529,13 @@ window.I18N = {
       ogTitle: "Digitixx — Arte murale digitale minimalista",
       ogDescription: "Tre collezioni, quattro stampe ciascuna: una luna pastel, una nebulosa violetta e un bosco tranquillo. 300 dpi, dimensioni US e A, download immediato."
     },
-    banner: "Quattro collezioni in linea — quattro stampe ciascuna, più un set di cinque stampe di fauna selvatica. Il pacchetto The Calm Wall include le dodici prime.",
+    banner: "Cinque collezioni in linea — quattro stampe ciascuna, più un set di cinque stampe di fauna selvatica. Il pacchetto The Calm Wall include le dodici prime.",
     brandTagline: "Arte murale digital",
     nav: { collections: "Collezioni", sizes: "Dimensioni", how: "Come funziona" },
     hero: {
       eyebrow: "Stampe digitali · 4 o 5 per collezione · 300 dpi",
       title: "Arte murale che rende una stanza più lenta.",
-      lead: "Quattro collezioni — una luna, una nebulosa, un bosco e una serie di fauna selvatica — con quattro stampe ciascuna, più cinque stampe di fauna. Per camere, uffici e salotti. Scarica, stampa, inquadra.",
+      lead: "Cinque collezioni — una luna, una nebulosa, un bosco, un abito da sposa e una serie di fauna selvatica — con quattro stampe ciascuna, più cinque stampe di fauna. Per camere, uffici e salotti. Scarica, stampa, inquadra.",
       shop: "Scopri le collezioni",
       sizes: "Vedi le dimensioni",
       note: "Download immediato. Uso personale solo. Nessun oggetto fisico viene spedito.",
@@ -508,14 +544,14 @@ window.I18N = {
     },
     collections: {
       eyebrow: "Collezioni",
-      title: "Quattro collezioni",
+      title: "Cinque collezioni",
       intro: "Quattro o cinque stampe per collezione. Scegli una collezione, il pacchetto di dodici o il set di fauna. Tutti i file sono 300 dpi, senza testo, firma o cornice."
     },
     products: {
       "moon-mountain": {
         name: "Luna e Montagna",
-        description: "Quattro stampe tranquille di luna e montagna: la cima minimalista originale, una luna piena, un falange su un lago e una cresta al tramonto. Per una camera o un angolo di lettura.",
-        alts: ["Stampa di luna e montagna 1", "Luna piena", "Falange su un lago", "Cresta al tramonto"],
+        description: "Quattro stampe tranquille di luna e montagna: una luna piena tra le stelle, una superficie lunare vicina, una luna sopra un paesaggio montano e una cresta al tramonto. Per una camera o un angolo di lettura.",
+        alts: ["Luna piena e stelle", "Superficie lunare", "Luna sopra un paesaggio montano", "Cresta al tramonto"],
         price: { eur: "8,99 €", xof: "5 500 XOF" },
         count: "4 stampe",
         buyInternational: "Acquista internazionale",
@@ -561,6 +597,15 @@ window.I18N = {
         buyLocal: "Benin / CAF"
       },
 
+      "wedding-dress": {
+        name: "Il Vestito Da Sposa",
+        description: "Quattro illustrazioni di abito da sposa: abiti I a IV in una palette di avorio e champagne. Illustrazioni editoriali calme e dettagliate, per una camera, un ufficio o un angolo cerimonia.",
+        alts: ["Abito da sposa 01", "Abito da sposa 02", "Abito da sposa 03", "Abito da sposa 04"],
+        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        count: "4 stampe",
+        buyInternational: "Acquista internazionale",
+        buyLocal: "Benin / CAF"
+      },
     },
     sizes: {
       eyebrow: "Dimensioni e file",
