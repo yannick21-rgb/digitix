@@ -336,36 +336,36 @@ window.I18N = {
     }
   },
 
-  pt: {
+pt: {
     meta: {
       title: "Digitixx — Arte mural digital minimalista",
-      description: "Três coleções de impressões mural minimalistas — lua, nebulosa e floresta — com quatro impressões cada uma. PDF 300 dpi e JPG, tamanhos US e A4/A3. Download imediato.",
+      description: "Três coleções de impressões mural minimalistas — lua, nebulosa e floresta — com quatro impressões cada uma. PDF 300 dpi e JPG, tamanhos US e A4/A3. Transferência imediata.",
       ogTitle: "Digitixx — Arte mural digital minimalista",
-      ogDescription: "Três coleções, quatro impressões cada uma: uma lua pastel, uma nebulosa violeta e uma floresta tranquila. 300 dpi, tamanhos US e A, download imediato."
+      ogDescription: "Três coleções, quatro impressões cada uma: uma lua pastel, uma nebulosa violeta e uma floresta tranquila. 300 dpi, tamanhos US e A, transferência imediata."
     },
-    banner: "Três coleções no ar — quatro impressões cada uma. O pacote The Calm Wall traz as doze.",
+    banner: "Três coleções online — quatro impressões cada uma. O pacote The Calm Wall traz as doze.",
     brandTagline: "Arte mural digital",
     nav: { collections: "Coleções", sizes: "Tamanhos", how: "Como funciona" },
     hero: {
       eyebrow: "Impressões digitais · 4 por coleção · 300 dpi",
       title: "Arte mural que deixa um ambiente mais calmo.",
-      lead: "Três coleções — uma lua, uma nebulosa e uma floresta — com quatro impressões cada uma. Para quartos, escritórios e salas. Baixe, imprima, enquadre.",
+      lead: "Três coleções — uma lua, uma nebulosa e uma floresta — com quatro impressões cada uma. Para quartos, escritórios e salas. Transfira, imprima, enquadre.",
       shop: "Ver as coleções",
       sizes: "Ver tamanhos",
-      note: "Download imediato. Uso pessoal apenas. Nenhum item físico é enviado.",
-      imageAlt: "Doze impressões minimalistas penduradas juntas em uma parede",
+      note: "Transferência imediata. Uso pessoal apenas. Nenhum artigo físico é enviado.",
+      imageAlt: "Doze impressões minimalistas penduradas juntas numa parede",
       imageNote: "The Calm Wall: 3 coleções, 12 impressões."
     },
     collections: {
       eyebrow: "Coleções",
       title: "Três coleções",
-      intro: "Quatro impressões por coleção. Escolha uma coleção ou as doze no pacote. Todos os arquivos são 300 dpi, sem texto, assinatura ou moldura."
+      intro: "Quatro impressões por coleção. Escolha uma coleção ou as doze no pacote. Todos os ficheiros são 300 dpi, sem texto, assinatura ou moldura."
     },
     products: {
       "moon-mountain": {
         name: "Lua e Montanha",
-        description: "Quatro impressões tranquilas de lua e montanha: o pico minimalista original, uma lua cheia, um crescente sobre um lago e uma cadeia ao pôr do sol. Para um quarto ou um canto de leitura.",
-        alts: ["Impressão de lua e montanha 1", "Lua cheia", "Crescente sobre um lago", "Cadeia ao pôr do sol"],
+        description: "Quatro impressões tranquilas de lua e montanha: o cume minimalista original, uma lua cheia, um crescente sobre um lago e uma cresta ao pôr do sol. Para um quarto ou um canto de leitura.",
+        alts: ["Impressão de lua e montanha 1", "Lua cheia", "Crescente sobre um lago", "Cresta ao pôr do sol"],
         price: { eur: "8,99 €", xof: "5 500 XOF" },
         count: "4 impressões",
         buyInternational: "Comprar internacional",
@@ -382,8 +382,8 @@ window.I18N = {
       },
       "wet-forest": {
         name: "Floresta Úmida",
-        description: "Quatro cenas de floresta úmida: pinos com névoa, um rio entre as árvores, musgo e samambaias, e a paisagem úmida original. Tranquila, melancólica, qualidade de galeria.",
-        alts: ["Impressão de floresta úmida 1", "Pinos com névoa", "Rio entre a floresta", "Musgo e samambaias"],
+        description: "Quatro cenas de floresta úmida: pinheiros com nevoeiro, um rio entre as árvores, musgo e samambaias, e a paisagem úmida original. Tranquila, melancólica, qualidade de galeria.",
+        alts: ["Impressão de floresta úmida 1", "Pinheiros com nevoeiro", "Rio entre a floresta", "Musgo e samambaias"],
         price: { eur: "14,99 €", xof: "9 000 XOF" },
         count: "4 impressões",
         buyInternational: "Comprar internacional",
@@ -396,57 +396,56 @@ window.I18N = {
         price: { eur: "24,99 €", xof: "15 000 XOF" },
         badge: "Melhor relação custo-benefício",
         count: "12 impressões",
-        save: "Economize vs. unitários",
+        save: "Economia vs. unidades",
         buyBundle: "Comprar o pacote",
         buyLocal: "Benin / AOF"
       }
     },
     sizes: {
-      eyebrow: "Tamanhos e arquivos",
+      eyebrow: "Tamanhos e ficheiros",
       title: "Cada impressão, cinco tamanhos.",
       intro: "Cada uma das quatro impressões de uma coleção inclui PDFs de 8x10, 11x14, 16x20, A4 e A3 em 300 dpi, além de um JPG para uso digital. A arte mantém a proporção 4:5; os PDF A4/A3 incluem margens brancas.",
       th: { size: "Tamanho", use: "Uso", aspect: "Proporção" },
       rows: [
         ["8x10 pol.", "Impressões pequenas, escritórios, galerias", "4:5"],
-        ["11x14 pol.", "Impressões emolduradas padrão", "~8:11"],
+        ["11x14 pol.", "Impressões enquadradas padrão", "~8:11"],
         ["16x20 pol.", "Paredes grandes, sofás, camas", "4:5"],
         ["A4", "Molduras europeias / série A", "1:1.414"],
         ["A3", "Grandes molduras europeias / série A", "1:1.414"]
       ],
-      note: "Imprima a 100% / tamanho real. Não use “ajustar à página” se você precisa do tamanho impresso exato; confira as margens da sua impressora."
+      note: "Imprima a 100% / tamanho real. Não use “ajustar à página” se precisa do tamanho impresso exato; confirme as margens da sua impressora."
     },
     how: {
       eyebrow: "Como funciona",
       title: "Como funciona",
-      intro: "Download digital. Sem envio, sem estoque.",
+      intro: "Transferência digital. Sem envio, sem estoque.",
       steps: [
-        { title: "Escolha uma coleção", text: "Escolha uma coleção de quatro impressões ou o pacote de doze. Escolha tamanhos US ou série A nos arquivos." },
+        { title: "Escolha uma coleção", text: "Escolha uma coleção de quatro impressões ou o pacote de doze. Escolha tamanhos US ou série A nos ficheiros." },
         { title: "Pague", text: "Internacional: cartão / PayPal via Whop. Benin / AOF: dinheiro móvel ou cartão via FedaPay." },
-        { title: "Baixe", text: "Compra internacional: acesso imediato. Compra local: enviamos o link por e-mail ou WhatsApp em poucas horas (geralmente minutos)." }
+        { title: "Transfira", text: "Compra internacional: acesso imediato. Compra local: enviamos o link por e-mail ou WhatsApp em poucas horas (normalmente minutos)." }
       ],
       noteTitle: "O que está incluído:",
-      note: "Cada impressão vem em PDF 8x10, 11x14, 16x20, A4 e A3 em 300 dpi, mais um JPG 3000x3750. Uma coleção tem quatro impressões; o pacote, doze. Uso pessoal e não comercial apenas. Os arquivos não podem ser revendidos ou redistribuídos."
+      note: "Cada impressão vem em PDF 8x10, 11x14, 16x20, A4 e A3 em 300 dpi, mais um JPG 3000x3750. Uma coleção tem quatro impressões; o pacote, doze. Uso pessoal e não comercial apenas. Os ficheiros não podem ser revendidos ou redistribuídos."
     },
     footer: {
       tagline: "Arte mural digital. © 2026. Todos os direitos reservados.",
       collections: "Coleções",
       sizes: "Tamanhos",
       license: "Licença de uso pessoal.",
-      contact: "Contato:"
+      contact: "Contacto:"
     },
     region: {
-      international: "internacional (EU/Europa)",
+      international: "internacional (UE/Europa)",
       local: "Benin / África Ocidental"
     },
     mail: {
-      subject: "Pedido {name} — {region}",
+      subject: "Encomenda {name} — {region}",
       greeting: "Olá,",
       line1: "Gostaria de comprar: {name}",
-      line2: "Região: {region}",
+      line2: "Zona: {region}",
       line3: "Por favor, confirme o pagamento e o link de download."
     }
   },
-
   it: {
     meta: {
       title: "Digitixx — Arte murale digitale minimalista",
