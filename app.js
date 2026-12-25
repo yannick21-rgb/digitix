@@ -39,8 +39,7 @@
             "<h3>" + p.name + "</h3>" +
             "<p>" + p.description + "</p>" +
             '<div class="price"><strong>' + p.price.eur + " <span>· " + p.price.xof + "</span></strong><span>" + p.save + "</span></div>" +
-            '<button class="button" type="button" onclick="buy(\'' + key + '\',\'international\')">' + p.buyBundle + "</button>" +
-            '<button class="button button-light" type="button" onclick="buy(\'' + key + '\',\'local\')">' + p.buyLocal + "</button>" +
+            '<button class="button" type="button" onclick="buy(\'' + key + '\')">' + p.buyBundle + "</button>" +
           "</div>" +
         "</article>"
       );
@@ -53,8 +52,7 @@
           "<h3>" + p.name + "</h3>" +
           "<p>" + p.description + "</p>" +
           '<div class="price"><strong>' + p.price.eur + " <span>· " + p.price.xof + "</span></strong><span>" + p.count + "</span></div>" +
-          '<button class="button" type="button" onclick="buy(\'' + key + '\',\'international\')">' + p.buyInternational + "</button>" +
-          '<button class="button button-light" type="button" onclick="buy(\'' + key + '\',\'local\')">' + p.buyLocal + "</button>" +
+          '<button class="button" type="button" onclick="buy(\'' + key + '\')">' + p.buy + "</button>" +
         "</div>" +
       "</article>"
     );

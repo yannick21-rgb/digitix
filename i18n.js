@@ -35,8 +35,7 @@ window.I18N = {
         alts: ["Full moon and stars", "Lunar surface", "Moon above a mountain landscape", "Mountain peak at twilight"],
         price: { eur: "8,99 €", xof: "5 500 XOF" },
         count: "4 prints",
-        buyInternational: "Buy international",
-        buyLocal: "Benin / AOF"
+        buy: "Buy"
       },
       "violet-nebula": {
         name: "Violet Nebula",
@@ -44,8 +43,7 @@ window.I18N = {
         alts: ["Gas giant with rings", "Nebula gas clouds and stars", "Planet in deep space", "Dark deep-sky field"],
         price: { eur: "6,99 €", xof: "4 500 XOF" },
         count: "4 prints",
-        buyInternational: "Buy international",
-        buyLocal: "Benin / AOF"
+        buy: "Buy"
       },
       "wet-forest": {
         name: "Wet Forest",
@@ -53,8 +51,7 @@ window.I18N = {
         alts: ["Boreal forest in autumn", "Forest during blue hour", "Spruce forest at dawn", "Sunlight illuminating ferns"],
         price: { eur: "14,99 €", xof: "9 000 XOF" },
         count: "4 prints",
-        buyInternational: "Buy international",
-        buyLocal: "Benin / AOF"
+        buy: "Buy"
       },
       "calm-wall-collection": {
         name: "The Calm Wall",
@@ -65,7 +62,6 @@ window.I18N = {
         count: "12 prints",
         save: "Save vs. singles",
         buyBundle: "Buy the bundle",
-        buyLocal: "Benin / AOF"
       },
 
       "wild-life": {
@@ -74,8 +70,7 @@ window.I18N = {
         alts: ["Bird in the evening sky", "Deer in the forest", "Elephant in the savanna", "Lion portrait", "Sea turtle surfacing"],
         price: { eur: "11,99 €", xof: "7 000 XOF" },
         count: "5 prints",
-        buyInternational: "Buy international",
-        buyLocal: "Benin / AOF"
+        buy: "Buy"
       },
       "wedding-dress": {
         name: "The Wedding Dress",
@@ -83,8 +78,7 @@ window.I18N = {
         alts: ["Wedding dress 01", "Wedding dress 02", "Wedding dress 03", "Wedding dress 04"],
         price: { eur: "9,99 €", xof: "5 500 XOF" },
         count: "4 prints",
-        buyInternational: "Buy international",
-        buyLocal: "Benin / AOF"
+        buy: "Buy"
       },
       "flowers": {
         name: "Flowers",
@@ -92,8 +86,7 @@ window.I18N = {
         alts: ["Blooming peony", "Cherry branch at twilight", "Red tulips in grass", "Sunflowers in a field"],
         price: { eur: "9,99 €", xof: "5 500 XOF" },
         count: "4 prints",
-        buyInternational: "Buy international",
-        buyLocal: "Benin / AOF"
+        buy: "Buy"
       },
     },
     sizes: {
@@ -116,8 +109,8 @@ window.I18N = {
       intro: "Digital download. No shipping, no inventory.",
       steps: [
         { title: "Choose a collection", text: "Pick one collection of four or five prints, the twelve-print bundle, or the wildlife set. Choose US or A-series sizes inside the files." },
-        { title: "Pay", text: "International: card / PayPal through Whop. Benin / AOF: mobile money or card through FedaPay." },
-        { title: "Download", text: "International checkout: instant access. Local checkout: we send the download link by email or WhatsApp within a few hours (usually minutes)." }
+        { title: "Pay", text: "Pay by card or mobile money on a secure checkout." },
+        { title: "Download", text: "You get your download link by email immediately, or within a few hours if we need to verify the order." }
       ],
       noteTitle: "What’s included:",
       note: "Each print comes as PDF 8x10, 11x14, 16x20, A4 and A3 at 300 dpi, plus a JPG 3000x3750. A collection has four prints, the wildlife set five, the bundle twelve. Personal, non-commercial use only. Files are not resalable or redistributable."
@@ -134,7 +127,7 @@ window.I18N = {
       local: "Benin / West Africa"
     },
     mail: {
-      subject: "Order {name} — {region}",
+      subject: "Order {name}",
       greeting: "Hello,",
       line1: "I would like to purchase: {name}",
       line2: "Region: {region}",
@@ -174,8 +167,7 @@ window.I18N = {
         alts: ["Pleine lune et étoiles", "Surface lunaire", "Lune au-dessus d’un paysage montagneux", "Cime au crépuscule"],
         price: { eur: "8,99 €", xof: "5 500 XOF" },
         count: "4 impressions",
-        buyInternational: "Acheter international",
-        buyLocal: "Bénin / AOF"
+        buy: "Acheter"
       },
       "violet-nebula": {
         name: "Nebuleuse Violette",
@@ -183,8 +175,7 @@ window.I18N = {
         alts: ["Géante gazeux avec anneaux", "Nébuleuse de gaz et d’étoiles", "Planète dans l’espace profond", "Champ sombre de fond univers"],
         price: { eur: "6,99 €", xof: "4 500 XOF" },
         count: "4 impressions",
-        buyInternational: "Acheter international",
-        buyLocal: "Bénin / AOF"
+        buy: "Acheter"
       },
       "wet-forest": {
         name: "Forêt Humide",
@@ -192,8 +183,7 @@ window.I18N = {
         alts: ["Forêt boréale en automne", "Forêt à l’heure bleue", "Forêt d’épicéa à l’aube", "Soleil illuminant les fougères"],
         price: { eur: "14,99 €", xof: "9 000 XOF" },
         count: "4 impressions",
-        buyInternational: "Acheter international",
-        buyLocal: "Bénin / AOF"
+        buy: "Acheter"
       },
       "calm-wall-collection": {
         name: "Le Mur Calme",
@@ -204,7 +194,6 @@ window.I18N = {
         count: "12 impressions",
         save: "Économie vs. unités",
         buyBundle: "Acheter le bundle",
-        buyLocal: "Bénin / AOF"
       },
 
       "wild-life": {
@@ -213,8 +202,7 @@ window.I18N = {
         alts: ["Oiseau dans un ciel du soir", "Cerf dans une forêt", "Éléphant en savane", "Portrait de lion", "Tortue marine"],
         price: { eur: "11,99 €", xof: "7 000 XOF" },
         count: "5 impressions",
-        buyInternational: "Acheter international",
-        buyLocal: "Bénin / AOF"
+        buy: "Acheter"
       },
       "wedding-dress": {
         name: "La Robe de Mariage",
@@ -222,8 +210,7 @@ window.I18N = {
         alts: ["Robe de mariage 01", "Robe de mariage 02", "Robe de mariage 03", "Robe de mariage 04"],
         price: { eur: "9,99 €", xof: "5 500 XOF" },
         count: "4 impressions",
-        buyInternational: "Acheter international",
-        buyLocal: "Bénin / AOF"
+        buy: "Acheter"
       },
       "flowers": {
         name: "Fleurs",
@@ -231,8 +218,7 @@ window.I18N = {
         alts: ["Péonie en fleur", "Branche de cerisier au crépuscule", "Tulipes rouges dans l’herbe", "Tournesols en champ"],
         price: { eur: "9,99 €", xof: "5 500 XOF" },
         count: "4 impressions",
-        buyInternational: "Acheter international",
-        buyLocal: "Bénin / AOF"
+        buy: "Acheter"
       },
     },
     sizes: {
@@ -255,8 +241,8 @@ window.I18N = {
       intro: "Téléchargement numérique. Aucune livraison, aucun stock.",
       steps: [
         { title: "Choisissez une collection", text: "Une collection de quatre ou cinq impressions, le bundle de douze ou la série faune sauvage. Choisissez les tailles US ou A dans les fichiers." },
-        { title: "Payez", text: "International : carte / PayPal via Whop. Bénin / AOF : mobile money ou carte via FedaPay." },
-        { title: "Téléchargez", text: "Paiement international : accès immédiat. Paiement local : nous envoyons le lien par email ou WhatsApp dans les heures qui suivent (souvent en minutes)." }
+        { title: "Payez", text: "Paiement par carte ou mobile money sur un tunnel sécurisé." },
+        { title: "Téléchargez", text: "Vous recevez votre lien de téléchargement par e-mail immédiatement, ou sous quelques heures si nous devons vérifier la commande." }
       ],
       noteTitle: "Ce qui est inclus :",
       note: "Chaque impression est fournie en PDF 8x10, 11x14, 16x20, A4 et A3 en 300 dpi, plus un JPG 3000x3750. Une collection contient quatre impressions, la série faune sauvage cinq, le bundle, douze. Usage personnel et non commercial uniquement. Les fichiers ne peuvent ni être revendus ni être redistribués."
@@ -273,7 +259,7 @@ window.I18N = {
       local: "Bénin / Afrique de l’Ouest"
     },
     mail: {
-      subject: "Commande {name} — {region}",
+      subject: "Commande {name}",
       greeting: "Bonjour,",
       line1: "Je souhaite acquérir : {name}",
       line2: "Zone : {region}",
@@ -313,8 +299,7 @@ window.I18N = {
         alts: ["Luna llena y estrellas", "Superficie lunar", "Luna sobre un paisaje montañoso", "Cumbre al atardecer"],
         price: { eur: "8,99 €", xof: "5 500 XOF" },
         count: "4 estampas",
-        buyInternational: "Comprar internacional",
-        buyLocal: "Benin / UEMOA"
+        buy: "Comprar"
       },
       "violet-nebula": {
         name: "Nebulosa Violeta",
@@ -322,8 +307,7 @@ window.I18N = {
         alts: ["Gigante gaseoso con anillos", "Nebulosa de gas y estrellas", "Planeta en el espacio profundo", "Campo oscuro de fondo celeste"],
         price: { eur: "6,99 €", xof: "4 500 XOF" },
         count: "4 estampas",
-        buyInternational: "Comprar internacional",
-        buyLocal: "Benin / UEMOA"
+        buy: "Comprar"
       },
       "wet-forest": {
         name: "Bosque Húmedo",
@@ -331,8 +315,7 @@ window.I18N = {
         alts: ["Bosque boreal en otoño", "Bosque a la hora azul", "Bosque de abetos al amanecer", "Sol iluminando helechos"],
         price: { eur: "14,99 €", xof: "9 000 XOF" },
         count: "4 estampas",
-        buyInternational: "Comprar internacional",
-        buyLocal: "Benin / UEMOA"
+        buy: "Comprar"
       },
       "calm-wall-collection": {
         name: "La Pared Calma",
@@ -343,7 +326,6 @@ window.I18N = {
         count: "12 estampas",
         save: "Ahorro frente a por separado",
         buyBundle: "Comprar el pack",
-        buyLocal: "Benin / UEMOA"
       },
 
       "wild-life": {
@@ -352,8 +334,7 @@ window.I18N = {
         alts: ["Ave en el cielo del atardecer", "Ciervo en un bosque", "Elefante en la sabana", "Retrato de león", "Tortuga marina"],
         price: { eur: "11,99 €", xof: "7 000 XOF" },
         count: "5 estampas",
-        buyInternational: "Comprar internacional",
-        buyLocal: "Benin / UEMOA"
+        buy: "Comprar"
       },
       "wedding-dress": {
         name: "El Vestido de Novia",
@@ -361,8 +342,7 @@ window.I18N = {
         alts: ["Vestido de novia 01", "Vestido de novia 02", "Vestido de novia 03", "Vestido de novia 04"],
         price: { eur: "9,99 €", xof: "5 500 XOF" },
         count: "4 estampas",
-        buyInternational: "Comprar internacional",
-        buyLocal: "Benin / UEMOA"
+        buy: "Comprar"
       },
       "flowers": {
         name: "Flores",
@@ -370,8 +350,7 @@ window.I18N = {
         alts: ["Peonía en flor", "Rama de cerezo al atardecer", "Tulipanes rojos en el césped", "Girasoles en un campo"],
         price: { eur: "9,99 €", xof: "5 500 XOF" },
         count: "4 estampas",
-        buyInternational: "Comprar internacional",
-        buyLocal: "Benin / UEMOA"
+        buy: "Comprar"
       },
     },
     sizes: {
@@ -394,8 +373,8 @@ window.I18N = {
       intro: "Descarga digital. Sin envío, sin inventario.",
       steps: [
         { title: "Elige una colección", text: "Elige una colección de cuatro o cinco estampas, el pack de doce o el set de fauna. Elige tamaños US o serie A dentro de los archivos." },
-        { title: "Paga", text: "Internacional: tarjeta / PayPal mediante Whop. Benin / UEMOA: dinero móvil o tarjeta mediante FedaPay." },
-        { title: "Descarga", text: "Compra internacional: acceso inmediato. Compra local: enviamos el enlace por correo o WhatsApp en horario (a menudo minutos)." }
+        { title: "Paga", text: "Pago con tarjeta o dinero móvil en un pago seguro." },
+        { title: "Descarga", text: "Recibes tu enlace por correo al instante o en unas horas si necesitamos verificar el pedido." }
       ],
       noteTitle: "Qué incluye:",
       note: "Cada estampa incluye PDF 8x10, 11x14, 16x20, A4 y A3 a 300 dpi, más un JPG 3000x3750. Una colección tiene cuatro estampas, el set de fauna cinco, el pack, doce. Uso personal y no comercial único. Los archivos no se pueden revender ni redistribuir."
@@ -412,7 +391,7 @@ window.I18N = {
       local: "Benin / África Occidental"
     },
     mail: {
-      subject: "Pedido {name} — {region}",
+      subject: "Pedido {name}",
       greeting: "Hola,",
       line1: "Quisiera comprar: {name}",
       line2: "Zona: {region}",
@@ -452,8 +431,7 @@ window.I18N = {
         alts: ["Lua cheia e estrelas", "Superfície lunar", "Lua sobre um paisagem montanhosa", "Cresta ao pôr do sol"],
         price: { eur: "8,99 €", xof: "5 500 XOF" },
         count: "4 impressões",
-        buyInternational: "Comprar internacional",
-        buyLocal: "Benin / AOF"
+        buy: "Comprar"
       },
       "violet-nebula": {
         name: "Nebulosa Violeta",
@@ -461,8 +439,7 @@ window.I18N = {
         alts: ["Gigante gasoso com anéis", "Nebulosa de gás e estrelas", "Planeta no espaço profundo", "Campo escuro de fundo celeste"],
         price: { eur: "6,99 €", xof: "4 500 XOF" },
         count: "4 impressões",
-        buyInternational: "Comprar internacional",
-        buyLocal: "Benin / AOF"
+        buy: "Comprar"
       },
       "wet-forest": {
         name: "Floresta Úmida",
@@ -470,8 +447,7 @@ window.I18N = {
         alts: ["Floresta boreal no outono", "Floresta à hora azul", "Floresta de eitom ao amanecer", "Sol iluminando samambaias"],
         price: { eur: "14,99 €", xof: "9 000 XOF" },
         count: "4 impressões",
-        buyInternational: "Comprar internacional",
-        buyLocal: "Benin / AOF"
+        buy: "Comprar"
       },
       "calm-wall-collection": {
         name: "A Parede Calma",
@@ -482,7 +458,6 @@ window.I18N = {
         count: "12 impressões",
         save: "Economia vs. unidades",
         buyBundle: "Comprar o pacote",
-        buyLocal: "Benin / AOF"
       },
 
       "wild-life": {
@@ -491,8 +466,7 @@ window.I18N = {
         alts: ["Ave no céu do fim de dia", "Cervo numa floresta", "Elefante na savana", "Retrato de leão", "Tartaruga marina"],
         price: { eur: "11,99 €", xof: "7 000 XOF" },
         count: "5 impressões",
-        buyInternational: "Comprar internacional",
-        buyLocal: "Benin / AOF"
+        buy: "Comprar"
       },
       "wedding-dress": {
         name: "O Vestido de Casamento",
@@ -500,8 +474,7 @@ window.I18N = {
         alts: ["Vestido de casamento 01", "Vestido de casamento 02", "Vestido de casamento 03", "Vestido de casamento 04"],
         price: { eur: "9,99 €", xof: "5 500 XOF" },
         count: "4 impressões",
-        buyInternational: "Comprar internacional",
-        buyLocal: "Benin / AOF"
+        buy: "Comprar"
       },
       "flowers": {
         name: "Flores",
@@ -509,8 +482,7 @@ window.I18N = {
         alts: ["Peónia em flor", "Ramo de cereja ao crepúsculo", "Tulipas vermelhas no relvado", "Girassóis num campo"],
         price: { eur: "9,99 €", xof: "5 500 XOF" },
         count: "4 impressões",
-        buyInternational: "Comprar internacional",
-        buyLocal: "Benin / AOF"
+        buy: "Comprar"
       },
     },
     sizes: {
@@ -533,8 +505,8 @@ window.I18N = {
       intro: "Transferência digital. Sem envio, sem estoque.",
       steps: [
         { title: "Escolha uma coleção", text: "Escolha uma coleção de quatro ou cinco impressões, o pacote de doze ou o conjunto de fauna. Escolha tamanhos US ou série A nos ficheiros." },
-        { title: "Pague", text: "Internacional: cartão / PayPal via Whop. Benin / AOF: dinheiro móvel ou cartão via FedaPay." },
-        { title: "Transfira", text: "Compra internacional: acesso imediato. Compra local: enviamos o link por e-mail ou WhatsApp em poucas horas (normalmente minutos)." }
+        { title: "Pague", text: "Pagamento por cartão ou dinheiro móvel num pagamento seguro." },
+        { title: "Transfira", text: "Recebes o teu link por e-mail de imediato ou em poucas horas se precisarmos de confirmar o pedido." }
       ],
       noteTitle: "O que está incluído:",
       note: "Cada impressão vem em PDF 8x10, 11x14, 16x20, A4 e A3 em 300 dpi, mais um JPG 3000x3750. Uma coleção tem quatro impressões, o conjunto de fauna cinco, o pacote, doze. Uso pessoal e não comercial apenas. Os ficheiros não podem ser revendidos ou redistribuídos."
@@ -551,7 +523,7 @@ window.I18N = {
       local: "Benin / África Ocidental"
     },
     mail: {
-      subject: "Encomenda {name} — {region}",
+      subject: "Encomenda {name}",
       greeting: "Olá,",
       line1: "Gostaria de comprar: {name}",
       line2: "Zona: {region}",
@@ -590,8 +562,7 @@ window.I18N = {
         alts: ["Luna piena e stelle", "Superficie lunare", "Luna sopra un paesaggio montano", "Cresta al tramonto"],
         price: { eur: "8,99 €", xof: "5 500 XOF" },
         count: "4 stampe",
-        buyInternational: "Acquista internazionale",
-        buyLocal: "Benin / CAF"
+        buy: "Acquista"
       },
       "violet-nebula": {
         name: "Nebulosa Violetta",
@@ -599,8 +570,7 @@ window.I18N = {
         alts: ["Gigante gassoso con anelli", "Nebulosa di gas e stelle", "Pianeta nello spazio profondo", "Campo scuro di fondo celestiale"],
         price: { eur: "6,99 €", xof: "4 500 XOF" },
         count: "4 stampe",
-        buyInternational: "Acquista internazionale",
-        buyLocal: "Benin / CAF"
+        buy: "Acquista"
       },
       "wet-forest": {
         name: "Bosco Umido",
@@ -608,8 +578,7 @@ window.I18N = {
         alts: ["Foresta boreale in autunno", "Foresta all’ora blu", "Foresta di abete all’alba", "Sole che illumina le felci"],
         price: { eur: "14,99 €", xof: "9 000 XOF" },
         count: "4 stampe",
-        buyInternational: "Acquista internazionale",
-        buyLocal: "Benin / CAF"
+        buy: "Acquista"
       },
       "calm-wall-collection": {
         name: "Il Muro Calmo",
@@ -620,7 +589,6 @@ window.I18N = {
         count: "12 stampe",
         save: "Risparmio vs. singoli",
         buyBundle: "Acquista il pacchetto",
-        buyLocal: "Benin / CAF"
       },
 
       "wild-life": {
@@ -629,8 +597,7 @@ window.I18N = {
         alts: ["Uccello nel cielo del tramonto", "Cervo in un bosco", "Elefante nella savana", "Ritratto di leone", "Tartaruga marina"],
         price: { eur: "11,99 €", xof: "7 000 XOF" },
         count: "5 stampe",
-        buyInternational: "Acquista internazionale",
-        buyLocal: "Benin / CAF"
+        buy: "Acquista"
       },
 
       "wedding-dress": {
@@ -639,8 +606,7 @@ window.I18N = {
         alts: ["Abito da sposa 01", "Abito da sposa 02", "Abito da sposa 03", "Abito da sposa 04"],
         price: { eur: "9,99 €", xof: "5 500 XOF" },
         count: "4 stampe",
-        buyInternational: "Acquista internazionale",
-        buyLocal: "Benin / CAF"
+        buy: "Acquista"
       },
       "flowers": {
         name: "Fiori",
@@ -648,8 +614,7 @@ window.I18N = {
         alts: ["Peonia in fiore", "Ramo di ciliegio al tramonto", "Tulipani rossi nell’erba", "Girasoli in un campo"],
         price: { eur: "9,99 €", xof: "5 500 XOF" },
         count: "4 stampe",
-        buyInternational: "Acquista internazionale",
-        buyLocal: "Benin / CAF"
+        buy: "Acquista"
       },
     },
     sizes: {
@@ -672,8 +637,8 @@ window.I18N = {
       intro: "Download digital. Nessuna spedizione, nessun magazzino.",
       steps: [
         { title: "Scegli una collezione", text: "Scegli una collezione di quattro o cinque stampe, il pacchetto di dodici o il set di fauna. Scegli dimensioni US o serie A nei file." },
-        { title: "Paga", text: "Internazionale: carta / PayPal tramite Whop. Benin / CAF: denaro mobile o carta tramite FedaPay." },
-        { title: "Scarica", text: "Acquisto internazionale: accesso immediato. Acquisto locale: inviamo il link via e-mail o WhatsApp entro pochi ore (spesso minuti)." }
+        { title: "Paga", text: "Pagamento con carta o mobile money su un checkout sicuro." },
+        { title: "Scarica", text: "Ricevi il link via e-mail immediatamente o entro qualche ora se serve verificare l'ordine." }
       ],
       noteTitle: "Cosa è incluso:",
       note: "Ogni stampa è disponibile in PDF 8x10, 11x14, 16x20, A4 e A3 a 300 dpi, più un JPG 3000x3750. Una collezione ha quattro stampe, il set di fauna cinque, il pacchetto, dodici. Uso personale e non commerciale solo. I file non sono rivendibili né ridistribuibili."
@@ -690,7 +655,7 @@ window.I18N = {
       local: "Benin / Africa occidentale"
     },
     mail: {
-      subject: "Ordine {name} — {region}",
+      subject: "Ordine {name}",
       greeting: "Ciao,",
       line1: "Vorrei acquistare: {name}",
       line2: "Zona: {region}",

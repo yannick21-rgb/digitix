@@ -1,25 +1,14 @@
-// Digitixx — checkout links.
-// Replace the empty strings with the real Whop / FedaPay URLs before launching.
-// Examples:
-// international: "https://whop.com/checkout/plan_xxxxxxx"
-// local:         "https://pay.fedapay.com/..." or a Yaburu.shop product link
+// Digitixx — one checkout link per product.
+// Paste a single Chariow/Stripe checkout URL per product. If it is empty,
+// the button opens a pre-filled order email instead.
 const LINKS = {
-  "moon-mountain": {
-    international: "https://whop.com/checkout/plan_5vbMsc7nlyasm",
-    local: ""
-  },
-  "violet-nebula": {
-    international: "",
-    local: ""
-  },
-  "wet-forest": {
-    international: "",
-    local: ""
-  },
-  "calm-wall-collection": {
-    international: "",
-    local: ""
-  }
+  "moon-mountain": { url: "" },
+  "violet-nebula": { url: "" },
+  "wet-forest": { url: "" },
+  "wild-life": { url: "" },
+  "wedding-dress": { url: "" },
+  "flowers": { url: "" },
+  "calm-wall-collection": { url: "" }
 };
 
 const CONTACT_EMAIL = "yannickhoundonou11@gmail.com";
@@ -29,18 +18,16 @@ function currentT() {
   return (window.I18N && window.I18N[lang]) || window.I18N.en;
 }
 
-function buy(key, region) {
+function buy(key) {
   const t = currentT();
-  const url = LINKS[key] && LINKS[key][region];
+  const url = LINKS[key] && LINKS[key].url;
   if (!url) {
     const product = (t.products && t.products[key]) || { name: key };
-    const regionLabel = region === "international" ? t.region.international : t.region.local;
-    const subject = t.mail.subject.replace("{name}", product.name).replace("{region}", regionLabel);
+    const subject = t.mail.subject.replace("{name}", product.name);
     const body = [
       t.mail.greeting,
       "",
       t.mail.line1.replace("{name}", product.name),
-      t.mail.line2.replace("{region}", regionLabel),
       "",
       t.mail.line3,
       ""
