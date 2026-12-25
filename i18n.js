@@ -10,13 +10,13 @@ window.I18N = {
       ogTitle: "Digitixx — Minimalist digital wall art",
       ogDescription: "Three collections, four prints each: a pastel moon, a violet nebula and a quiet forest. 300 dpi, US and A-series, instant download."
     },
-    banner: "Five collections are live — four prints in each, plus a five-print wildlife set. The Calm Wall bundle has the first twelve.",
+    banner: "Six collections are live — four prints in each, plus a five-print wildlife set. The Calm Wall bundle has the first twelve.",
     brandTagline: "Digital wall art",
     nav: { collections: "Collections", sizes: "Sizes", how: "How it works" },
     hero: {
       eyebrow: "Digital prints · 4 or 5 per collection · 300 dpi",
       title: "Wall art that makes a room slower.",
-      lead: "Five collections — a moon, a nebula, a forest, a wedding dress and a wildlife series — with four prints in each, plus five wildlife prints. Made for bedrooms, offices and living rooms. Download, print, frame.",
+      lead: "Six collections — a moon, a nebula, a forest, flowers, a wedding dress and a wildlife series — with four prints in each, plus five wildlife prints. Made for bedrooms, offices and living rooms. Download, print, frame.",
       shop: "Shop the collections",
       sizes: "See sizes",
       note: "Instant digital download. Personal use only. No physical item is shipped.",
@@ -25,7 +25,7 @@ window.I18N = {
     },
     collections: {
       eyebrow: "Collections",
-      title: "Five collections",
+      title: "Six collections",
       intro: "Four or five prints in each. Pick one collection, the twelve-print bundle, or the wildlife set. Every file is 300 dpi, with no text, signature or frame."
     },
     products: {
@@ -86,6 +86,15 @@ window.I18N = {
         buyInternational: "Buy international",
         buyLocal: "Benin / AOF"
       },
+      "flowers": {
+        name: "Flowers",
+        description: "Four flower artworks: a blooming peony macro, a cherry branch against the twilight sky, red tulips in grass and sunflowers in a field. Bright, calm pieces for a living room, office or bedroom.",
+        alts: ["Blooming peony", "Cherry branch at twilight", "Red tulips in grass", "Sunflowers in a field"],
+        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        count: "4 prints",
+        buyInternational: "Buy international",
+        buyLocal: "Benin / AOF"
+      },
     },
     sizes: {
       eyebrow: "Sizes & files",
@@ -140,13 +149,13 @@ window.I18N = {
       ogTitle: "Digitixx — Art mural numérique minimaliste",
       ogDescription: "Trois collections, quatre impressions chacune : une lune pastel, une nébuleuse violette et une forêt tranquille. 300 dpi, tailles US et A, téléchargement immédiat."
     },
-    banner: "Cinq collections en ligne — quatre impressions chacune, plus une série de cinq impressions faune sauvage. Le bundle Le Mur Calme contient les douze premières.",
+    banner: "Six collections en ligne — quatre impressions chacune, plus une série de cinq impressions faune sauvage. Le bundle Le Mur Calme contient les douze premières.",
     brandTagline: "Art mural numérique",
     nav: { collections: "Collections", sizes: "Tailles", how: "Comment ça marche" },
     hero: {
       eyebrow: "Impressions numériques · 4 ou 5 par collection · 300 dpi",
       title: "Des affiches qui rendent une pièce plus calme.",
-      lead: "Cinq collections — une lune, une nébuleuse, une forêt, une robe de mariage et une série faune sauvage — avec quatre impressions chacune, plus cinq impressions de faune. Pour les chambres, les bureaux et les séjours. Téléchargez, imprimez, encadrez.",
+      lead: "Six collections — une lune, une nébuleuse, une forêt, des fleurs, une robe de mariage et une série faune sauvage — avec quatre impressions chacune, plus cinq impressions de faune. Pour les chambres, les bureaux et les séjours. Téléchargez, imprimez, encadrez.",
       shop: "Voir les collections",
       sizes: "Voir les tailles",
       note: "Téléchargement immédiat. Usage personnel uniquement. Aucun objet physique n’est expédié.",
@@ -155,7 +164,7 @@ window.I18N = {
     },
     collections: {
       eyebrow: "Collections",
-      title: "Cinq collections",
+      title: "Six collections",
       intro: "Quatre ou cinq impressions par collection. Choisissez une collection, le bundle de douze ou la série faune sauvage. Tous les fichiers sont en 300 dpi, sans texte, signature ni cadre."
     },
     products: {
@@ -216,6 +225,15 @@ window.I18N = {
         buyInternational: "Acheter international",
         buyLocal: "Bénin / AOF"
       },
+      "flowers": {
+        name: "Fleurs",
+        description: "Quatre artworks floraux : un macro de péonie en fleur, une branche de cerisier contre le ciel du crépuscule, des tulipes rouges dans l’herbe et des tournesols en champ. Des pièces vives et calmes pour le salon, le bureau ou la chambre.",
+        alts: ["Péonie en fleur", "Branche de cerisier au crépuscule", "Tulipes rouges dans l’herbe", "Tournesols en champ"],
+        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        count: "4 impressions",
+        buyInternational: "Acheter international",
+        buyLocal: "Bénin / AOF"
+      },
     },
     sizes: {
       eyebrow: "Tailles & fichiers",
@@ -270,13 +288,13 @@ window.I18N = {
       ogTitle: "Digitixx — Arte mural digital minimalista",
       ogDescription: "Tres colecciones, cuatro estampas cada una: una luna pastel, una nebulosa violeta y un bosque tranquilo. 300 dpi, tamaños US y A, descarga inmediata."
     },
-    banner: "Cinco colecciones en línea — cuatro estampas cada una, más un set de cinco estampas de fauna silvestre. El pack The Calm Wall incluye las doce primeras.",
+    banner: "Six colecciones en línea — cuatro estampas cada una, más un set de cinco estampas de fauna silvestre. El pack The Calm Wall incluye las doce primeras.",
     brandTagline: "Arte mural digital",
     nav: { collections: "Colecciones", sizes: "Tamaños", how: "Cómo funciona" },
     hero: {
       eyebrow: "Estampas digitales · 4 o 5 por colección · 300 dpi",
       title: "Arte mural que hace más lenta una habitación.",
-      lead: "Cinco colecciones — una luna, una nebulosa, un bosque, un vestido de novia y una serie de fauna silvestre — con cuatro estampas cada una, más cinco estampas de fauna. Para dormitorios, escritorios y salones. Descarga, imprime, enmarca.",
+      lead: "Six colecciones — una luna, una nebulosa, un bosque, flores, un vestido de novia y una serie de fauna silvestre — con cuatro estampas cada una, más cinco estampas de fauna. Para dormitorios, escritorios y salones. Descarga, imprime, enmarca.",
       shop: "Ver las colecciones",
       sizes: "Ver tamaños",
       note: "Descarga inmediata. Uso personal único. No se envía ningún objeto físico.",
@@ -285,7 +303,7 @@ window.I18N = {
     },
     collections: {
       eyebrow: "Colecciones",
-      title: "Cinco colecciones",
+      title: "Six colecciones",
       intro: "Cuatro o cinco estampas por colección. Elige una colección, el pack de doce o el set de fauna. Todos los archivos son 300 dpi, sin texto, firma ni marco."
     },
     products: {
@@ -346,6 +364,15 @@ window.I18N = {
         buyInternational: "Comprar internacional",
         buyLocal: "Benin / UEMOA"
       },
+      "flowers": {
+        name: "Flores",
+        description: "Cuatro ilustraciones florales: un macro de peonía en flor, una rama de cerezo contra el cielo del atardecer, tulipanes rojos en el césped y girasoles en un campo. Piezas vivas y serenas para un salón, un escritorio o un dormitorio.",
+        alts: ["Peonía en flor", "Rama de cerezo al atardecer", "Tulipanes rojos en el césped", "Girasoles en un campo"],
+        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        count: "4 estampas",
+        buyInternational: "Comprar internacional",
+        buyLocal: "Benin / UEMOA"
+      },
     },
     sizes: {
       eyebrow: "Tamaños y archivos",
@@ -400,13 +427,13 @@ window.I18N = {
       ogTitle: "Digitixx — Arte mural digital minimalista",
       ogDescription: "Três coleções, quatro impressões cada uma: uma lua pastel, uma nebulosa violeta e uma floresta tranquila. 300 dpi, tamanhos US e A, transferência imediata."
     },
-    banner: "Cinco coleções online — quatro impressões cada uma, mais um conjunto de cinco impressões de fauna selvagem. O pacote The Calm Wall traz as doze primeiras.",
+    banner: "Six coleções online — quatro impressões cada uma, mais um conjunto de cinco impressões de fauna selvagem. O pacote The Calm Wall traz as doze primeiras.",
     brandTagline: "Arte mural digital",
     nav: { collections: "Coleções", sizes: "Tamanhos", how: "Como funciona" },
     hero: {
       eyebrow: "Impressões digitais · 4 ou 5 por coleção · 300 dpi",
       title: "Arte mural que deixa um ambiente mais calmo.",
-      lead: "Cinco coleções — uma lua, uma nebulosa, uma floresta, um vestido de casamento e uma série de fauna selvagem — com quatro impressões cada uma, mais cinco impressões de fauna. Para quartos, escritórios e salas. Transfira, imprima, enquadre.",
+      lead: "Six coleções — uma lua, uma nebulosa, uma floresta, flores, um vestido de casamento e uma série de fauna selvagem — com quatro impressões cada uma, mais cinco impressões de fauna. Para quartos, escritórios e salas. Transfira, imprima, enquadre.",
       shop: "Ver as coleções",
       sizes: "Ver tamanhos",
       note: "Transferência imediata. Uso pessoal apenas. Nenhum artigo físico é enviado.",
@@ -415,7 +442,7 @@ window.I18N = {
     },
     collections: {
       eyebrow: "Coleções",
-      title: "Cinco coleções",
+      title: "Six coleções",
       intro: "Quatro ou cinco impressões por coleção. Escolha uma coleção, o pacote de doze ou o conjunto de fauna. Todos os ficheiros são 300 dpi, sem texto, assinatura ou moldura."
     },
     products: {
@@ -476,6 +503,15 @@ window.I18N = {
         buyInternational: "Comprar internacional",
         buyLocal: "Benin / AOF"
       },
+      "flowers": {
+        name: "Flores",
+        description: "Quatro ilustrações florais: um macro de peónia em flor, um ramo de cereja contra o céu do crepúsculo, tulipas vermelhas no relvado e girassóis num campo. Peças vivas e serenas para uma sala, uma escritório ou um quarto.",
+        alts: ["Peónia em flor", "Ramo de cereja ao crepúsculo", "Tulipas vermelhas no relvado", "Girassóis num campo"],
+        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        count: "4 impressões",
+        buyInternational: "Comprar internacional",
+        buyLocal: "Benin / AOF"
+      },
     },
     sizes: {
       eyebrow: "Tamanhos e ficheiros",
@@ -529,13 +565,13 @@ window.I18N = {
       ogTitle: "Digitixx — Arte murale digitale minimalista",
       ogDescription: "Tre collezioni, quattro stampe ciascuna: una luna pastel, una nebulosa violetta e un bosco tranquillo. 300 dpi, dimensioni US e A, download immediato."
     },
-    banner: "Cinque collezioni in linea — quattro stampe ciascuna, più un set di cinque stampe di fauna selvatica. Il pacchetto The Calm Wall include le dodici prime.",
+    banner: "Six collezioni in linea — quattro stampe ciascuna, più un set di cinque stampe di fauna selvatica. Il pacchetto The Calm Wall include le dodici prime.",
     brandTagline: "Arte murale digital",
     nav: { collections: "Collezioni", sizes: "Dimensioni", how: "Come funziona" },
     hero: {
       eyebrow: "Stampe digitali · 4 o 5 per collezione · 300 dpi",
       title: "Arte murale che rende una stanza più lenta.",
-      lead: "Cinque collezioni — una luna, una nebulosa, un bosco, un abito da sposa e una serie di fauna selvatica — con quattro stampe ciascuna, più cinque stampe di fauna. Per camere, uffici e salotti. Scarica, stampa, inquadra.",
+      lead: "Six collezioni — una luna, una nebulosa, un bosco, fiori, un abito da sposa e una serie di fauna selvatica — con quattro stampe ciascuna, più cinque stampe di fauna. Per camere, uffici e salotti. Scarica, stampa, inquadra.",
       shop: "Scopri le collezioni",
       sizes: "Vedi le dimensioni",
       note: "Download immediato. Uso personale solo. Nessun oggetto fisico viene spedito.",
@@ -544,7 +580,7 @@ window.I18N = {
     },
     collections: {
       eyebrow: "Collezioni",
-      title: "Cinque collezioni",
+      title: "Six collezioni",
       intro: "Quattro o cinque stampe per collezione. Scegli una collezione, il pacchetto di dodici o il set di fauna. Tutti i file sono 300 dpi, senza testo, firma o cornice."
     },
     products: {
@@ -601,6 +637,15 @@ window.I18N = {
         name: "Il Vestito Da Sposa",
         description: "Quattro illustrazioni di abito da sposa: abiti I a IV in una palette di avorio e champagne. Illustrazioni editoriali calme e dettagliate, per una camera, un ufficio o un angolo cerimonia.",
         alts: ["Abito da sposa 01", "Abito da sposa 02", "Abito da sposa 03", "Abito da sposa 04"],
+        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        count: "4 stampe",
+        buyInternational: "Acquista internazionale",
+        buyLocal: "Benin / CAF"
+      },
+      "flowers": {
+        name: "Fiori",
+        description: "Quattro illustrazioni floreali: un macro di peonia in fiore, un ramo di ciliegio contro il cielo del tramonto, tulipani rossi nell’erba e girasoli in un campo. Pezze vive e serene per un salotto, un ufficio o una camera.",
+        alts: ["Peonia in fiore", "Ramo di ciliegio al tramonto", "Tulipani rossi nell’erba", "Girasoli in un campo"],
         price: { eur: "9,99 €", xof: "5 500 XOF" },
         count: "4 stampe",
         buyInternational: "Acquista internazionale",

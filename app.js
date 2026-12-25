@@ -1,7 +1,7 @@
 /* Digitixx — renders the whole page from window.I18N.
    One source of truth; switching language re-renders every section at once. */
 (function () {
-  const ORDER = ["moon-mountain","violet-nebula","wet-forest","wild-life","wedding-dress","calm-wall-collection"];
+  const ORDER = ["moon-mountain","violet-nebula","wet-forest","wild-life","wedding-dress","flowers","calm-wall-collection"];
   const LABELS = { en: "English", fr: "Français", es: "Español", pt: "Português", it: "Italiano" };
 
   function text(id, value) {
