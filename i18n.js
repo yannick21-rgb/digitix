@@ -59,7 +59,7 @@ window.I18N = {
       "calm-wall-collection": {
         name: "The Calm Wall",
         description: "Twelve prints from the first three collections: Moon & Mountain (4), Violet Nebula (4) and Wet Forest (4). One wall, three moods, a whole room.",
-        alts: ["Twelve prints from the three collections shown together"],
+        alts: ["Moon and Mountain", "Violet Nebula", "Wet Forest"],
         price: { eur: "24,99 €", xof: "15 000 XOF" },
         badge: "Best value",
         count: "12 prints",
@@ -198,7 +198,7 @@ window.I18N = {
       "calm-wall-collection": {
         name: "Le Mur Calme",
         description: "Douze impressions des trois premières collections : Lune sur la Montagne (4), Nebuleuse Violette (4) et Forêt Humide (4). Un mur, trois ambiances, une pièce entière.",
-        alts: ["Les douze impressions des trois collections accrochées ensemble"],
+        alts: ["Lune et Montagne", "Nebuleuse Violette", "Foret Humide"],
         price: { eur: "24,99 €", xof: "15 000 XOF" },
         badge: "La meilleure valeur",
         count: "12 impressions",
@@ -337,7 +337,7 @@ window.I18N = {
       "calm-wall-collection": {
         name: "La Pared Calma",
         description: "Doce estampas de las tres primeras colecciones: Luna y Montaña (4), Nebulosa Violeta (4) y Bosque Húmedo (4). Una pared, tres atmósferas, una habitación entera.",
-        alts: ["Las doce estampas de las tres colecciones colgadas juntas"],
+        alts: ["Luna y montaña", "Nebulosa violeta", "Bosque húmedo"],
         price: { eur: "24,99 €", xof: "15 000 XOF" },
         badge: "La mejor relación calidad-precio",
         count: "12 estampas",
@@ -476,7 +476,7 @@ window.I18N = {
       "calm-wall-collection": {
         name: "A Parede Calma",
         description: "Doze impressões das três primeiras coleções: Lua e Montanha (4), Nebulosa Violeta (4) e Floresta Úmida (4). Uma parede, três atmosferas, um ambiente inteiro.",
-        alts: ["As doze impressões das três coleções penduradas juntas"],
+        alts: ["Lua e montanha", "Nebulosa violeta", "Floresta úmida"],
         price: { eur: "24,99 €", xof: "15 000 XOF" },
         badge: "Melhor relação custo-benefício",
         count: "12 impressões",
@@ -614,7 +614,7 @@ window.I18N = {
       "calm-wall-collection": {
         name: "Il Muro Calmo",
         description: "Dodici stampe delle prime tre collezioni: Luna e Montagna (4), Nebulosa Violetta (4) e Bosco Umido (4). Un muro, tre atmosfere, una stanza intera.",
-        alts: ["Tutte e dodici le stampe delle tre collezioni appese insieme"],
+        alts: ["Luna e montagna", "Nebulosa violetta", "Bosco umido"],
         price: { eur: "24,99 €", xof: "15 000 XOF" },
         badge: "La migliore relazione qualità-prezzo",
         count: "12 stampe",

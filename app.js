@@ -17,13 +17,23 @@
   function card(key, t) {
     const p = t.products[key];
     const images = p.alts
-      .map((alt, i) => '<img src="images/' + key + "/" + String(i + 1).padStart(2, "0") + '.jpg" alt="' + alt + '">')
+      .map((alt, i) => '<figure class="print"><img src="images/' + key + "/" + String(i + 1).padStart(2, "0") + '.jpg" alt="' + alt + '"><figcaption>' + alt + "</figcaption></figure>")
       .join("");
 
     if (key === "calm-wall-collection") {
+      const shots = [
+        ["moon-mountain", p.alts[0]],
+        ["violet-nebula", p.alts[1]],
+        ["wet-forest", p.alts[2]],
+      ];
+      const images = shots
+        .map(function (shot) {
+          return '<figure class="print"><img src="images/' + shot[0] + "/01.jpg\" alt='" + shot[1] + "'><figcaption>" + shot[1] + "</figcaption></figure>";
+        })
+        .join("");
       return (
         '<article class="bundle">' +
-          '<div class="bundle-img"><img src="mockups/calm-wall-hero.jpg" alt="' + p.alts[0] + '"></div>' +
+          '<div class="bundle-images">' + images + "</div>" +
           '<div class="bundle-body">' +
             '<p class="eyebrow">' + p.badge + "</p>" +
             "<h3>" + p.name + "</h3>" +
@@ -115,23 +125,22 @@
     text("footerLicense", t.footer.license);
     text("footerContact", t.footer.contact);
 
-    document.querySelectorAll("#langSwitch button").forEach(function (b) {
-      b.setAttribute("aria-current", b.dataset.lang === lang ? "true" : "false");
-    });
+    const select = document.getElementById("langSelect");
+    if (select) select.value = lang;
   }
 
   function buildSwitcher() {
     const box = document.getElementById("langSwitch");
     if (!box) return;
-    box.innerHTML = Object.keys(LABELS)
-      .map(function (lang) {
-        return '<button type="button" data-lang="' + lang + '">' + LABELS[lang] + "</button>";
-      })
-      .join("");
-    box.querySelectorAll("button").forEach(function (b) {
-      b.addEventListener("click", function () {
-        setLang(b.dataset.lang, true);
-      });
+    box.innerHTML = '<select id="langSelect" aria-label="Language">' +
+      Object.keys(LABELS)
+        .map(function (lang) {
+          return '<option value="' + lang + '">' + LABELS[lang] + "</option>";
+        })
+        .join("") +
+      "</select>";
+    box.querySelector("select").addEventListener("change", function (e) {
+      setLang(e.target.value, true);
     });
   }
 
