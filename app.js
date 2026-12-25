@@ -17,7 +17,7 @@
   function card(key, t) {
     const p = t.products[key];
     const images = p.alts
-      .map((alt, i) => '<figure class="print"><img src="images/' + key + "/" + String(i + 1).padStart(2, "0") + '.jpg" alt="' + alt + '"><figcaption>' + alt + "</figcaption></figure>")
+      .map((alt, i) => '<figure class="print"><img src="images/' + key + "/" + String(i + 1).padStart(2, "0") + '.jpg" alt="' + alt + '" loading="lazy" decoding="async"><figcaption>' + alt + "</figcaption></figure>")
       .join("");
 
     if (key === "calm-wall-collection") {
@@ -28,7 +28,7 @@
       ];
       const images = shots
         .map(function (shot) {
-          return '<figure class="print"><img src="images/' + shot[0] + "/01.jpg\" alt='" + shot[1] + "'><figcaption>" + shot[1] + "</figcaption></figure>";
+          return '<figure class="print"><img src="images/' + shot[0] + "/01.jpg\" alt='" + shot[1] + "' loading=\"lazy\" decoding=\"async\"><figcaption>" + shot[1] + "</figcaption></figure>";
         })
         .join("");
       return (

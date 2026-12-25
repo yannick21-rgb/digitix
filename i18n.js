@@ -6,9 +6,9 @@ window.I18N = {
   en: {
     meta: {
       title: "Digitixx — Minimalist digital wall art",
-      description: "Three collections of minimalist wall art prints — moon, nebula and forest — with four prints in each. 300 dpi PDFs and JPGs, US sizes and A4/A3. Instant digital download.",
+      description: "Six collections of minimalist wall art prints — moon, nebula, forest, wedding dress, flowers and wildlife — with four prints in each (wildlife five). 300 dpi PDFs and JPGs, US sizes and A4/A3. Instant digital download.",
       ogTitle: "Digitixx — Minimalist digital wall art",
-      ogDescription: "Three collections, four prints each: a pastel moon, a violet nebula and a quiet forest. 300 dpi, US and A-series, instant download."
+      ogDescription: "Six collections, four prints each (wildlife five): moon, nebula, forest, wedding dress and flowers. 300 dpi, US and A-series, instant download."
     },
     banner: "Six collections are live — four prints in each, plus a five-print wildlife set. The Calm Wall bundle has the first twelve.",
     brandTagline: "Digital wall art",
@@ -20,8 +20,8 @@ window.I18N = {
       shop: "Shop the collections",
       sizes: "See sizes",
       note: "Instant digital download. Personal use only. No physical item is shipped.",
-      imageAlt: "Twelve minimalist prints hanging together on a wall",
-      imageNote: "The Calm Wall: 3 collections, 12 prints."
+      imageAlt: "Macro of a blooming peony",
+      imageNote: "Flowers — four prints, one of the six collections."
     },
     collections: {
       eyebrow: "Collections",
@@ -96,7 +96,7 @@ window.I18N = {
       th: { size: "Size", use: "Use case", aspect: "Aspect" },
       rows: [
         ["8x10 in", "Small prints, desks, galleries", "4:5"],
-        ["11x14 in", "Standard framed prints", "~8:11"],
+        ["11x14 in", "Standard framed prints", "11:14"],
         ["16x20 in", "Large walls, sofas, beds", "4:5"],
         ["A4", "Europe / A-series frames", "1:1.414"],
         ["A3", "Large Europe / A-series frames", "1:1.414"]
@@ -122,15 +122,10 @@ window.I18N = {
       license: "Personal use license.",
       contact: "Contact:"
     },
-    region: {
-      international: "international (US/Europe)",
-      local: "Benin / West Africa"
-    },
     mail: {
       subject: "Order {name}",
       greeting: "Hello,",
       line1: "I would like to purchase: {name}",
-      line2: "Region: {region}",
       line3: "Please confirm payment and the download link."
     }
   },
@@ -138,9 +133,9 @@ window.I18N = {
   fr: {
     meta: {
       title: "Digitixx — Art mural numérique minimaliste",
-      description: "Trois collections d’affiches murales minimalistes — lune, nébuleuse et forêt — avec quatre impressions par collection. PDFs 300 dpi et JPG, tailles US et A4/A3. Téléchargement immédiat.",
+      description: "Six collections d’affiches murales minimalistes — lune, nébuleuse, forêt, robe de mariage, fleurs et faune sauvage — avec quatre impressions par collection (cinq pour la faune). PDFs 300 dpi et JPG, tailles US et A4/A3. Téléchargement immédiat.",
       ogTitle: "Digitixx — Art mural numérique minimaliste",
-      ogDescription: "Trois collections, quatre impressions chacune : une lune pastel, une nébuleuse violette et une forêt tranquille. 300 dpi, tailles US et A, téléchargement immédiat."
+      ogDescription: "Six collections, quatre impressions chacune (cinq pour la faune) : une lune pastel, une nébuleuse violette, une forêt tranquille, une robe de mariage et des fleurs. 300 dpi, tailles US et A, téléchargement immédiat."
     },
     banner: "Six collections en ligne — quatre impressions chacune, plus une série de cinq impressions faune sauvage. Le bundle Le Mur Calme contient les douze premières.",
     brandTagline: "Art mural numérique",
@@ -152,8 +147,8 @@ window.I18N = {
       shop: "Voir les collections",
       sizes: "Voir les tailles",
       note: "Téléchargement immédiat. Usage personnel uniquement. Aucun objet physique n’est expédié.",
-      imageAlt: "Douze impressions minimalistes accrochées ensemble",
-      imageNote: "Le Mur Calme : 3 collections, 12 impressions."
+      imageAlt: "Macro d’une péonie en fleur",
+      imageNote: "Fleurs — quatre impressions, une des six collections."
     },
     collections: {
       eyebrow: "Collections",
@@ -170,7 +165,7 @@ window.I18N = {
         buy: "Acheter"
       },
       "violet-nebula": {
-        name: "Nebuleuse Violette",
+        name: "Nébuleuse Violette",
         description: "Quatre impressions cosmiques : un géant gazeux avec anneaux, une nébuleuse de gaz et d’étoiles, une planète dans l’espace profond et un champ sombre de fond univers. Un petit morceau de cosmos pour le salon ou le bureau.",
         alts: ["Géante gazeux avec anneaux", "Nébuleuse de gaz et d’étoiles", "Planète dans l’espace profond", "Champ sombre de fond univers"],
         price: { eur: "6,99 €", xof: "4 500 XOF" },
@@ -187,8 +182,8 @@ window.I18N = {
       },
       "calm-wall-collection": {
         name: "Le Mur Calme",
-        description: "Douze impressions des trois premières collections : Lune sur la Montagne (4), Nebuleuse Violette (4) et Forêt Humide (4). Un mur, trois ambiances, une pièce entière.",
-        alts: ["Lune et Montagne", "Nebuleuse Violette", "Foret Humide"],
+        description: "Douze impressions des trois premières collections : Lune sur la Montagne (4), Nébuleuse Violette (4) et Forêt Humide (4). Un mur, trois ambiances, une pièce entière.",
+        alts: ["Lune et Montagne", "Nébuleuse Violette", "Forêt Humide"],
         price: { eur: "24,99 €", xof: "15 000 XOF" },
         badge: "La meilleure valeur",
         count: "12 impressions",
@@ -228,7 +223,7 @@ window.I18N = {
       th: { size: "Taille", use: "Usage", aspect: "Ratio" },
       rows: [
         ["8x10 po", "Petites impressions, bureaux, galeries", "4:5"],
-        ["11x14 po", "Impressions encadrées standard", "~8:11"],
+        ["11x14 po", "Impressions encadrées standard", "11:14"],
         ["16x20 po", "Grands murs, canapés, lits", "4:5"],
         ["A4", "Cadres Europe / série A", "1:1.414"],
         ["A3", "Grands cadres Europe / série A", "1:1.414"]
@@ -254,15 +249,10 @@ window.I18N = {
       license: "Licence d’usage personnel.",
       contact: "Contact :"
     },
-    region: {
-      international: "international (UE/États-Unis)",
-      local: "Bénin / Afrique de l’Ouest"
-    },
     mail: {
       subject: "Commande {name}",
       greeting: "Bonjour,",
       line1: "Je souhaite acquérir : {name}",
-      line2: "Zone : {region}",
       line3: "Merci de me confirmer le paiement et le lien de téléchargement."
     }
   },
@@ -270,26 +260,26 @@ window.I18N = {
   es: {
     meta: {
       title: "Digitixx — Arte mural digital minimalista",
-      description: "Tres colecciones de estampas murales minimalistas — luna, nebulosa y bosque — con cuatro estampas cada una. PDF 300 dpi y JPG, tamaños US y A4/A3. Descarga inmediata.",
+      description: "Seis colecciones de estampas murales minimalistas — luna, nebulosa, bosque, vestido de novia, flores y fauna silvestre — con cuatro estampas por colección (cinco de fauna). PDF 300 dpi y JPG, tamaños US y A4/A3. Descarga inmediata.",
       ogTitle: "Digitixx — Arte mural digital minimalista",
-      ogDescription: "Tres colecciones, cuatro estampas cada una: una luna pastel, una nebulosa violeta y un bosque tranquilo. 300 dpi, tamaños US y A, descarga inmediata."
+      ogDescription: "Seis colecciones, cuatro estampas cada una (cinco de fauna): una luna pastel, una nebulosa violeta, un bosque tranquilo, un vestido de novia y flores. 300 dpi, tamaños US y A, descarga inmediata."
     },
-    banner: "Six colecciones en línea — cuatro estampas cada una, más un set de cinco estampas de fauna silvestre. El pack The Calm Wall incluye las doce primeras.",
+    banner: "Seis colecciones en línea — cuatro estampas cada una, más un set de cinco estampas de fauna silvestre. El pack «La Pared Calma» incluye las doce primeras.",
     brandTagline: "Arte mural digital",
     nav: { collections: "Colecciones", sizes: "Tamaños", how: "Cómo funciona" },
     hero: {
       eyebrow: "Estampas digitales · 4 o 5 por colección · 300 dpi",
       title: "Arte mural que hace más lenta una habitación.",
-      lead: "Six colecciones — una luna, una nebulosa, un bosque, flores, un vestido de novia y una serie de fauna silvestre — con cuatro estampas cada una, más cinco estampas de fauna. Para dormitorios, escritorios y salones. Descarga, imprime, enmarca.",
+      lead: "Seis colecciones — una luna, una nebulosa, un bosque, flores, un vestido de novia y una serie de fauna silvestre — con cuatro estampas cada una, más cinco estampas de fauna. Para dormitorios, escritorios y salones. Descarga, imprime, enmarca.",
       shop: "Ver las colecciones",
       sizes: "Ver tamaños",
-      note: "Descarga inmediata. Uso personal único. No se envía ningún objeto físico.",
-      imageAlt: "Doce estampas minimalistas colgadas juntas en una pared",
-      imageNote: "The Calm Wall: 3 colecciones, 12 estampas."
+      note: "Descarga inmediata. Solo uso personal. No se envía ningún objeto físico.",
+      imageAlt: "Macro de una peonía en flor",
+      imageNote: "Flores — cuatro estampas, una de las seis colecciones."
     },
     collections: {
       eyebrow: "Colecciones",
-      title: "Six colecciones",
+      title: "Seis colecciones",
       intro: "Cuatro o cinco estampas por colección. Elige una colección, el pack de doce o el set de fauna. Todos los archivos son 300 dpi, sin texto, firma ni marco."
     },
     products: {
@@ -338,7 +328,7 @@ window.I18N = {
       },
       "wedding-dress": {
         name: "El Vestido de Novia",
-        description: "Cuatro ilustraciones de vestido de novia: vestidos I a IV en una paleta de huevo y champán. Ilustraciones editoriales tranquilas y detalladas, para un dormitorio, un escritorio o un rincón de boda.",
+        description: "Cuatro ilustraciones de vestido de novia: vestidos I a IV en una paleta de marfil y champán. Ilustraciones editoriales tranquilas y detalladas, para un dormitorio, un escritorio o un rincón de boda.",
         alts: ["Vestido de novia 01", "Vestido de novia 02", "Vestido de novia 03", "Vestido de novia 04"],
         price: { eur: "9,99 €", xof: "5 500 XOF" },
         count: "4 estampas",
@@ -360,12 +350,12 @@ window.I18N = {
       th: { size: "Tamaño", use: "Uso", aspect: "Proporción" },
       rows: [
         ["8x10 pulg.", "Estampas pequeñas, escritorios, galerías", "4:5"],
-        ["11x14 pulg.", "Estampas enmarcadas estándar", "~8:11"],
+        ["11x14 pulg.", "Estampas enmarcadas estándar", "11:14"],
         ["16x20 pulg.", "Grandes paredes, sofás, camas", "4:5"],
         ["A4", "Marcos europeos / serie A", "1:1.414"],
         ["A3", "Grandes marcos europeos / serie A", "1:1.414"]
       ],
-      note: "Imprime al 100% / tamaño real. No uses “ajustar a la página” si necesitas el tamaño importe exacto; revisa los márgenes de tu impresora."
+      note: "Imprime al 100% / tamaño real. No uses “ajustar a la página” si necesitas el tamaño exacto; revisa los márgenes de tu impresora."
     },
     how: {
       eyebrow: "Cómo funciona",
@@ -386,15 +376,10 @@ window.I18N = {
       license: "Licencia de uso personal.",
       contact: "Contacto:"
     },
-    region: {
-      international: "internacional (EE. UU./Europa)",
-      local: "Benin / África Occidental"
-    },
     mail: {
       subject: "Pedido {name}",
       greeting: "Hola,",
       line1: "Quisiera comprar: {name}",
-      line2: "Zona: {region}",
       line3: "Por favor, confirma el pago y el enlace de descarga."
     }
   },
@@ -402,33 +387,33 @@ window.I18N = {
   pt: {
     meta: {
       title: "Digitixx — Arte mural digital minimalista",
-      description: "Três coleções de impressões mural minimalistas — lua, nebulosa e floresta — com quatro impressões cada uma. PDF 300 dpi e JPG, tamanhos US e A4/A3. Transferência imediata.",
+      description: "Seis coleções de impressões murais minimalistas — lua, nebulosa, floresta, vestido de casamento, flores e fauna selvagem — com quatro impressões por coleção (cinco na fauna). PDF 300 dpi e JPG, tamanhos US e A4/A3. Transferência imediata.",
       ogTitle: "Digitixx — Arte mural digital minimalista",
-      ogDescription: "Três coleções, quatro impressões cada uma: uma lua pastel, uma nebulosa violeta e uma floresta tranquila. 300 dpi, tamanhos US e A, transferência imediata."
+      ogDescription: "Seis coleções, quatro impressões cada uma (cinco na fauna): uma lua pastel, uma nebulosa violeta, uma floresta tranquila, um vestido de casamento e flores. 300 dpi, tamanhos US e A, transferência imediata."
     },
-    banner: "Six coleções online — quatro impressões cada uma, mais um conjunto de cinco impressões de fauna selvagem. O pacote The Calm Wall traz as doze primeiras.",
+    banner: "Seis coleções online — quatro impressões cada uma, mais um conjunto de cinco impressões de fauna selvagem. O pacote «A Parede Calma» traz as doze primeiras.",
     brandTagline: "Arte mural digital",
     nav: { collections: "Coleções", sizes: "Tamanhos", how: "Como funciona" },
     hero: {
       eyebrow: "Impressões digitais · 4 ou 5 por coleção · 300 dpi",
       title: "Arte mural que deixa um ambiente mais calmo.",
-      lead: "Six coleções — uma lua, uma nebulosa, uma floresta, flores, um vestido de casamento e uma série de fauna selvagem — com quatro impressões cada uma, mais cinco impressões de fauna. Para quartos, escritórios e salas. Transfira, imprima, enquadre.",
+      lead: "Seis coleções — uma lua, uma nebulosa, uma floresta, flores, um vestido de casamento e uma série de fauna selvagem — com quatro impressões cada uma, mais cinco impressões de fauna. Para quartos, escritórios e salas. Transfira, imprima, enquadre.",
       shop: "Ver as coleções",
       sizes: "Ver tamanhos",
       note: "Transferência imediata. Uso pessoal apenas. Nenhum artigo físico é enviado.",
-      imageAlt: "Doze impressões minimalistas penduradas juntas numa parede",
-      imageNote: "The Calm Wall: 3 coleções, 12 impressões."
+      imageAlt: "Macro de uma peónia em flor",
+      imageNote: "Flores — quatro impressões, uma das seis coleções."
     },
     collections: {
       eyebrow: "Coleções",
-      title: "Six coleções",
+      title: "Seis coleções",
       intro: "Quatro ou cinco impressões por coleção. Escolha uma coleção, o pacote de doze ou o conjunto de fauna. Todos os ficheiros são 300 dpi, sem texto, assinatura ou moldura."
     },
     products: {
       "moon-mountain": {
         name: "Lua e Montanha",
-        description: "Quatro impressões tranquilas de lua e montanha: uma lua cheia entre estrelas, uma superfície lunar de perto, uma lua sobre um paisagem montanhosa e uma cresta ao pôr do sol. Para um quarto ou um canto de leitura.",
-        alts: ["Lua cheia e estrelas", "Superfície lunar", "Lua sobre um paisagem montanhosa", "Cresta ao pôr do sol"],
+        description: "Quatro impressões tranquilas de lua e montanha: uma lua cheia entre estrelas, uma superfície lunar de perto, uma lua sobre uma paisagem montanhosa e uma crista ao pôr do sol. Para um quarto ou um canto de leitura.",
+        alts: ["Lua cheia e estrelas", "Superfície lunar", "Lua sobre uma paisagem montanhosa", "Crista ao pôr do sol"],
         price: { eur: "8,99 €", xof: "5 500 XOF" },
         count: "4 impressões",
         buy: "Comprar"
@@ -443,8 +428,8 @@ window.I18N = {
       },
       "wet-forest": {
         name: "Floresta Úmida",
-        description: "Quatro impressões de floresta calma: uma floresta boreal no outono, uma floresta à hora azul, uma floresta de eitom ao amanecer e o sol iluminando samambaias. Um canto verde tranquilo para a sala, a escritório ou o quarto.",
-        alts: ["Floresta boreal no outono", "Floresta à hora azul", "Floresta de eitom ao amanecer", "Sol iluminando samambaias"],
+        description: "Quatro impressões de floresta calma: uma floresta boreal no outono, uma floresta à hora azul, uma floresta de abetos ao amanhecer e o sol iluminando samambaias. Um canto verde tranquilo para a sala, o escritório ou o quarto.",
+        alts: ["Floresta boreal no outono", "Floresta à hora azul", "Floresta de abetos ao amanhecer", "Sol iluminando samambaias"],
         price: { eur: "14,99 €", xof: "9 000 XOF" },
         count: "4 impressões",
         buy: "Comprar"
@@ -462,7 +447,7 @@ window.I18N = {
 
       "wild-life": {
         name: "A vida selvagem",
-        description: "Cinco impressões de fauna selvagem: uma ave num céu de fim de dia, um cervo numa floresta, um elefante na savana, um retrato de leão e uma tartaruga marina. Impressões calmas e detalhadas, com um tema claro, para um quarto, uma escritório ou um canto natural.",
+        description: "Cinco impressões de fauna selvagem: uma ave num céu de fim de dia, um cervo numa floresta, um elefante na savana, um retrato de leão e uma tartaruga marina. Impressões calmas e detalhadas, com um tema claro, para um quarto, um escritório ou um canto natural.",
         alts: ["Ave no céu do fim de dia", "Cervo numa floresta", "Elefante na savana", "Retrato de leão", "Tartaruga marina"],
         price: { eur: "11,99 €", xof: "7 000 XOF" },
         count: "5 impressões",
@@ -470,7 +455,7 @@ window.I18N = {
       },
       "wedding-dress": {
         name: "O Vestido de Casamento",
-        description: "Quatro ilustrações de vestido de casamento: vestidos I a IV numa paleta de branco cortento e champanhe. Ilustrações editoriais calmas e detalhadas, para um quarto, uma escritório ou um canto de casamento.",
+        description: "Quatro ilustrações de vestido de casamento: vestidos I a IV numa paleta de marfim e champanhe. Ilustrações editoriais calmas e detalhadas, para um quarto, um escritório ou um canto de casamento.",
         alts: ["Vestido de casamento 01", "Vestido de casamento 02", "Vestido de casamento 03", "Vestido de casamento 04"],
         price: { eur: "9,99 €", xof: "5 500 XOF" },
         count: "4 impressões",
@@ -478,7 +463,7 @@ window.I18N = {
       },
       "flowers": {
         name: "Flores",
-        description: "Quatro ilustrações florais: um macro de peónia em flor, um ramo de cereja contra o céu do crepúsculo, tulipas vermelhas no relvado e girassóis num campo. Peças vivas e serenas para uma sala, uma escritório ou um quarto.",
+        description: "Quatro ilustrações florais: um macro de peónia em flor, um ramo de cereja contra o céu do crepúsculo, tulipas vermelhas no relvado e girassóis num campo. Peças vivas e serenas para uma sala, um escritório ou um quarto.",
         alts: ["Peónia em flor", "Ramo de cereja ao crepúsculo", "Tulipas vermelhas no relvado", "Girassóis num campo"],
         price: { eur: "9,99 €", xof: "5 500 XOF" },
         count: "4 impressões",
@@ -492,7 +477,7 @@ window.I18N = {
       th: { size: "Tamanho", use: "Uso", aspect: "Proporção" },
       rows: [
         ["8x10 pol.", "Impressões pequenas, escritórios, galerias", "4:5"],
-        ["11x14 pol.", "Impressões enquadradas padrão", "~8:11"],
+        ["11x14 pol.", "Impressões enquadradas padrão", "11:14"],
         ["16x20 pol.", "Paredes grandes, sofás, camas", "4:5"],
         ["A4", "Molduras europeias / série A", "1:1.414"],
         ["A3", "Grandes molduras europeias / série A", "1:1.414"]
@@ -518,41 +503,36 @@ window.I18N = {
       license: "Licença de uso pessoal.",
       contact: "Contacto:"
     },
-    region: {
-      international: "internacional (UE/Europa)",
-      local: "Benin / África Ocidental"
-    },
     mail: {
       subject: "Encomenda {name}",
       greeting: "Olá,",
       line1: "Gostaria de comprar: {name}",
-      line2: "Zona: {region}",
       line3: "Por favor, confirme o pagamento e o link de download."
     }
   },
   it: {
     meta: {
       title: "Digitixx — Arte murale digitale minimalista",
-      description: "Tre collezioni di stampe murali minimaliste — luna, nebulosa e bosco — con quattro stampe ciascuna. PDF 300 dpi e JPG, dimensioni US e A4/A3. Download immediato.",
+      description: "Sei collezioni di stampe murali minimaliste — luna, nebulosa, bosco, abito da sposa, fiori e fauna selvatica — con quattro stampe ciascuna (cinque di fauna). PDF 300 dpi e JPG, dimensioni US e A4/A3. Download immediato.",
       ogTitle: "Digitixx — Arte murale digitale minimalista",
-      ogDescription: "Tre collezioni, quattro stampe ciascuna: una luna pastel, una nebulosa violetta e un bosco tranquillo. 300 dpi, dimensioni US e A, download immediato."
+      ogDescription: "Sei collezioni, quattro stampe ciascuna (cinque di fauna): una luna pastel, una nebulosa violetta, un bosco tranquillo, un abito da sposa e fiori. 300 dpi, dimensioni US e A, download immediato."
     },
-    banner: "Six collezioni in linea — quattro stampe ciascuna, più un set di cinque stampe di fauna selvatica. Il pacchetto The Calm Wall include le dodici prime.",
+    banner: "Sei collezioni in linea — quattro stampe ciascuna, più un set di cinque stampe di fauna selvatica. Il pacchetto «Il Muro Calmo» include le dodici prime.",
     brandTagline: "Arte murale digital",
     nav: { collections: "Collezioni", sizes: "Dimensioni", how: "Come funziona" },
     hero: {
       eyebrow: "Stampe digitali · 4 o 5 per collezione · 300 dpi",
       title: "Arte murale che rende una stanza più lenta.",
-      lead: "Six collezioni — una luna, una nebulosa, un bosco, fiori, un abito da sposa e una serie di fauna selvatica — con quattro stampe ciascuna, più cinque stampe di fauna. Per camere, uffici e salotti. Scarica, stampa, inquadra.",
+      lead: "Sei collezioni — una luna, una nebulosa, un bosco, fiori, un abito da sposa e una serie di fauna selvatica — con quattro stampe ciascuna, più cinque stampe di fauna. Per camere, uffici e salotti. Scarica, stampa, inquadra.",
       shop: "Scopri le collezioni",
       sizes: "Vedi le dimensioni",
       note: "Download immediato. Uso personale solo. Nessun oggetto fisico viene spedito.",
-      imageAlt: "Dodici stampe minimaliste appese insieme su un muro",
-      imageNote: "The Calm Wall: 3 collezioni, 12 stampe."
+      imageAlt: "Macro di una peonia in fiore",
+      imageNote: "Fiori — quattro stampe, una delle sei collezioni."
     },
     collections: {
       eyebrow: "Collezioni",
-      title: "Six collezioni",
+      title: "Sei collezioni",
       intro: "Quattro o cinque stampe per collezione. Scegli una collezione, il pacchetto di dodici o il set di fauna. Tutti i file sono 300 dpi, senza testo, firma o cornice."
     },
     products: {
@@ -566,7 +546,7 @@ window.I18N = {
       },
       "violet-nebula": {
         name: "Nebulosa Violetta",
-        description: "Quattro stampe cosmiche: un gigante gassoso con anelli, una nebulosa di gas e stelle, un pianeta nello spazio profondo e un campo scuro di fondo celestiale. Un piccolo pezzo di cosmos per un salotto o un ufficio.",
+        description: "Quattro stampe cosmiche: un gigante gassoso con anelli, una nebulosa di gas e stelle, un pianeta nello spazio profondo e un campo scuro di fondo celestiale. Un piccolo pezzo di cosmo per un salotto o un ufficio.",
         alts: ["Gigante gassoso con anelli", "Nebulosa di gas e stelle", "Pianeta nello spazio profondo", "Campo scuro di fondo celestiale"],
         price: { eur: "6,99 €", xof: "4 500 XOF" },
         count: "4 stampe",
@@ -624,7 +604,7 @@ window.I18N = {
       th: { size: "Dimensione", use: "Utilizzo", aspect: "Rapporto" },
       rows: [
         ["8x10 pol", "Stampe piccole, scrivanie, gallerie", "4:5"],
-        ["11x14 pol", "Stampe in cornice standard", "~8:11"],
+        ["11x14 pol", "Stampe in cornice standard", "11:14"],
         ["16x20 pol", "Muri grandi, divani, letti", "4:5"],
         ["A4", "Cornici europee / serie A", "1:1.414"],
         ["A3", "Grandi cornici europee / serie A", "1:1.414"]
@@ -650,15 +630,11 @@ window.I18N = {
       license: "Licenza d’uso personale.",
       contact: "Contatto:"
     },
-    region: {
-      international: "internazionale (USA/Europa)",
-      local: "Benin / Africa occidentale"
-    },
     mail: {
       subject: "Ordine {name}",
       greeting: "Ciao,",
       line1: "Vorrei acquistare: {name}",
-      line2: "Zona: {region}",
       line3: "Conferma il pagamento e il link di download."
-    },  }
+    }
+  }
 };
