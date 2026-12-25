@@ -20,8 +20,8 @@ window.I18N = {
       shop: "Shop the collections",
       sizes: "See sizes",
       note: "Instant digital download. Personal use only. No physical item is shipped.",
-      imageAlt: "Macro of a blooming peony",
-      imageNote: "Flowers — four prints, one of the six collections."
+      imageAlt: "Framed prints from the collections hanging on a wall",
+      imageNote: "The collections on one wall — one framed print from each."
     },
     collections: {
       eyebrow: "Collections",
@@ -147,8 +147,8 @@ window.I18N = {
       shop: "Voir les collections",
       sizes: "Voir les tailles",
       note: "Téléchargement immédiat. Usage personnel uniquement. Aucun objet physique n’est expédié.",
-      imageAlt: "Macro d’une péonie en fleur",
-      imageNote: "Fleurs — quatre impressions, une des six collections."
+      imageAlt: "Impressions encadrées des collections accrochées à un mur",
+      imageNote: "Les collections sur un même mur — une impression encadrée de chacune."
     },
     collections: {
       eyebrow: "Collections",
@@ -274,8 +274,8 @@ window.I18N = {
       shop: "Ver las colecciones",
       sizes: "Ver tamaños",
       note: "Descarga inmediata. Solo uso personal. No se envía ningún objeto físico.",
-      imageAlt: "Macro de una peonía en flor",
-      imageNote: "Flores — cuatro estampas, una de las seis colecciones."
+      imageAlt: "Estampas enmarcadas de las colecciones colgadas en una pared",
+      imageNote: "Las colecciones en una misma pared — una estampa enmarcada de cada una."
     },
     collections: {
       eyebrow: "Colecciones",
@@ -401,8 +401,8 @@ window.I18N = {
       shop: "Ver as coleções",
       sizes: "Ver tamanhos",
       note: "Transferência imediata. Uso pessoal apenas. Nenhum artigo físico é enviado.",
-      imageAlt: "Macro de uma peónia em flor",
-      imageNote: "Flores — quatro impressões, uma das seis coleções."
+      imageAlt: "Impressões emolduradas das coleções penduradas numa parede",
+      imageNote: "As coleções na mesma parede — uma impressão emoldurada de cada uma."
     },
     collections: {
       eyebrow: "Coleções",
@@ -527,8 +527,8 @@ window.I18N = {
       shop: "Scopri le collezioni",
       sizes: "Vedi le dimensioni",
       note: "Download immediato. Uso personale solo. Nessun oggetto fisico viene spedito.",
-      imageAlt: "Macro di una peonia in fiore",
-      imageNote: "Fiori — quattro stampe, una delle sei collezioni."
+      imageAlt: "Stampe incorniciate delle collezioni appese a una parete",
+      imageNote: "Le collezioni su una parete — una stampa incorniciata per ciascuna."
     },
     collections: {
       eyebrow: "Collezioni",
