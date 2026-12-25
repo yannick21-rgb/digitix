@@ -10,10 +10,10 @@
   <meta property="og:description" content="Six collections, four prints each (wildlife five): moon, nebula, forest, wedding dress and flowers. 300 dpi, US and A-series, instant download.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://digitix-blue.vercel.app/">
-  <meta property="og:image" content="https://digitix-blue.vercel.app/mockups/hero-wall.jpg">
-  <meta property="og:image:alt" content="Framed prints from the Digitixx collections on a wall">
-  <meta property="og:image:width" content="1600">
-  <meta property="og:image:height" content="1200">
+  <meta property="og:image" content="https://digitix-blue.vercel.app/mockups/rooms/og-preview.jpg">
+  <meta property="og:image:alt" content="A framed print from the Digitixx collections in a minimalist living room">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="brand/logo.png">
   <link rel="stylesheet" href="style.css">
@@ -57,8 +57,23 @@
         </div>
         <p class="small-note" id="heroNote"></p>
       </div>
-      <div class="hero-image">
-        <img id="heroImage" src="mockups/hero-wall.jpg" alt="Framed prints from the Digitixx collections on a wall" width="1600" height="1200" fetchpriority="high" decoding="async">
+      <div class="room-viewer" id="roomViewer">
+        <div class="room-tabs" id="roomTabs" role="group" aria-label="Room"></div>
+        <div class="room-stage" id="roomStage" data-room="salon">
+          <img class="room-photo" id="roomPhoto" src="mockups/rooms/salon.jpg" alt="Minimalist living room with a framed print on the wall" width="1200" height="1500" fetchpriority="high" decoding="async">
+          <div class="art-frame" id="artFrame">
+            <span class="art-mat">
+              <img id="artPrint" src="images/moon-mountain/01.jpg" alt="Full moon and stars">
+            </span>
+          </div>
+        </div>
+        <div class="art-picker">
+          <div class="art-row">
+            <label for="artCollection" id="artCollectionLabel">Collection</label>
+            <select id="artCollection"></select>
+          </div>
+          <div class="art-thumbs" id="artThumbs" role="group" aria-label="Print"></div>
+        </div>
         <p class="small-note" id="heroImageNote"></p>
       </div>
     </section>

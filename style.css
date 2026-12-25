@@ -64,7 +64,7 @@ section[id] { scroll-margin-top: 84px; }
   text-decoration: none;
 }
 
-.brand img { width: 42px; height: 42px; }
+.brand img { width: 56px; height: 42px; object-fit: contain; }
 
 .brand strong {
   display: block;
@@ -165,13 +165,167 @@ h1 {
   padding: 10px 16px;
 }
 
-.hero-image {
+.room-viewer {
   background: var(--cream-2);
   padding: 18px;
   border: 1px solid var(--line);
+  width: 100%;
+  max-width: 450px;
+  justify-self: end;
 }
 
-.hero-image img { width: 100%; height: auto; }
+.room-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.room-tab {
+  flex: 1;
+  padding: 8px 6px;
+  font: inherit;
+  font-size: 11px;
+  line-height: 1.2;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid var(--line);
+  cursor: pointer;
+}
+
+.room-tab:hover { color: var(--ink); border-color: var(--ink); }
+
+.room-tab[aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--cream);
+}
+
+.room-stage {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--cream-2);
+  container-type: inline-size;
+}
+
+.room-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.art-frame {
+  position: absolute;
+  aspect-ratio: 4 / 5;
+  padding: 1.4px;
+  background: linear-gradient(135deg, #2f2a25, #1b1815 55%, #2a2521);
+  box-shadow: 0 10px 22px rgba(25, 20, 14, 0.38), 0 2px 5px rgba(25, 20, 14, 0.35);
+  padding: 0.45cqw;
+  box-shadow: 0.9cqw 1.8cqw 2.6cqw rgba(25, 20, 14, 0.38), 0.2cqw 0.4cqw 0.8cqw rgba(25, 20, 14, 0.35);
+}
+
+.art-mat {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #f7f2e7;
+  padding: 8%;
+  box-shadow: inset 0 0 0 1px rgba(40, 34, 28, 0.12);
+}
+
+.art-mat img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#roomStage[data-room="salon"] .art-frame {
+  left: 36.5%;
+  top: 20%;
+  width: 27%;
+  transform: rotate(-0.35deg);
+}
+
+#roomStage[data-room="chambre"] .art-frame {
+  left: 30.5%;
+  top: 16%;
+  width: 23%;
+}
+
+#roomStage[data-room="cuisine"] .art-frame {
+  left: 41%;
+  top: 36%;
+  width: 18%;
+  transform: rotate(-0.25deg);
+}
+
+.art-picker { margin-top: 12px; }
+
+.art-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.art-row label {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.art-row select {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  font-size: 13px;
+  color: var(--ink);
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 6px 8px;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.art-thumbs {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.art-thumbs[data-count="4"] {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.art-thumb {
+  padding: 0;
+  border: 1px solid var(--line);
+  background: var(--white);
+  cursor: pointer;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.art-thumb:hover { border-color: var(--accent); }
+
+.art-thumb[aria-pressed="true"] {
+  border-color: var(--ink);
+  box-shadow: 0 0 0 1px var(--ink);
+}
+
+.art-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.room-viewer .small-note { margin-top: 10px; }
 
 .small-note {
   font-size: 13px;
@@ -447,7 +601,7 @@ footer {
 
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; padding: 38px 0 46px; }
-  .hero-image { order: -1; }
+  .room-viewer { max-width: 520px; justify-self: start; }
   .products { grid-template-columns: 1fr; }
   .bundle { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr; }

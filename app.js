@@ -3,6 +3,14 @@
 (function () {
   const ORDER = ["moon-mountain","violet-nebula","wet-forest","wild-life","wedding-dress","flowers","calm-wall-collection"];
   const LABELS = { en: "English", fr: "Français", es: "Español", pt: "Português", it: "Italiano" };
+  const ROOMS = ["salon", "chambre", "cuisine"];
+  const ROOM_IMAGES = {
+    salon: "mockups/rooms/salon.jpg",
+    chambre: "mockups/rooms/chambre.jpg",
+    cuisine: "mockups/rooms/cuisine.jpg",
+  };
+  const viewerState = { room: "salon", collection: "moon-mountain", print: 0 };
+  let roomsPreloaded = false;
 
   function text(id, value) {
     const el = document.getElementById(id);
@@ -58,6 +66,101 @@
     );
   }
 
+  function preloadRooms() {
+    if (roomsPreloaded) return;
+    roomsPreloaded = true;
+    ROOMS.forEach(function (room) {
+      const img = new Image();
+      img.src = ROOM_IMAGES[room];
+    });
+  }
+
+  function updateRoomViewer(t) {
+    const product = t.products[viewerState.collection];
+    if (!product) return;
+
+    const roomPhoto = document.getElementById("roomPhoto");
+    const roomStage = document.getElementById("roomStage");
+    const artPrint = document.getElementById("artPrint");
+    const roomName = t.hero.rooms[viewerState.room];
+
+    if (roomPhoto) {
+      roomPhoto.src = ROOM_IMAGES[viewerState.room];
+      roomPhoto.alt = t.hero.roomAlt.replace("{room}", roomName.toLocaleLowerCase());
+    }
+    if (roomStage) roomStage.dataset.room = viewerState.room;
+    if (artPrint) {
+      artPrint.src = "images/" + viewerState.collection + "/" + String(viewerState.print + 1).padStart(2, "0") + ".jpg";
+      artPrint.alt = product.alts[viewerState.print];
+    }
+
+    document.querySelectorAll("#roomTabs .room-tab").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.dataset.room === viewerState.room ? "true" : "false");
+    });
+    document.querySelectorAll("#artThumbs .art-thumb").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", Number(btn.dataset.index) === viewerState.print ? "true" : "false");
+    });
+  }
+
+  function renderRoomViewer(t) {
+    const tabs = document.getElementById("roomTabs");
+    const select = document.getElementById("artCollection");
+    const thumbs = document.getElementById("artThumbs");
+    if (!tabs || !select || !thumbs) return;
+
+    const collections = ORDER.filter(function (key) {
+      return key !== "calm-wall-collection" && t.products[key];
+    });
+    if (collections.indexOf(viewerState.collection) === -1) viewerState.collection = collections[0];
+    const product = t.products[viewerState.collection];
+    if (viewerState.print >= product.alts.length) viewerState.print = 0;
+
+    tabs.setAttribute("aria-label", t.hero.roomsLabel);
+    tabs.innerHTML = ROOMS.map(function (room) {
+      return (
+        '<button class="room-tab" type="button" data-room="' + room + '" aria-pressed="' +
+        (room === viewerState.room ? "true" : "false") + '">' + t.hero.rooms[room] + "</button>"
+      );
+    }).join("");
+    tabs.querySelectorAll(".room-tab").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        viewerState.room = btn.dataset.room;
+        updateRoomViewer(t);
+      });
+    });
+
+    text("artCollectionLabel", t.hero.collectionLabel);
+    select.innerHTML = collections.map(function (key) {
+      return '<option value="' + key + '"' + (key === viewerState.collection ? " selected" : "") + ">" + t.products[key].name + "</option>";
+    }).join("");
+    select.onchange = function () {
+      viewerState.collection = select.value;
+      viewerState.print = 0;
+      renderRoomViewer(t);
+    };
+
+    thumbs.setAttribute("aria-label", t.hero.artLabel);
+    thumbs.dataset.count = String(product.alts.length);
+    thumbs.innerHTML = product.alts.map(function (alt, i) {
+      return (
+        '<button class="art-thumb" type="button" data-index="' + i + '" aria-pressed="' +
+        (i === viewerState.print ? "true" : "false") + '" title="' + alt + '">' +
+          '<img src="images/' + viewerState.collection + "/" + String(i + 1).padStart(2, "0") + '.jpg" alt="' + alt + '" decoding="async">' +
+        "</button>"
+      );
+    }).join("");
+    thumbs.querySelectorAll(".art-thumb").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        viewerState.print = Number(btn.dataset.index);
+        updateRoomViewer(t);
+      });
+    });
+
+    text("heroImageNote", t.hero.imageNote);
+    updateRoomViewer(t);
+    preloadRooms();
+  }
+
   function render(lang) {
     const t = window.I18N[lang];
     if (!t) return;
@@ -80,9 +183,7 @@
     text("heroShop", t.hero.shop);
     text("heroSizes", t.hero.sizes);
     text("heroNote", t.hero.note);
-    const heroImage = document.getElementById("heroImage");
-    if (heroImage) heroImage.alt = t.hero.imageAlt;
-    text("heroImageNote", t.hero.imageNote);
+    renderRoomViewer(t);
 
     text("collectionsEyebrow", t.collections.eyebrow);
     text("collectionsTitle", t.collections.title);
