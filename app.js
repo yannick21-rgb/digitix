@@ -38,7 +38,7 @@
             '<p class="eyebrow">' + p.badge + "</p>" +
             "<h3>" + p.name + "</h3>" +
             "<p>" + p.description + "</p>" +
-            '<div class="price"><strong>' + p.price.eur + " <span>· " + p.price.xof + "</span></strong><span>" + p.save + "</span></div>" +
+            '<div class="price"><strong>' + p.price.eur + "</strong><span>" + p.save + "</span></div>" +
             '<button class="button" type="button" onclick="buy(\'' + key + '\')">' + p.buyBundle + "</button>" +
           "</div>" +
         "</article>"
@@ -51,7 +51,7 @@
         '<div class="product-body">' +
           "<h3>" + p.name + "</h3>" +
           "<p>" + p.description + "</p>" +
-          '<div class="price"><strong>' + p.price.eur + " <span>· " + p.price.xof + "</span></strong><span>" + p.count + "</span></div>" +
+          '<div class="price"><strong>' + p.price.eur + "</strong><span>" + p.count + "</span></div>" +
           '<button class="button" type="button" onclick="buy(\'' + key + '\')">' + p.buy + "</button>" +
         "</div>" +
       "</article>"

@@ -33,7 +33,7 @@ window.I18N = {
         name: "Moon & Mountain",
         description: "Four quiet moon-and-mountain prints: a full moon among the stars, a close lunar surface, a moon above a mountain landscape and a peak at twilight. For a bedroom or reading nook.",
         alts: ["Full moon and stars", "Lunar surface", "Moon above a mountain landscape", "Mountain peak at twilight"],
-        price: { eur: "8,99 €", xof: "5 500 XOF" },
+        price: { eur: "8,99 €" },
         count: "4 prints",
         buy: "Buy"
       },
@@ -41,7 +41,7 @@ window.I18N = {
         name: "Violet Nebula",
         description: "Four cosmic prints: a gas giant with rings, a nebula of gas and stars, a planet in deep space and a dark deep-sky field. A small piece of cosmos for a living room or office.",
         alts: ["Gas giant with rings", "Nebula gas clouds and stars", "Planet in deep space", "Dark deep-sky field"],
-        price: { eur: "6,99 €", xof: "4 500 XOF" },
+        price: { eur: "6,99 €" },
         count: "4 prints",
         buy: "Buy"
       },
@@ -49,7 +49,7 @@ window.I18N = {
         name: "Wet Forest",
         description: "Four calm forest prints: a boreal forest in autumn, a forest during blue hour, a spruce forest at dawn and sunlight illuminating ferns. A quiet green corner for a living room, office or bedroom.",
         alts: ["Boreal forest in autumn", "Forest during blue hour", "Spruce forest at dawn", "Sunlight illuminating ferns"],
-        price: { eur: "14,99 €", xof: "9 000 XOF" },
+        price: { eur: "14,99 €" },
         count: "4 prints",
         buy: "Buy"
       },
@@ -57,7 +57,7 @@ window.I18N = {
         name: "The Calm Wall",
         description: "Twelve prints from the first three collections: Moon & Mountain (4), Violet Nebula (4) and Wet Forest (4). One wall, three moods, a whole room.",
         alts: ["Moon and Mountain", "Violet Nebula", "Wet Forest"],
-        price: { eur: "24,99 €", xof: "15 000 XOF" },
+        price: { eur: "24,99 €" },
         badge: "Best value",
         count: "12 prints",
         save: "Save vs. singles",
@@ -68,7 +68,7 @@ window.I18N = {
         name: "Wild Life",
         description: "Five wildlife prints: a bird in an evening sky, a deer in a forest, an elephant in the savanna, a lion portrait and a sea turtle surfacing. Calm, detailed images with one clear subject, for a bedroom, an office or a nature corner.",
         alts: ["Bird in the evening sky", "Deer in the forest", "Elephant in the savanna", "Lion portrait", "Sea turtle surfacing"],
-        price: { eur: "11,99 €", xof: "7 000 XOF" },
+        price: { eur: "11,99 €" },
         count: "5 prints",
         buy: "Buy"
       },
@@ -76,7 +76,7 @@ window.I18N = {
         name: "The Wedding Dress",
         description: "Four wedding-dress artworks: gowns I to IV in an ivory and champagne palette. Calm, editorial illustrations with a clear subject, for a bedroom, an office or a bridal corner.",
         alts: ["Wedding dress 01", "Wedding dress 02", "Wedding dress 03", "Wedding dress 04"],
-        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        price: { eur: "9,99 €" },
         count: "4 prints",
         buy: "Buy"
       },
@@ -84,7 +84,7 @@ window.I18N = {
         name: "Flowers",
         description: "Four flower artworks: a blooming peony macro, a cherry branch against the twilight sky, red tulips in grass and sunflowers in a field. Bright, calm pieces for a living room, office or bedroom.",
         alts: ["Blooming peony", "Cherry branch at twilight", "Red tulips in grass", "Sunflowers in a field"],
-        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        price: { eur: "9,99 €" },
         count: "4 prints",
         buy: "Buy"
       },
@@ -160,7 +160,7 @@ window.I18N = {
         name: "Lune sur la Montagne",
         description: "Quatre affiches tranquilles lune et montagne : une pleine lune parmi les étoiles, une surface lunaire au rapproché, une lune au-dessus d’un paysage montagneux et une cime au crépuscule. Pour une chambre ou un coin lecture.",
         alts: ["Pleine lune et étoiles", "Surface lunaire", "Lune au-dessus d’un paysage montagneux", "Cime au crépuscule"],
-        price: { eur: "8,99 €", xof: "5 500 XOF" },
+        price: { eur: "8,99 €" },
         count: "4 impressions",
         buy: "Acheter"
       },
@@ -168,7 +168,7 @@ window.I18N = {
         name: "Nébuleuse Violette",
         description: "Quatre impressions cosmiques : un géant gazeux avec anneaux, une nébuleuse de gaz et d’étoiles, une planète dans l’espace profond et un champ sombre de fond univers. Un petit morceau de cosmos pour le salon ou le bureau.",
         alts: ["Géante gazeux avec anneaux", "Nébuleuse de gaz et d’étoiles", "Planète dans l’espace profond", "Champ sombre de fond univers"],
-        price: { eur: "6,99 €", xof: "4 500 XOF" },
+        price: { eur: "6,99 €" },
         count: "4 impressions",
         buy: "Acheter"
       },
@@ -176,7 +176,7 @@ window.I18N = {
         name: "Forêt Humide",
         description: "Quatre affiches de forêt calme : une forêt boréale en automne, une forêt à l’heure bleue, une forêt d’épicéa à l’aube et un soleil illuminant les fougères. Un coin vert tranquille pour le salon, le bureau ou la chambre.",
         alts: ["Forêt boréale en automne", "Forêt à l’heure bleue", "Forêt d’épicéa à l’aube", "Soleil illuminant les fougères"],
-        price: { eur: "14,99 €", xof: "9 000 XOF" },
+        price: { eur: "14,99 €" },
         count: "4 impressions",
         buy: "Acheter"
       },
@@ -184,7 +184,7 @@ window.I18N = {
         name: "Le Mur Calme",
         description: "Douze impressions des trois premières collections : Lune sur la Montagne (4), Nébuleuse Violette (4) et Forêt Humide (4). Un mur, trois ambiances, une pièce entière.",
         alts: ["Lune et Montagne", "Nébuleuse Violette", "Forêt Humide"],
-        price: { eur: "24,99 €", xof: "15 000 XOF" },
+        price: { eur: "24,99 €" },
         badge: "La meilleure valeur",
         count: "12 impressions",
         save: "Économie vs. unités",
@@ -195,7 +195,7 @@ window.I18N = {
         name: "La vie sauvage",
         description: "Cinq impressions de faune sauvage : un oiseau dans un ciel du soir, un cerf dans une forêt, un éléphant en savane, un portrait de lion et une tortue marine. Des images calmes et détaillées, à un sujet clair, pour une chambre, un bureau ou un coin nature.",
         alts: ["Oiseau dans un ciel du soir", "Cerf dans une forêt", "Éléphant en savane", "Portrait de lion", "Tortue marine"],
-        price: { eur: "11,99 €", xof: "7 000 XOF" },
+        price: { eur: "11,99 €" },
         count: "5 impressions",
         buy: "Acheter"
       },
@@ -203,7 +203,7 @@ window.I18N = {
         name: "La Robe de Mariage",
         description: "Quatre artworks de robe de mariage : robes I à IV dans une palette ivoire et champagne. Des illustrations éditoriales calmes et détaillées, pour une chambre, un bureau ou un coin mariage.",
         alts: ["Robe de mariage 01", "Robe de mariage 02", "Robe de mariage 03", "Robe de mariage 04"],
-        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        price: { eur: "9,99 €" },
         count: "4 impressions",
         buy: "Acheter"
       },
@@ -211,7 +211,7 @@ window.I18N = {
         name: "Fleurs",
         description: "Quatre artworks floraux : un macro de péonie en fleur, une branche de cerisier contre le ciel du crépuscule, des tulipes rouges dans l’herbe et des tournesols en champ. Des pièces vives et calmes pour le salon, le bureau ou la chambre.",
         alts: ["Péonie en fleur", "Branche de cerisier au crépuscule", "Tulipes rouges dans l’herbe", "Tournesols en champ"],
-        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        price: { eur: "9,99 €" },
         count: "4 impressions",
         buy: "Acheter"
       },
@@ -287,7 +287,7 @@ window.I18N = {
         name: "Luna y Montaña",
         description: "Cuatro estampas tranquilas de luna y montaña: una luna llena entre estrellas, una superficie lunar de cerca, una luna sobre un paisaje montañoso y una cumbre al atardecer. Para un dormitorio o un rincón de lectura.",
         alts: ["Luna llena y estrellas", "Superficie lunar", "Luna sobre un paisaje montañoso", "Cumbre al atardecer"],
-        price: { eur: "8,99 €", xof: "5 500 XOF" },
+        price: { eur: "8,99 €" },
         count: "4 estampas",
         buy: "Comprar"
       },
@@ -295,7 +295,7 @@ window.I18N = {
         name: "Nebulosa Violeta",
         description: "Cuatro estampas cósmicas: un gigante gaseoso con anillos, una nebulosa de gas y estrellas, un planeta en el espacio profundo y un campo oscuro de fondo celeste. Un pequeño pedazo de cosmos para un salón o un escritorio.",
         alts: ["Gigante gaseoso con anillos", "Nebulosa de gas y estrellas", "Planeta en el espacio profundo", "Campo oscuro de fondo celeste"],
-        price: { eur: "6,99 €", xof: "4 500 XOF" },
+        price: { eur: "6,99 €" },
         count: "4 estampas",
         buy: "Comprar"
       },
@@ -303,7 +303,7 @@ window.I18N = {
         name: "Bosque Húmedo",
         description: "Cuatro estampas de bosque tranquilo: un bosque boreal en otoño, un bosque a la hora azul, un bosque de abetos al amanecer y la luz del sol iluminando helechos. Un rincón verde tranquilo para un salón, un escritorio o un dormitorio.",
         alts: ["Bosque boreal en otoño", "Bosque a la hora azul", "Bosque de abetos al amanecer", "Sol iluminando helechos"],
-        price: { eur: "14,99 €", xof: "9 000 XOF" },
+        price: { eur: "14,99 €" },
         count: "4 estampas",
         buy: "Comprar"
       },
@@ -311,7 +311,7 @@ window.I18N = {
         name: "La Pared Calma",
         description: "Doce estampas de las tres primeras colecciones: Luna y Montaña (4), Nebulosa Violeta (4) y Bosque Húmedo (4). Una pared, tres atmósferas, una habitación entera.",
         alts: ["Luna y montaña", "Nebulosa violeta", "Bosque húmedo"],
-        price: { eur: "24,99 €", xof: "15 000 XOF" },
+        price: { eur: "24,99 €" },
         badge: "La mejor relación calidad-precio",
         count: "12 estampas",
         save: "Ahorro frente a por separado",
@@ -322,7 +322,7 @@ window.I18N = {
         name: "La vida silvestre",
         description: "Cinco estampas de fauna silvestre: una ave en el cielo del atardecer, un ciervo en un bosque, un elefante en la sabana, un retrato de león y una tortuga marina. Estampas tranquilas y detalladas, con un tema claro, para un dormitorio, un escritorio o un rincón natural.",
         alts: ["Ave en el cielo del atardecer", "Ciervo en un bosque", "Elefante en la sabana", "Retrato de león", "Tortuga marina"],
-        price: { eur: "11,99 €", xof: "7 000 XOF" },
+        price: { eur: "11,99 €" },
         count: "5 estampas",
         buy: "Comprar"
       },
@@ -330,7 +330,7 @@ window.I18N = {
         name: "El Vestido de Novia",
         description: "Cuatro ilustraciones de vestido de novia: vestidos I a IV en una paleta de marfil y champán. Ilustraciones editoriales tranquilas y detalladas, para un dormitorio, un escritorio o un rincón de boda.",
         alts: ["Vestido de novia 01", "Vestido de novia 02", "Vestido de novia 03", "Vestido de novia 04"],
-        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        price: { eur: "9,99 €" },
         count: "4 estampas",
         buy: "Comprar"
       },
@@ -338,7 +338,7 @@ window.I18N = {
         name: "Flores",
         description: "Cuatro ilustraciones florales: un macro de peonía en flor, una rama de cerezo contra el cielo del atardecer, tulipanes rojos en el césped y girasoles en un campo. Piezas vivas y serenas para un salón, un escritorio o un dormitorio.",
         alts: ["Peonía en flor", "Rama de cerezo al atardecer", "Tulipanes rojos en el césped", "Girasoles en un campo"],
-        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        price: { eur: "9,99 €" },
         count: "4 estampas",
         buy: "Comprar"
       },
@@ -414,7 +414,7 @@ window.I18N = {
         name: "Lua e Montanha",
         description: "Quatro impressões tranquilas de lua e montanha: uma lua cheia entre estrelas, uma superfície lunar de perto, uma lua sobre uma paisagem montanhosa e uma crista ao pôr do sol. Para um quarto ou um canto de leitura.",
         alts: ["Lua cheia e estrelas", "Superfície lunar", "Lua sobre uma paisagem montanhosa", "Crista ao pôr do sol"],
-        price: { eur: "8,99 €", xof: "5 500 XOF" },
+        price: { eur: "8,99 €" },
         count: "4 impressões",
         buy: "Comprar"
       },
@@ -422,7 +422,7 @@ window.I18N = {
         name: "Nebulosa Violeta",
         description: "Quatro impressões cósmicas: um gigante gasoso com anéis, uma nebulosa de gás e estrelas, um planeta no espaço profundo e um campo escuro de fundo celeste. Um pedaço de cosmos para a sala ou o escritório.",
         alts: ["Gigante gasoso com anéis", "Nebulosa de gás e estrelas", "Planeta no espaço profundo", "Campo escuro de fundo celeste"],
-        price: { eur: "6,99 €", xof: "4 500 XOF" },
+        price: { eur: "6,99 €" },
         count: "4 impressões",
         buy: "Comprar"
       },
@@ -430,7 +430,7 @@ window.I18N = {
         name: "Floresta Úmida",
         description: "Quatro impressões de floresta calma: uma floresta boreal no outono, uma floresta à hora azul, uma floresta de abetos ao amanhecer e o sol iluminando samambaias. Um canto verde tranquilo para a sala, o escritório ou o quarto.",
         alts: ["Floresta boreal no outono", "Floresta à hora azul", "Floresta de abetos ao amanhecer", "Sol iluminando samambaias"],
-        price: { eur: "14,99 €", xof: "9 000 XOF" },
+        price: { eur: "14,99 €" },
         count: "4 impressões",
         buy: "Comprar"
       },
@@ -438,7 +438,7 @@ window.I18N = {
         name: "A Parede Calma",
         description: "Doze impressões das três primeiras coleções: Lua e Montanha (4), Nebulosa Violeta (4) e Floresta Úmida (4). Uma parede, três atmosferas, um ambiente inteiro.",
         alts: ["Lua e montanha", "Nebulosa violeta", "Floresta úmida"],
-        price: { eur: "24,99 €", xof: "15 000 XOF" },
+        price: { eur: "24,99 €" },
         badge: "Melhor relação custo-benefício",
         count: "12 impressões",
         save: "Economia vs. unidades",
@@ -449,7 +449,7 @@ window.I18N = {
         name: "A vida selvagem",
         description: "Cinco impressões de fauna selvagem: uma ave num céu de fim de dia, um cervo numa floresta, um elefante na savana, um retrato de leão e uma tartaruga marina. Impressões calmas e detalhadas, com um tema claro, para um quarto, um escritório ou um canto natural.",
         alts: ["Ave no céu do fim de dia", "Cervo numa floresta", "Elefante na savana", "Retrato de leão", "Tartaruga marina"],
-        price: { eur: "11,99 €", xof: "7 000 XOF" },
+        price: { eur: "11,99 €" },
         count: "5 impressões",
         buy: "Comprar"
       },
@@ -457,7 +457,7 @@ window.I18N = {
         name: "O Vestido de Casamento",
         description: "Quatro ilustrações de vestido de casamento: vestidos I a IV numa paleta de marfim e champanhe. Ilustrações editoriais calmas e detalhadas, para um quarto, um escritório ou um canto de casamento.",
         alts: ["Vestido de casamento 01", "Vestido de casamento 02", "Vestido de casamento 03", "Vestido de casamento 04"],
-        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        price: { eur: "9,99 €" },
         count: "4 impressões",
         buy: "Comprar"
       },
@@ -465,7 +465,7 @@ window.I18N = {
         name: "Flores",
         description: "Quatro ilustrações florais: um macro de peónia em flor, um ramo de cereja contra o céu do crepúsculo, tulipas vermelhas no relvado e girassóis num campo. Peças vivas e serenas para uma sala, um escritório ou um quarto.",
         alts: ["Peónia em flor", "Ramo de cereja ao crepúsculo", "Tulipas vermelhas no relvado", "Girassóis num campo"],
-        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        price: { eur: "9,99 €" },
         count: "4 impressões",
         buy: "Comprar"
       },
@@ -540,7 +540,7 @@ window.I18N = {
         name: "Luna e Montagna",
         description: "Quattro stampe tranquille di luna e montagna: una luna piena tra le stelle, una superficie lunare vicina, una luna sopra un paesaggio montano e una cresta al tramonto. Per una camera o un angolo di lettura.",
         alts: ["Luna piena e stelle", "Superficie lunare", "Luna sopra un paesaggio montano", "Cresta al tramonto"],
-        price: { eur: "8,99 €", xof: "5 500 XOF" },
+        price: { eur: "8,99 €" },
         count: "4 stampe",
         buy: "Acquista"
       },
@@ -548,7 +548,7 @@ window.I18N = {
         name: "Nebulosa Violetta",
         description: "Quattro stampe cosmiche: un gigante gassoso con anelli, una nebulosa di gas e stelle, un pianeta nello spazio profondo e un campo scuro di fondo celestiale. Un piccolo pezzo di cosmo per un salotto o un ufficio.",
         alts: ["Gigante gassoso con anelli", "Nebulosa di gas e stelle", "Pianeta nello spazio profondo", "Campo scuro di fondo celestiale"],
-        price: { eur: "6,99 €", xof: "4 500 XOF" },
+        price: { eur: "6,99 €" },
         count: "4 stampe",
         buy: "Acquista"
       },
@@ -556,7 +556,7 @@ window.I18N = {
         name: "Bosco Umido",
         description: "Quattro stampe di bosco tranquille: una foresta boreale in autunno, una foresta all’ora blu, una foresta di abete all’alba e il sole che illumina le felci. Un angolo verde tranquillo per un salotto, un ufficio o una camera.",
         alts: ["Foresta boreale in autunno", "Foresta all’ora blu", "Foresta di abete all’alba", "Sole che illumina le felci"],
-        price: { eur: "14,99 €", xof: "9 000 XOF" },
+        price: { eur: "14,99 €" },
         count: "4 stampe",
         buy: "Acquista"
       },
@@ -564,7 +564,7 @@ window.I18N = {
         name: "Il Muro Calmo",
         description: "Dodici stampe delle prime tre collezioni: Luna e Montagna (4), Nebulosa Violetta (4) e Bosco Umido (4). Un muro, tre atmosfere, una stanza intera.",
         alts: ["Luna e montagna", "Nebulosa violetta", "Bosco umido"],
-        price: { eur: "24,99 €", xof: "15 000 XOF" },
+        price: { eur: "24,99 €" },
         badge: "La migliore relazione qualità-prezzo",
         count: "12 stampe",
         save: "Risparmio vs. singoli",
@@ -575,7 +575,7 @@ window.I18N = {
         name: "La vita selvatica",
         description: "Cinque stampe di fauna selvatica: un uccello nel cielo del tramonto, un cervo in un bosco, un elefante nella savana, un ritratto di leone e una tartaruga marina. Stampe calme e dettagliate, con un soggetto chiaro, per una camera, un ufficio o un angolo natura.",
         alts: ["Uccello nel cielo del tramonto", "Cervo in un bosco", "Elefante nella savana", "Ritratto di leone", "Tartaruga marina"],
-        price: { eur: "11,99 €", xof: "7 000 XOF" },
+        price: { eur: "11,99 €" },
         count: "5 stampe",
         buy: "Acquista"
       },
@@ -584,7 +584,7 @@ window.I18N = {
         name: "Il Vestito Da Sposa",
         description: "Quattro illustrazioni di abito da sposa: abiti I a IV in una palette di avorio e champagne. Illustrazioni editoriali calme e dettagliate, per una camera, un ufficio o un angolo cerimonia.",
         alts: ["Abito da sposa 01", "Abito da sposa 02", "Abito da sposa 03", "Abito da sposa 04"],
-        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        price: { eur: "9,99 €" },
         count: "4 stampe",
         buy: "Acquista"
       },
@@ -592,7 +592,7 @@ window.I18N = {
         name: "Fiori",
         description: "Quattro illustrazioni floreali: un macro di peonia in fiore, un ramo di ciliegio contro il cielo del tramonto, tulipani rossi nell’erba e girasoli in un campo. Pezze vive e serene per un salotto, un ufficio o una camera.",
         alts: ["Peonia in fiore", "Ramo di ciliegio al tramonto", "Tulipani rossi nell’erba", "Girasoli in un campo"],
-        price: { eur: "9,99 €", xof: "5 500 XOF" },
+        price: { eur: "9,99 €" },
         count: "4 stampe",
         buy: "Acquista"
       },
