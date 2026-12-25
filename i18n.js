@@ -37,7 +37,7 @@ window.I18N = {
         name: "Moon & Mountain",
         description: "Four quiet moon-and-mountain prints: a full moon among the stars, a close lunar surface, a moon above a mountain landscape and a peak at twilight. For a bedroom or reading nook.",
         alts: ["Full moon and stars", "Lunar surface", "Moon above a mountain landscape", "Mountain peak at twilight"],
-        price: { eur: "8,99 €" },
+        price: { eur: "9,99 €" },
         count: "4 prints",
         buy: "Buy"
       },
@@ -45,7 +45,7 @@ window.I18N = {
         name: "Violet Nebula",
         description: "Four cosmic prints: a gas giant with rings, a nebula of gas and stars, a planet in deep space and a dark deep-sky field. A small piece of cosmos for a living room or office.",
         alts: ["Gas giant with rings", "Nebula gas clouds and stars", "Planet in deep space", "Dark deep-sky field"],
-        price: { eur: "6,99 €" },
+        price: { eur: "9,99 €" },
         count: "4 prints",
         buy: "Buy"
       },
@@ -53,7 +53,7 @@ window.I18N = {
         name: "Wet Forest",
         description: "Four calm forest prints: a boreal forest in autumn, a forest during blue hour, a spruce forest at dawn and sunlight illuminating ferns. A quiet green corner for a living room, office or bedroom.",
         alts: ["Boreal forest in autumn", "Forest during blue hour", "Spruce forest at dawn", "Sunlight illuminating ferns"],
-        price: { eur: "14,99 €" },
+        price: { eur: "9,99 €" },
         count: "4 prints",
         buy: "Buy"
       },
@@ -168,7 +168,7 @@ window.I18N = {
         name: "Lune sur la Montagne",
         description: "Quatre affiches tranquilles lune et montagne : une pleine lune parmi les étoiles, une surface lunaire au rapproché, une lune au-dessus d’un paysage montagneux et une cime au crépuscule. Pour une chambre ou un coin lecture.",
         alts: ["Pleine lune et étoiles", "Surface lunaire", "Lune au-dessus d’un paysage montagneux", "Cime au crépuscule"],
-        price: { eur: "8,99 €" },
+        price: { eur: "9,99 €" },
         count: "4 impressions",
         buy: "Acheter"
       },
@@ -176,7 +176,7 @@ window.I18N = {
         name: "Nébuleuse Violette",
         description: "Quatre impressions cosmiques : un géant gazeux avec anneaux, une nébuleuse de gaz et d’étoiles, une planète dans l’espace profond et un champ sombre de fond univers. Un petit morceau de cosmos pour le salon ou le bureau.",
         alts: ["Géante gazeux avec anneaux", "Nébuleuse de gaz et d’étoiles", "Planète dans l’espace profond", "Champ sombre de fond univers"],
-        price: { eur: "6,99 €" },
+        price: { eur: "9,99 €" },
         count: "4 impressions",
         buy: "Acheter"
       },
@@ -184,7 +184,7 @@ window.I18N = {
         name: "Forêt Humide",
         description: "Quatre affiches de forêt calme : une forêt boréale en automne, une forêt à l’heure bleue, une forêt d’épicéa à l’aube et un soleil illuminant les fougères. Un coin vert tranquille pour le salon, le bureau ou la chambre.",
         alts: ["Forêt boréale en automne", "Forêt à l’heure bleue", "Forêt d’épicéa à l’aube", "Soleil illuminant les fougères"],
-        price: { eur: "14,99 €" },
+        price: { eur: "9,99 €" },
         count: "4 impressions",
         buy: "Acheter"
       },
@@ -299,7 +299,7 @@ window.I18N = {
         name: "Luna y Montaña",
         description: "Cuatro estampas tranquilas de luna y montaña: una luna llena entre estrellas, una superficie lunar de cerca, una luna sobre un paisaje montañoso y una cumbre al atardecer. Para un dormitorio o un rincón de lectura.",
         alts: ["Luna llena y estrellas", "Superficie lunar", "Luna sobre un paisaje montañoso", "Cumbre al atardecer"],
-        price: { eur: "8,99 €" },
+        price: { eur: "9,99 €" },
         count: "4 estampas",
         buy: "Comprar"
       },
@@ -307,7 +307,7 @@ window.I18N = {
         name: "Nebulosa Violeta",
         description: "Cuatro estampas cósmicas: un gigante gaseoso con anillos, una nebulosa de gas y estrellas, un planeta en el espacio profundo y un campo oscuro de fondo celeste. Un pequeño pedazo de cosmos para un salón o un escritorio.",
         alts: ["Gigante gaseoso con anillos", "Nebulosa de gas y estrellas", "Planeta en el espacio profundo", "Campo oscuro de fondo celeste"],
-        price: { eur: "6,99 €" },
+        price: { eur: "9,99 €" },
         count: "4 estampas",
         buy: "Comprar"
       },
@@ -315,7 +315,7 @@ window.I18N = {
         name: "Bosque Húmedo",
         description: "Cuatro estampas de bosque tranquilo: un bosque boreal en otoño, un bosque a la hora azul, un bosque de abetos al amanecer y la luz del sol iluminando helechos. Un rincón verde tranquilo para un salón, un escritorio o un dormitorio.",
         alts: ["Bosque boreal en otoño", "Bosque a la hora azul", "Bosque de abetos al amanecer", "Sol iluminando helechos"],
-        price: { eur: "14,99 €" },
+        price: { eur: "9,99 €" },
         count: "4 estampas",
         buy: "Comprar"
       },
@@ -430,7 +430,7 @@ window.I18N = {
         name: "Lua e Montanha",
         description: "Quatro impressões tranquilas de lua e montanha: uma lua cheia entre estrelas, uma superfície lunar de perto, uma lua sobre uma paisagem montanhosa e uma crista ao pôr do sol. Para um quarto ou um canto de leitura.",
         alts: ["Lua cheia e estrelas", "Superfície lunar", "Lua sobre uma paisagem montanhosa", "Crista ao pôr do sol"],
-        price: { eur: "8,99 €" },
+        price: { eur: "9,99 €" },
         count: "4 impressões",
         buy: "Comprar"
       },
@@ -438,7 +438,7 @@ window.I18N = {
         name: "Nebulosa Violeta",
         description: "Quatro impressões cósmicas: um gigante gasoso com anéis, uma nebulosa de gás e estrelas, um planeta no espaço profundo e um campo escuro de fundo celeste. Um pedaço de cosmos para a sala ou o escritório.",
         alts: ["Gigante gasoso com anéis", "Nebulosa de gás e estrelas", "Planeta no espaço profundo", "Campo escuro de fundo celeste"],
-        price: { eur: "6,99 €" },
+        price: { eur: "9,99 €" },
         count: "4 impressões",
         buy: "Comprar"
       },
@@ -446,7 +446,7 @@ window.I18N = {
         name: "Floresta Úmida",
         description: "Quatro impressões de floresta calma: uma floresta boreal no outono, uma floresta à hora azul, uma floresta de abetos ao amanhecer e o sol iluminando samambaias. Um canto verde tranquilo para a sala, o escritório ou o quarto.",
         alts: ["Floresta boreal no outono", "Floresta à hora azul", "Floresta de abetos ao amanhecer", "Sol iluminando samambaias"],
-        price: { eur: "14,99 €" },
+        price: { eur: "9,99 €" },
         count: "4 impressões",
         buy: "Comprar"
       },
@@ -560,7 +560,7 @@ window.I18N = {
         name: "Luna e Montagna",
         description: "Quattro stampe tranquille di luna e montagna: una luna piena tra le stelle, una superficie lunare vicina, una luna sopra un paesaggio montano e una cresta al tramonto. Per una camera o un angolo di lettura.",
         alts: ["Luna piena e stelle", "Superficie lunare", "Luna sopra un paesaggio montano", "Cresta al tramonto"],
-        price: { eur: "8,99 €" },
+        price: { eur: "9,99 €" },
         count: "4 stampe",
         buy: "Acquista"
       },
@@ -568,7 +568,7 @@ window.I18N = {
         name: "Nebulosa Violetta",
         description: "Quattro stampe cosmiche: un gigante gassoso con anelli, una nebulosa di gas e stelle, un pianeta nello spazio profondo e un campo scuro di fondo celestiale. Un piccolo pezzo di cosmo per un salotto o un ufficio.",
         alts: ["Gigante gassoso con anelli", "Nebulosa di gas e stelle", "Pianeta nello spazio profondo", "Campo scuro di fondo celestiale"],
-        price: { eur: "6,99 €" },
+        price: { eur: "9,99 €" },
         count: "4 stampe",
         buy: "Acquista"
       },
@@ -576,7 +576,7 @@ window.I18N = {
         name: "Bosco Umido",
         description: "Quattro stampe di bosco tranquille: una foresta boreale in autunno, una foresta all’ora blu, una foresta di abete all’alba e il sole che illumina le felci. Un angolo verde tranquillo per un salotto, un ufficio o una camera.",
         alts: ["Foresta boreale in autunno", "Foresta all’ora blu", "Foresta di abete all’alba", "Sole che illumina le felci"],
-        price: { eur: "14,99 €" },
+        price: { eur: "9,99 €" },
         count: "4 stampe",
         buy: "Acquista"
       },
