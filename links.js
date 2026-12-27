@@ -37,5 +37,5 @@ function buy(key) {
       "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     return;
   }
-  window.open(url, "_blank", "noopener");
+  window.location.href = url;
 }
