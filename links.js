@@ -2,12 +2,12 @@
 // Paste a single Chariow/Stripe checkout URL per product. If it is empty,
 // the button opens a pre-filled order email instead.
 const LINKS = {
-  "moon-mountain": { url: "" },
-  "violet-nebula": { url: "" },
-  "wet-forest": { url: "" },
-  "wild-life": { url: "" },
-  "wedding-dress": { url: "" },
-  "flowers": { url: "" },
+  "moon-mountain": { url: "https://rxiwtyft.mychariow.com/prd_jy9n2vl5" },
+  "violet-nebula": { url: "https://rxiwtyft.mychariow.com/prd_zu8n2upz" },
+  "wet-forest": { url: "https://rxiwtyft.mychariow.com/prd_x1321rnp" },
+  "wild-life": { url: "https://rxiwtyft.mychariow.com/prd_jlupbstj" },
+  "wedding-dress": { url: "https://rxiwtyft.mychariow.com/prd_hruag46p" },
+  "flowers": { url: "https://rxiwtyft.mychariow.com/prd_ay2mstde" },
   "calm-wall-collection": { url: "" }
 };
 
