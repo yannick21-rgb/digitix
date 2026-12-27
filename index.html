@@ -17,6 +17,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="brand/logo.png">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="extras.css">
 </head>
 <body>
   <div class="launch-banner" id="banner"></div>
@@ -40,6 +41,7 @@
         <a href="#collection" id="navCollections">Collections</a>
         <a href="#sizes" id="navSizes">Sizes</a>
         <a href="#how" id="navHow">How it works</a>
+        <a href="#subscribe">Get notified</a>
         <a href="/en/journal/">Journal</a>
         <div class="lang" id="langSwitch" role="group" aria-label="Language"></div>
       </nav>
@@ -119,6 +121,25 @@
         </div>
       </div>
     </section>
+
+    <section class="section subscribe-section" id="subscribe">
+      <div class="wrap subscribe-inner">
+        <div>
+          <p class="eyebrow">New collections</p>
+          <h2>Get notified when a new collection arrives</h2>
+          <p>Leave your email and we will tell you when a new Digitixx collection is published. No spam. Unsubscribe anytime.</p>
+        </div>
+        <form class="subscribe-form" data-subscribe-form novalidate>
+          <label for="subscribe-email">Email address</label>
+          <div class="subscribe-row">
+            <input id="subscribe-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <button class="button" type="submit">Notify me</button>
+          </div>
+          <p class="subscribe-status" data-subscribe-status role="status" aria-live="polite"></p>
+          <p class="small-note">We use your email only to notify you about new collections.</p>
+        </form>
+      </div>
+    </section>
   </main>
 
   <footer>
@@ -129,7 +150,9 @@
       </div>
       <div>
         <a href="#collection" id="footerCollections"></a> ·
-        <a href="#sizes" id="footerSizes"></a><br>
+        <a href="#sizes" id="footerSizes"></a> ·
+        <a href="#subscribe" id="footerSubscribe">Get notified</a> ·
+        <a href="#" data-cookie-settings>Cookies</a><br>
         <span id="footerLicense"></span> <span id="footerContact"></span> <a href="mailto:yannickhoundonou11@gmail.com">yannickhoundonou11@gmail.com</a>
       </div>
     </div>
@@ -138,5 +161,7 @@
   <script src="i18n.js"></script>
   <script src="links.js"></script>
   <script src="app.js"></script>
+  <script src="consent.js"></script>
+  <script src="newsletter.js"></script>
 </body>
 </html>

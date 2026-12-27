@@ -27,6 +27,7 @@
   <link rel="icon" type="image/png" href="/brand/logo.png">
   <link rel="stylesheet" href="/style.css">
   <link rel="stylesheet" href="/collection.css">
+  <link rel="stylesheet" href="/extras.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"La vie sauvage","description":"Cinq impressions de faune sauvage : un oiseau dans un ciel du soir, un cerf dans une forêt, un éléphant en savane, un portrait de lion et une tortue marine. Des images calmes et détaillées, à un sujet clair, pour une chambre, un bureau ou un coin nature.","image":["https://digitix-blue.vercel.app/images/wild-life/01.jpg"],"brand":{"@type":"Brand","name":"Digitixx"},"offers":{"@type":"Offer","url":"https://digitix-blue.vercel.app/fr/collections/wild-life/","priceCurrency":"USD","price":"11.99","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://digitix-blue.vercel.app/"},{"@type":"ListItem","position":2,"name":"Collections","item":"https://digitix-blue.vercel.app/"},{"@type":"ListItem","position":3,"name":"La vie sauvage","item":"https://digitix-blue.vercel.app/fr/collections/wild-life/"}]}</script>
   <script src="/lang-auto.js"></script>
@@ -46,6 +47,7 @@
         <a href="/?lang=fr#sizes">Tailles</a>
         <a href="/?lang=fr#how">Comment ça marche</a>
         
+        <a href="/?lang=fr#subscribe">Get notified</a>
         <div class="lang">
           <select aria-label="Langue" onchange="try{localStorage.setItem('digitixx-lang', this.value)}catch(e){} if (this.value) window.location.href='/' + this.value + '/collections/wild-life/'">
             <option value="en">English</option><option value="fr" selected>Français</option><option value="es">Español</option><option value="pt">Português</option><option value="it">Italiano</option>
@@ -71,6 +73,7 @@
         <button class="button" type="button" onclick="buy('wild-life')">Acheter</button>
       </div>
       <p class="small-note">Téléchargement numérique. Aucune livraison, aucun stock.</p>
+      <p class="small-note">New collection? <a href="/?lang=fr#subscribe">Get an email</a>.</p>
     </section>
 
     <section class="section">
@@ -151,6 +154,8 @@
       <div>
         <a href="/?lang=fr#collection">Collections</a> ·
         <a href="/?lang=fr#sizes">Tailles</a><br>
+        <a href="/?lang=fr#subscribe">Get notified</a> ·
+        <a href="#" data-cookie-settings>Cookies</a><br>
         
         Licence d’usage personnel. Contact : <a href="mailto:yannickhoundonou11@gmail.com">yannickhoundonou11@gmail.com</a>
       </div>
@@ -160,5 +165,7 @@
   <script src="/i18n.js"></script>
   <script src="/links.js"></script>
   <script src="/share-v5.js"></script>
+  <script src="/consent.js"></script>
+  <script src="/newsletter.js"></script>
 </body>
 </html>
