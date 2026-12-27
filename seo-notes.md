@@ -4,9 +4,10 @@
 
 - One page per collection per language, with canonical, hreflang, meta description and Product/Breadcrumb structured data.
 - A dedicated `/en/collections/` hub with all six collections and a CollectionPage/ItemList schema.
+- A gallery at `/<lang>/gallery/` for all five languages, with all 25 prints, collection filters and a lightbox.
 - Four English journal articles: minimalist wall art, printing at home, neutral bedroom decor and Japandi wall art.
 - Internal links from the journal articles to the relevant collections and the hub.
-- `sitemap.xml` with 38 URLs and `robots.txt`.
+- `sitemap.xml` with 43 URLs and `robots.txt`.
 
 ## Start here
 
@@ -14,7 +15,7 @@
    - Add a URL-prefix property for `https://digitix-blue.vercel.app/` (or the custom domain if one is used).
    - Verify with an HTML tag or DNS. The verification tag can be added to `index.html` when you have the code.
    - Submit `https://digitix-blue.vercel.app/sitemap.xml`.
-   - Use URL Inspection → Request indexing for the home, `/en/collections/`, the six `/en/collections/<slug>/` pages and the four journal articles.
+   - Use URL Inspection → Request indexing for the home, `/en/collections/`, `/en/gallery/`, the six `/en/collections/<slug>/` pages and the four journal articles.
 2. Bing Webmaster Tools:
    - Add the site. You can import it from Google Search Console or submit the same sitemap.
 3. Check that the pages return 200 and are not `noindex`.
