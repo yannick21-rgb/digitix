@@ -6,6 +6,9 @@
   <title>Digitixx — Minimalist digital wall art</title>
   <meta name="description" content="Six collections of minimalist wall art prints — moon, nebula, forest, wedding dress, flowers and wildlife — with four prints in each (wildlife five). 300 dpi PDFs and JPGs, US sizes and A4/A3. Instant digital download.">
   <meta name="theme-color" content="#f2ecdf">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://digitix-blue.vercel.app/">
+  <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Digitixx — Minimalist digital wall art">
   <meta property="og:description" content="Six collections, four prints each (wildlife five): moon, nebula, forest, wedding dress and flowers. 300 dpi, US and A-series, instant download.">
   <meta property="og:type" content="website">
@@ -15,6 +18,42 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:description" content="Six minimalist collections of digital wall art prints. Four to five prints each, five PDF sizes plus a JPG, instant download.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Digitixx",
+        "url": "https://digitix-blue.vercel.app/",
+        "description": "Minimalist digital wall art prints for home styling."
+      },
+      {
+        "@type": "WebSite",
+        "name": "Digitixx",
+        "url": "https://digitix-blue.vercel.app/",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://digitix-blue.vercel.app/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Digitixx collections",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "url": "https://digitix-blue.vercel.app/en/collections/moon-mountain/" },
+          { "@type": "ListItem", "position": 2, "url": "https://digitix-blue.vercel.app/en/collections/violet-nebula/" },
+          { "@type": "ListItem", "position": 3, "url": "https://digitix-blue.vercel.app/en/collections/wet-forest/" },
+          { "@type": "ListItem", "position": 4, "url": "https://digitix-blue.vercel.app/en/collections/wild-life/" },
+          { "@type": "ListItem", "position": 5, "url": "https://digitix-blue.vercel.app/en/collections/wedding-dress/" },
+          { "@type": "ListItem", "position": 6, "url": "https://digitix-blue.vercel.app/en/collections/flowers/" }
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="icon" type="image/png" href="brand/logo.png">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="extras.css">
@@ -39,6 +78,7 @@
       </a>
       <nav class="nav" aria-label="Main">
         <a href="#collection" id="navCollections">Collections</a>
+        <a href="/en/collections/">All collections</a>
         <a href="#sizes" id="navSizes">Sizes</a>
         <a href="#how" id="navHow">How it works</a>
         <a href="#subscribe">Get notified</a>
@@ -150,6 +190,7 @@
       </div>
       <div>
         <a href="#collection" id="footerCollections"></a> ·
+        <a href="/en/collections/">All collections</a> ·
         <a href="#sizes" id="footerSizes"></a> ·
         <a href="#subscribe" id="footerSubscribe">Get notified</a> ·
         <a href="#" data-cookie-settings>Cookies</a><br>

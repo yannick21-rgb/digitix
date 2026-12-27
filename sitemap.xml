@@ -275,6 +275,10 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://digitix-blue.vercel.app/it/collections/flowers/"/>
   </url>
   <url>
+    <loc>https://digitix-blue.vercel.app/en/collections/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://digitix-blue.vercel.app/en/cookies/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>

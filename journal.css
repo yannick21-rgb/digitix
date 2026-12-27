@@ -15,6 +15,13 @@ nav a { color:var(--ink); text-decoration:none; font-size:14px; }
 nav a:hover { color:#8a5a3b; }
 .button { display:inline-block; background:#2b2824; color:#fff; text-decoration:none; padding:11px 17px; border-radius:3px; font-size:14px; }
 .button:hover { background:#403a33; color:#fff; }
+.button-light { background:#fff; color:var(--ink); border:1px solid #cfc3b2; }
+.button-light:hover { background:#f2ecdf; color:var(--ink); }
+.hero-actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; }
+.checklist { padding-left:20px; }
+.checklist li { margin:6px 0; }
+.text-link { color:#8a5a3b; }
+.card-meta { margin-top:8px !important; font-size:13px !important; }
 .hero { padding:58px 0 28px; }
 .eyebrow { margin:0 0 8px; color:var(--accent); text-transform:uppercase; letter-spacing:.14em; font-size:12px; font-weight:600; }
 h1 { font-family: Georgia, "Times New Roman", serif; font-size:clamp(36px, 5vw, 62px); line-height:1.06; font-weight:400; margin:0 0 16px; }
