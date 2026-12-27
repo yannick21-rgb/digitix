@@ -47,7 +47,7 @@
         <a href="/?lang=it#how">Come funziona</a>
         
         <div class="lang">
-          <select aria-label="Lingua" onchange="if (this.value) window.location.href='/' + this.value + '/collections/wet-forest/'">
+          <select aria-label="Lingua" onchange="try{localStorage.setItem('digitixx-lang', this.value)}catch(e){} if (this.value) window.location.href='/' + this.value + '/collections/wet-forest/'">
             <option value="en">English</option><option value="fr">Français</option><option value="es">Español</option><option value="pt">Português</option><option value="it" selected>Italiano</option>
           </select>
         </div>
