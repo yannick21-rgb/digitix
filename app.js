@@ -1,7 +1,7 @@
 /* Digitixx — renders the whole page from window.I18N.
    One source of truth; switching language re-renders every section at once. */
 (function () {
-  const ORDER = ["moon-mountain","violet-nebula","wet-forest","wild-life","wedding-dress","flowers","calm-wall-collection"];
+  const ORDER = ["moon-mountain","violet-nebula","wet-forest","wild-life","wedding-dress","flowers"];
   const LABELS = { en: "English", fr: "Français", es: "Español", pt: "Português", it: "Italiano" };
   const ROOMS = ["salon", "chambre", "cuisine"];
   const ROOM_IMAGES = {
@@ -71,7 +71,7 @@
             '<p class="eyebrow">' + p.badge + "</p>" +
             '<h3><a href="/' + lang + '/collections/' + slug + '/">' + p.name + '</a></h3>' +
             "<p>" + p.description + "</p>" +
-            '<div class="price"><strong>' + p.price.eur + "</strong><span>" + p.save + "</span></div>" +
+            '<div class="price"><strong>' + p.price.usd + "</strong><span>" + p.save + "</span></div>" +
             '<button class="button" type="button" onclick="buy(\'' + key + '\')">' + p.buyBundle + "</button>" +
           "</div>" +
         "</article>"
@@ -84,7 +84,7 @@
         '<div class="product-body">' +
           '<h3><a href="/' + lang + '/collections/' + slug + '/">' + p.name + '</a></h3>' +
           "<p>" + p.description + "</p>" +
-          '<div class="price"><strong>' + p.price.eur + "</strong><span>" + p.count + "</span></div>" +
+          '<div class="price"><strong>' + p.price.usd + "</strong><span>" + p.count + "</span></div>" +
           '<button class="button" type="button" onclick="buy(\'' + key + '\')">' + p.buy + "</button>" +
         "</div>" +
       "</article>"
