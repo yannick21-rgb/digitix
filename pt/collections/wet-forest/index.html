@@ -19,6 +19,9 @@
   <meta property="og:description" content="Quatro impressões de floresta calma: uma floresta boreal no outono, uma floresta à hora azul, uma floresta de abetos ao amanhecer e o sol iluminando samambaias. Um canto verde tranquilo para a sala, o escritório ou o quarto.">
   <meta property="og:image" content="https://digitix-blue.vercel.app/images/wet-forest/01.jpg">
   <meta property="og:image:alt" content="Floresta Úmida">
+  <meta property="product:price:amount" content="9.99">
+  <meta property="product:price:currency" content="USD">
+  <meta property="product:availability" content="in stock">
   <meta property="og:locale" content="pt_PT">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Floresta Úmida | Digitixx">
@@ -48,7 +51,6 @@
         <a href="/?lang=pt#how">Como funciona</a>
         <a href="/pt/gallery/">Gallery</a>
         
-        <a href="/?lang=pt#subscribe">Get notified</a>
         <div class="lang">
           <select aria-label="Idioma" onchange="try{localStorage.setItem('digitixx-lang', this.value)}catch(e){} if (this.value) window.location.href='/' + this.value + '/collections/wet-forest/'">
             <option value="en">English</option><option value="fr">Français</option><option value="es">Español</option><option value="pt" selected>Português</option><option value="it">Italiano</option>
@@ -71,7 +73,7 @@
       <div class="collection-buy">
         <span class="price"><strong>$9.99</strong><span>4 impressões</span></span>
         
-        <button class="button" type="button" onclick="buy('wet-forest')">Comprar</button>
+        <button class="button" type="button" onclick="buy('wet-forest', 'collection_page')">Comprar</button>
       </div>
       <p class="small-note">Transferência digital. Sem envio, sem estoque.</p>
       <p class="small-note">New collection? <a href="/?lang=pt#subscribe">Get an email</a>.</p>
@@ -154,12 +156,14 @@
       </div>
       <div>
         <a href="/?lang=pt#collection">Coleções</a> ·
-        <a href="/?lang=pt#sizes">Tamanhos</a><br>
-        <a href="/?lang=pt#subscribe">Get notified</a> ·
-        <a href="#" data-cookie-settings>Cookies</a> ·
-        <a href="/pt/gallery/">Gallery</a><br>
+        <a href="/?lang=pt#sizes">Tamanhos</a> ·
+        <a href="/pt/gallery/">Galeria</a> ·
         
-        Licença de uso pessoal. Contacto: <a href="mailto:yannickhoundonou11@gmail.com">yannickhoundonou11@gmail.com</a>
+        <a href="/en/privacy/">Privacidade</a> ·
+        <a href="/en/terms/">Termos</a> ·
+        <a href="/en/refund-policy/">Política de reembolso</a> ·
+        <a href="/en/cookies/">Cookies</a><br>
+        Licença de uso pessoal. Contacto: <a href="mailto:yannickhoundonou11@gmail.com" data-contact-email>yannickhoundonou11@gmail.com</a>
       </div>
     </div>
   </footer>

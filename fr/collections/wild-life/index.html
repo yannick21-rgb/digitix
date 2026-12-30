@@ -19,6 +19,9 @@
   <meta property="og:description" content="Cinq impressions de faune sauvage : un oiseau dans un ciel du soir, un cerf dans une forêt, un éléphant en savane, un portrait de lion et une tortue marine. Des images calmes et détaillées, à un sujet clair, pour une chambre, un bureau ou un coin nature.">
   <meta property="og:image" content="https://digitix-blue.vercel.app/images/wild-life/01.jpg">
   <meta property="og:image:alt" content="La vie sauvage">
+  <meta property="product:price:amount" content="11.99">
+  <meta property="product:price:currency" content="USD">
+  <meta property="product:availability" content="in stock">
   <meta property="og:locale" content="fr">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="La vie sauvage | Digitixx">
@@ -48,7 +51,6 @@
         <a href="/?lang=fr#how">Comment ça marche</a>
         <a href="/fr/gallery/">Gallery</a>
         
-        <a href="/?lang=fr#subscribe">Get notified</a>
         <div class="lang">
           <select aria-label="Langue" onchange="try{localStorage.setItem('digitixx-lang', this.value)}catch(e){} if (this.value) window.location.href='/' + this.value + '/collections/wild-life/'">
             <option value="en">English</option><option value="fr" selected>Français</option><option value="es">Español</option><option value="pt">Português</option><option value="it">Italiano</option>
@@ -71,7 +73,7 @@
       <div class="collection-buy">
         <span class="price"><strong>$11.99</strong><span>5 impressions</span></span>
         
-        <button class="button" type="button" onclick="buy('wild-life')">Acheter</button>
+        <button class="button" type="button" onclick="buy('wild-life', 'collection_page')">Acheter</button>
       </div>
       <p class="small-note">Téléchargement numérique. Aucune livraison, aucun stock.</p>
       <p class="small-note">New collection? <a href="/?lang=fr#subscribe">Get an email</a>.</p>
@@ -154,12 +156,14 @@
       </div>
       <div>
         <a href="/?lang=fr#collection">Collections</a> ·
-        <a href="/?lang=fr#sizes">Tailles</a><br>
-        <a href="/?lang=fr#subscribe">Get notified</a> ·
-        <a href="#" data-cookie-settings>Cookies</a> ·
-        <a href="/fr/gallery/">Gallery</a><br>
+        <a href="/?lang=fr#sizes">Tailles</a> ·
+        <a href="/fr/gallery/">Galerie</a> ·
         
-        Licence d’usage personnel. Contact : <a href="mailto:yannickhoundonou11@gmail.com">yannickhoundonou11@gmail.com</a>
+        <a href="/en/privacy/">Confidentialité</a> ·
+        <a href="/en/terms/">Conditions</a> ·
+        <a href="/en/refund-policy/">Politique de remboursement</a> ·
+        <a href="/en/cookies/">Cookies</a><br>
+        Licence d’usage personnel. Contact : <a href="mailto:yannickhoundonou11@gmail.com" data-contact-email>yannickhoundonou11@gmail.com</a>
       </div>
     </div>
   </footer>
