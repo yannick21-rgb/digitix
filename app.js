@@ -1,7 +1,7 @@
 /* Digitixx — renders the whole page from window.I18N.
    One source of truth; switching language re-renders every section at once. */
 (function () {
-  const ORDER = ["moon-mountain","violet-nebula","wet-forest","calm-wall-collection","wild-life","wedding-dress","flowers"];
+  const ORDER = ["moon-mountain","violet-nebula","wet-forest","wild-life","wedding-dress","flowers"];
   const LABELS = { en: "English", fr: "Français", es: "Español", pt: "Português", it: "Italiano" };
   const ROOMS = ["salon", "chambre", "cuisine"];
   const ROOM_IMAGES = {
@@ -270,7 +270,7 @@
 
     const buyBtn = document.getElementById("artBuy");
     if (buyBtn) {
-      buyBtn.textContent = "Shop " + product.name + " — " + product.price.usd;
+      buyBtn.textContent = (product.buy || "Buy") + " " + product.name + " — " + product.price.usd;
       buyBtn.onclick = function () {
         buy(viewerState.collection, "room_viewer");
       };
@@ -435,7 +435,6 @@
     text("heroSizes", t.hero.sizes);
     text("heroNote", t.hero.note);
     text("heroReassure", (t.hero && t.hero.reassure) || reassurance(t));
-    text("heroDisclaimer", (t.hero && t.hero.disclaimer) || t.hero.note);
     renderRoomViewer(t);
 
     text("collectionsEyebrow", t.collections.eyebrow);

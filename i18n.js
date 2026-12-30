@@ -8,7 +8,7 @@ window.I18N = {
       title: "Digitixx — Minimalist digital wall art",
       description: "Six collections of minimalist wall art prints — moon, nebula, forest, wedding dress, flowers and wildlife — with four prints in each (wildlife five). 300 dpi PDFs and JPGs, US sizes and A4/A3. Instant digital download.",
       ogTitle: "Digitixx — Minimalist digital wall art",
-      ogDescription: "Six collections, four prints each (wildlife five): moon, nebula, forest, wedding dress and flowers. 300 dpi, US and A-series, instant download."
+      ogDescription: "Six collections, four prints each (wildlife five): moon, nebula, forest, wildlife, wedding dress and flowers. 300 dpi, US and A-series, instant download."
     },
     banner: "Six collections are live — moon, nebula, forest, wildlife, wedding dress and flowers.",
     brandTagline: "Digital wall art",
@@ -33,7 +33,7 @@ window.I18N = {
     collections: {
       eyebrow: "Collections",
       title: "Six collections",
-      intro: "Every file is 300 dpi, with no text, signature or frame. Choose one collection or the twelve-print Calm Wall bundle."
+      intro: "Every file is 300 dpi, with no text, signature or frame. Four prints per collection (five for Wild Life), ready to print at home or a local print shop."
     },
     reassure: "Instant Digital Download · 300 DPI Print-Ready PDFs · Print at Home, Staples, or FedEx",
     products: {
