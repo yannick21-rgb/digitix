@@ -26,7 +26,7 @@
       var url = button.getAttribute("data-copy-url") || window.location.href;
       var section = button.closest(".share-section");
       var status = section ? section.querySelector("[data-share-status]") : null;
-      var done = button.getAttribute("data-copied") || "Lien copié !";
+      var done = button.getAttribute("data-copied") || "Link copied!";
       var show = function (message) {
         if (status) status.textContent = message;
       };
@@ -42,9 +42,9 @@
             if (input) {
               input.focus();
               input.select();
-              show("Copie automatique impossible : lien sélectionné.");
+              show("Automatic copy failed: link selected");
             } else {
-              show("Copie impossible");
+              show("Could not copy link");
             }
           }
         });
@@ -55,9 +55,9 @@
         if (input) {
           input.focus();
           input.select();
-          show("Copie automatique impossible : lien sélectionné.");
+          show("Automatic copy failed: link selected");
         } else {
-          show("Copie impossible");
+          show("Could not copy link");
         }
       }
     });

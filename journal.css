@@ -1,10 +1,20 @@
-:root { --ink:#24211d; --muted:#6b645a; --paper:#fbf8f2; --line:#ded4c6; --accent:#8a6f5a; --soft:#efe6d8; }
+:root {
+  --cream: #f2ecdf;
+  --cream-2: #e9e1d2;
+  --ink: #1e2a2a;
+  --muted: #5b6661;
+  --accent: #2f4f5a;
+  --line: #d8cebd;
+  --white: #fffdf8;
+  --paper: #f2ecdf;
+  --soft: #e9e1d2;
+}
 * { box-sizing: border-box; }
 body { margin:0; background:var(--paper); color:var(--ink); font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; line-height:1.65; }
-a { color:#8a5a3b; }
-a:hover { color:#6b452d; }
+a { color: var(--accent); }
+a:hover { color: var(--ink); }
 .wrap { width:min(1120px, calc(100% - 40px)); margin:auto; }
-.site-header { position:sticky; top:0; z-index:10; background:rgba(251,248,242,.97); border-bottom:1px solid var(--line); backdrop-filter:blur(8px); }
+.site-header { position:sticky; top:0; z-index:10; background: rgba(242,236,223,.97); border-bottom:1px solid var(--line); backdrop-filter:blur(8px); }
 .header-inner { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:14px 0; }
 .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); }
 .brand img { height:34px; width:auto; display:block; }
@@ -12,7 +22,7 @@ a:hover { color:#6b452d; }
 .brand span { font-size:12px; color:var(--muted); }
 nav { display:flex; align-items:center; gap:18px; flex-wrap:wrap; }
 nav a { color:var(--ink); text-decoration:none; font-size:14px; }
-nav a:hover { color:#8a5a3b; }
+nav a:hover { color: var(--accent); }
 .button { display:inline-block; background:#2b2824; color:#fff; text-decoration:none; padding:11px 17px; border-radius:3px; font-size:14px; }
 .button:hover { background:#403a33; color:#fff; }
 .button-light { background:#fff; color:var(--ink); border:1px solid #cfc3b2; }
@@ -20,7 +30,7 @@ nav a:hover { color:#8a5a3b; }
 .hero-actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; }
 .checklist { padding-left:20px; }
 .checklist li { margin:6px 0; }
-.text-link { color:#8a5a3b; }
+.text-link { color: var(--accent); }
 .card-meta { margin-top:8px !important; font-size:13px !important; }
 .hero { padding:58px 0 28px; }
 .eyebrow { margin:0 0 8px; color:var(--accent); text-transform:uppercase; letter-spacing:.14em; font-size:12px; font-weight:600; }
