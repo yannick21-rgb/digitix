@@ -10,28 +10,32 @@ window.I18N = {
       ogTitle: "Digitixx — Minimalist digital wall art",
       ogDescription: "Six collections, four prints each (wildlife five): moon, nebula, forest, wedding dress and flowers. 300 dpi, US and A-series, instant download."
     },
-    banner: "Six collections are live — four prints in each, plus a five-print wildlife set.",
+    banner: "Six collections are live — moon, nebula, forest, wildlife, wedding dress and flowers.",
     brandTagline: "Digital wall art",
     nav: { collections: "Collections", sizes: "Sizes", how: "How it works" },
     hero: {
       eyebrow: "Digital prints · 4 or 5 per collection · 300 dpi",
       title: "Wall art that makes a room slower.",
-      lead: "Six collections — a moon, a nebula, a forest, flowers, a wedding dress and a wildlife series — with four prints in each, plus five wildlife prints. Made for bedrooms, offices and living rooms. Download, print, frame.",
+      lead: "Six collections — a moon, a nebula, a forest, flowers, a wedding dress and a wildlife series — made for bedrooms, offices and living rooms. Download, print, frame.",
       shop: "Shop the collections",
       sizes: "See sizes",
       note: "Instant digital download. Personal use only. No physical item is shipped.",
+      reassure: "Instant Digital Download · 300 DPI Print-Ready PDFs · Print at Home, Staples, or FedEx",
+      disclaimer: "Personal use only. No physical item is shipped.",
       imageNote: "Pick a room and a print to see it hanging on the wall.",
       roomsLabel: "Room",
       rooms: { salon: "Living room", chambre: "Bedroom", cuisine: "Kitchen" },
       collectionLabel: "Collection",
       artLabel: "Print",
+      detailsLink: "View collection details →",
       roomAlt: "Minimalist {room} with a print on the wall"
     },
     collections: {
       eyebrow: "Collections",
       title: "Six collections",
-      intro: "Four or five prints in each. Pick one collection or the wildlife set. Every file is 300 dpi, with no text, signature or frame."
+      intro: "Every file is 300 dpi, with no text, signature or frame. Choose one collection or the twelve-print Calm Wall bundle."
     },
+    reassure: "Instant Digital Download · 300 DPI Print-Ready PDFs · Print at Home, Staples, or FedEx",
     products: {
       "moon-mountain": {
         name: "Moon & Mountain",
@@ -64,7 +68,7 @@ window.I18N = {
         price: { usd: "$24.99" },
         badge: "Best value",
         count: "12 prints",
-        save: "Save vs. singles",
+        save: "Save $5 vs. buying separately",
         buyBundle: "Buy the bundle",
       },
 
@@ -113,8 +117,8 @@ window.I18N = {
       intro: "Digital download. No shipping, no inventory.",
       steps: [
         { title: "Choose a collection", text: "Pick one collection of four or five prints, or the wildlife set. Choose US or A-series sizes inside the files." },
-        { title: "Pay", text: "Pay by card or mobile money on a secure checkout." },
-        { title: "Download", text: "You get your download link by email immediately, or within a few hours if we need to verify the order." }
+        { title: "Pay", text: "Pay securely by credit or debit card." },
+        { title: "Download", text: "Receive your instant download link by email immediately after checkout." }
       ],
       noteTitle: "What’s included:",
       note: "Each print comes as PDF 8x10, 11x14, 16x20, A4 and A3 at 300 dpi, plus a JPG 3000x3750. A collection has four prints, the wildlife set five. Personal, non-commercial use only. Files are not resalable or redistributable."
@@ -123,8 +127,30 @@ window.I18N = {
       tagline: "Digital wall art. © 2026. All rights reserved.",
       collections: "Collections",
       sizes: "Sizes",
+      gallery: "Gallery",
+      journal: "Journal",
       license: "Personal use license.",
-      contact: "Contact:"
+      contact: "Contact:",
+      privacy: "Privacy",
+      terms: "Terms",
+      refund: "Refund policy",
+      cookies: "Cookies"
+    },
+    newsletter: {
+      eyebrow: "Free print",
+      title: "Get 1 free minimalist print (300 DPI) + early access to new collections",
+      text: "Leave your email and we'll send one free print right away, plus early access to new collections. No spam. Unsubscribe anytime.",
+      button: "Send me my free print",
+      label: "Email address",
+      note: "We use your email only to send your free print and collection updates.",
+      success: "You're on the list. Check your email for your free print — and early access.",
+      error: "Something went wrong. Please try again.",
+      notConfigured: "The newsletter isn't connected yet. Please try again later."
+    },
+    filters: { all: "All", nature: "Nature & Space", curated: "Botanical & Editorial" },
+    notice: {
+      bundleComingSoon: "This bundle is not on sale yet. Please check back soon.",
+      linkUnavailable: "This product is not available for checkout yet. Please try again later."
     },
     mail: {
       subject: "Order {name}",
@@ -151,11 +177,14 @@ window.I18N = {
       shop: "Voir les collections",
       sizes: "Voir les tailles",
       note: "Téléchargement immédiat. Usage personnel uniquement. Aucun objet physique n’est expédié.",
+      reassure: "Téléchargement numérique instantané · PDF prêts pour l’impression 300 dpi · Impression à la maison, chez Staples ou avec FedEx",
+      disclaimer: "Usage personnel uniquement. Aucun objet physique n’est expédié.",
       imageNote: "Choisissez une pièce et un tableau pour voir le rendu sur le mur.",
       roomsLabel: "Pièce",
       rooms: { salon: "Salon", chambre: "Chambre", cuisine: "Cuisine" },
       collectionLabel: "Collection",
       artLabel: "Tableau",
+      detailsLink: "Voir la collection →",
       roomAlt: "Intérieur minimaliste : {room}, avec un tableau au mur"
     },
     collections: {
@@ -175,7 +204,7 @@ window.I18N = {
       "violet-nebula": {
         name: "Nébuleuse Violette",
         description: "Quatre impressions cosmiques : un géant gazeux avec anneaux, une nébuleuse de gaz et d’étoiles, une planète dans l’espace profond et un champ sombre de fond univers. Un petit morceau de cosmos pour le salon ou le bureau.",
-        alts: ["Géante gazeux avec anneaux", "Nébuleuse de gaz et d’étoiles", "Planète dans l’espace profond", "Champ sombre de fond univers"],
+        alts: ["Géante gazeuse avec anneaux", "Nébuleuse de gaz et d’étoiles", "Planète dans l’espace profond", "Champ sombre de fond univers"],
         price: { usd: "$9.99" },
         count: "4 impressions",
         buy: "Acheter"
@@ -217,8 +246,8 @@ window.I18N = {
       },
       "flowers": {
         name: "Fleurs",
-        description: "Quatre artworks floraux : un macro de péonie en fleur, une branche de cerisier contre le ciel du crépuscule, des tulipes rouges dans l’herbe et des tournesols en champ. Des pièces vives et calmes pour le salon, le bureau ou la chambre.",
-        alts: ["Péonie en fleur", "Branche de cerisier au crépuscule", "Tulipes rouges dans l’herbe", "Tournesols en champ"],
+        description: "Quatre artworks floraux : un macro de pivoine en fleur, une branche de cerisier contre le ciel du crépuscule, des tulipes rouges dans l’herbe et des tournesols en champ. Des pièces vives et calmes pour le salon, le bureau ou la chambre.",
+        alts: ["Pivoine en fleur", "Branche de cerisier au crépuscule", "Tulipes rouges dans l’herbe", "Tournesols en champ"],
         price: { usd: "$9.99" },
         count: "4 impressions",
         buy: "Acheter"
@@ -255,7 +284,30 @@ window.I18N = {
       collections: "Collections",
       sizes: "Tailles",
       license: "Licence d’usage personnel.",
-      contact: "Contact :"
+      contact: "Contact :",
+      gallery: "Galerie",
+      journal: "Journal",
+      privacy: "Confidentialité",
+      terms: "Conditions",
+      refund: "Politique de remboursement",
+      cookies: "Cookies"
+    },
+
+    newsletter: {
+      eyebrow: "Impression gratuite",
+      title: "Reçois 1 affiche minimaliste gratuite (300 DPI) + un accès anticipé aux nouvelles collections",
+      text: "Laisse ton e-mail et nous t'enverrons une affiche gratuite tout de suite, ainsi que l'accès anticipé aux nouvelles collections. Pas de spam. Désabonnement à tout moment.",
+      button: "Envoyer mon affiche gratuite",
+      label: "Adresse e-mail",
+      note: "Nous utilisons ton e-mail uniquement pour envoyer ton affiche gratuite et les mises à jour des collections.",
+      success: "Tu es inscrit. Vérifie ton e-mail pour recevoir ton affiche gratuite — et l'accès anticipé.",
+      error: "Quelque chose s'est mal passé. Réessaie.",
+      notConfigured: "La newsletter n'est pas encore connectée. Réessaie plus tard."
+    },
+    filters: { all: "Tout", nature: "Nature & Espace", curated: "Botanique & Éditorial" },
+    notice: {
+      bundleComingSoon: "Ce bundle n'est pas encore en vente. Reviens bientôt.",
+      linkUnavailable: "Ce produit n'est pas disponible à la commande pour le moment. Réessaie plus tard."
     },
     mail: {
       subject: "Commande {name}",
@@ -282,11 +334,14 @@ window.I18N = {
       shop: "Ver las colecciones",
       sizes: "Ver tamaños",
       note: "Descarga inmediata. Solo uso personal. No se envía ningún objeto físico.",
+      reassure: "Descarga digital instantánea · PDF listos para imprimir a 300 dpi · Impresión en casa, en Staples o con FedEx",
+      disclaimer: "Uso personal único. No se envía ningún objeto físico.",
       imageNote: "Elige una estancia y una estampa para verla en la pared.",
       roomsLabel: "Estancia",
       rooms: { salon: "Salón", chambre: "Dormitorio", cuisine: "Cocina" },
       collectionLabel: "Colección",
       artLabel: "Estampa",
+      detailsLink: "Ver la colección →",
       roomAlt: "Interior minimalista: {room}, con una estampa en la pared"
     },
     collections: {
@@ -386,7 +441,30 @@ window.I18N = {
       collections: "Colecciones",
       sizes: "Tamaños",
       license: "Licencia de uso personal.",
-      contact: "Contacto:"
+      contact: "Contacto:",
+      gallery: "Galería",
+      journal: "Blog",
+      privacy: "Privacidad",
+      terms: "Términos",
+      refund: "Política de reembolso",
+      cookies: "Cookies"
+    },
+
+    newsletter: {
+      eyebrow: "Estampa gratuita",
+      title: "Obtene 1 estampa minimalista gratuita (300 DPI) + acceso anticipado a nuevas colecciones",
+      text: "Deja tu correo y te enviaremos una estampa gratuita al instante, además del acceso anticipado a nuevas colecciones. Sin spam. Cancela cuando quieras.",
+      button: "Enviarme mi estampa gratuita",
+      label: "Correo electrónico",
+      note: "Usamos tu correo solo para enviarte tu estampa gratuita y las actualizaciones de colecciones.",
+      success: "Estás inscrito. Revisa tu correo para recibir tu estampa gratuita — y el acceso anticipado.",
+      error: "Algo salió mal. Inténtalo de nuevo.",
+      notConfigured: "El boletín todavía no está conectado. Inténtalo más tarde."
+    },
+    filters: { all: "Todo", nature: "Naturaleza & Espacio", curated: "Botánica & Editorial" },
+    notice: {
+      bundleComingSoon: "Este set aún no está a la venta. Vuelve pronto.",
+      linkUnavailable: "Este producto no está disponible para compra por ahora. Inténtalo más tarde."
     },
     mail: {
       subject: "Pedido {name}",
@@ -413,11 +491,14 @@ window.I18N = {
       shop: "Ver as coleções",
       sizes: "Ver tamanhos",
       note: "Transferência imediata. Uso pessoal apenas. Nenhum artigo físico é enviado.",
+      reassure: "Transferência digital imediata · PDF prontos para impressão em 300 dpi · Impressão em casa, na Staples ou com FedEx",
+      disclaimer: "Uso pessoal apenas. Nenhum artigo físico é enviado.",
       imageNote: "Escolha um ambiente e uma impressão para vê-la na parede.",
       roomsLabel: "Ambiente",
       rooms: { salon: "Sala", chambre: "Quarto", cuisine: "Cozinha" },
       collectionLabel: "Coleção",
       artLabel: "Impressão",
+      detailsLink: "Ver a coleção →",
       roomAlt: "Interior minimalista: {room}, com uma impressão na parede"
     },
     collections: {
@@ -517,7 +598,30 @@ window.I18N = {
       collections: "Coleções",
       sizes: "Tamanhos",
       license: "Licença de uso pessoal.",
-      contact: "Contacto:"
+      contact: "Contacto:",
+      gallery: "Galeria",
+      journal: "Blog",
+      privacy: "Privacidade",
+      terms: "Termos",
+      refund: "Política de reembolso",
+      cookies: "Cookies"
+    },
+
+    newsletter: {
+      eyebrow: "Impressão gratuita",
+      title: "Receba 1 impressão minimalista gratuita (300 DPI) + acesso antecipado a novas coleções",
+      text: "Deixa o teu e-mail e enviaremos uma impressão gratuita imediatamente, além do acesso antecipado a novas coleções. Sem spam. Cancela quando quiseres.",
+      button: "Enviar a minha impressão gratuita",
+      label: "Endereço de e-mail",
+      note: "Usamos o teu e-mail apenas para enviar a tua impressão gratuita e as atualizações das coleções.",
+      success: "Estás inscrito. Revisa o teu e-mail para receber a impressão gratuita — e o acesso antecipado.",
+      error: "Algo correu mal. Tenta novamente.",
+      notConfigured: "A newsletter ainda não está ligada. Tenta mais tarde."
+    },
+    filters: { all: "Tudo", nature: "Natureza & Espaço", curated: "Botânica & Editorial" },
+    notice: {
+      bundleComingSoon: "Este conjunto ainda não está à venda. Volta brevemente.",
+      linkUnavailable: "Este produto ainda não está disponível para compra. Tenta mais tarde."
     },
     mail: {
       subject: "Encomenda {name}",
@@ -534,7 +638,7 @@ window.I18N = {
       ogDescription: "Sei collezioni, quattro stampe ciascuna (cinque di fauna): una luna pastel, una nebulosa violetta, un bosco tranquillo, un abito da sposa e fiori. 300 dpi, dimensioni US e A, download immediato."
     },
     banner: "Sei collezioni in linea — quattro stampe ciascuna, più un set di cinque stampe di fauna selvatica.",
-    brandTagline: "Arte murale digital",
+    brandTagline: "Arte murale digitale",
     nav: { collections: "Collezioni", sizes: "Dimensioni", how: "Come funziona" },
     hero: {
       eyebrow: "Stampe digitali · 4 o 5 per collezione · 300 dpi",
@@ -543,11 +647,14 @@ window.I18N = {
       shop: "Scopri le collezioni",
       sizes: "Vedi le dimensioni",
       note: "Download immediato. Uso personale solo. Nessun oggetto fisico viene spedito.",
+      reassure: "Download digitale immediato · PDF pronti per la stampa a 300 dpi · Stampa a casa, da Staples o con FedEx",
+      disclaimer: "Uso personale solo. Nessun oggetto fisico viene spedito.",
       imageNote: "Scegli una stanza e una stampa per vederla appesa alla parete.",
       roomsLabel: "Stanza",
       rooms: { salon: "Soggiorno", chambre: "Camera da letto", cuisine: "Cucina" },
       collectionLabel: "Collezione",
       artLabel: "Stampa",
+      detailsLink: "Vedi la collezione →",
       roomAlt: "Interno minimalista: {room}, con una stampa alla parete"
     },
     collections: {
@@ -610,7 +717,7 @@ window.I18N = {
       },
       "flowers": {
         name: "Fiori",
-        description: "Quattro illustrazioni floreali: un macro di peonia in fiore, un ramo di ciliegio contro il cielo del tramonto, tulipani rossi nell’erba e girasoli in un campo. Pezze vive e serene per un salotto, un ufficio o una camera.",
+        description: "Quattro illustrazioni floreali: un macro di peonia in fiore, un ramo di ciliegio contro il cielo del tramonto, tulipani rossi nell’erba e girasoli in un campo. Opere vive e serene per un salotto, un ufficio o una camera.",
         alts: ["Peonia in fiore", "Ramo di ciliegio al tramonto", "Tulipani rossi nell’erba", "Girasoli in un campo"],
         price: { usd: "$9.99" },
         count: "4 stampe",
@@ -634,7 +741,7 @@ window.I18N = {
     how: {
       eyebrow: "Come funziona",
       title: "Come funziona",
-      intro: "Download digital. Nessuna spedizione, nessun magazzino.",
+      intro: "Download digitale. Nessuna spedizione, nessun magazzino.",
       steps: [
         { title: "Scegli una collezione", text: "Scegli una collezione di quattro o cinque stampe, o il set di fauna. Scegli dimensioni US o serie A nei file." },
         { title: "Paga", text: "Pagamento con carta o mobile money su un checkout sicuro." },
@@ -644,11 +751,34 @@ window.I18N = {
       note: "Ogni stampa è disponibile in PDF 8x10, 11x14, 16x20, A4 e A3 a 300 dpi, più un JPG 3000x3750. Una collezione ha quattro stampe, il set di fauna cinque. Uso personale e non commerciale solo. I file non sono rivendibili né ridistribuibili."
     },
     footer: {
-      tagline: "Arte murale digital. © 2026. Tutti i diritti riservati.",
+      tagline: "Arte murale digitale. © 2026. Tutti i diritti riservati.",
       collections: "Collezioni",
       sizes: "Dimensioni",
       license: "Licenza d’uso personale.",
-      contact: "Contatto:"
+      contact: "Contatto:",
+      gallery: "Galleria",
+      journal: "Blog",
+      privacy: "Privacy",
+      terms: "Termini",
+      refund: "Politica di rimborso",
+      cookies: "Cookie"
+    },
+
+    newsletter: {
+      eyebrow: "Stampa gratuita",
+      title: "Ottieni 1 stampa minimalista gratuita (300 DPI) + accesso anticipato alle nuove collezioni",
+      text: "Lascia la tua e-mail e te invieremo subito una stampa gratuita, oltre all'accesso anticipato alle nuove collezioni. Nessuno spam. Puoi cancellarti quando vuoi.",
+      button: "Inviami la stampa gratuita",
+      label: "Indirizzo e-mail",
+      note: "Usiamo la tua e-mail solo per inviarti la stampa gratuita e gli aggiornamenti delle collezioni.",
+      success: "Sei iscritto. Controlla la tua e-mail per ricevere la stampa gratuita — e l'accesso anticipato.",
+      error: "Qualcosa è andato storto. Riprova.",
+      notConfigured: "La newsletter non è ancora collegata. Riprova più tardi."
+    },
+    filters: { all: "Tutti", nature: "Natura & Spazio", curated: "Botanica & Editoriale" },
+    notice: {
+      bundleComingSoon: "Questo pacchetto non è ancora in vendita. Torna presto.",
+      linkUnavailable: "Questo prodotto non è disponibile all'acquisto per ora. Riprova più tardi."
     },
     mail: {
       subject: "Ordine {name}",

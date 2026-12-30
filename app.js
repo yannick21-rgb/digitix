@@ -1,7 +1,7 @@
 /* Digitixx — renders the whole page from window.I18N.
    One source of truth; switching language re-renders every section at once. */
 (function () {
-  const ORDER = ["moon-mountain","violet-nebula","wet-forest","wild-life","wedding-dress","flowers"];
+  const ORDER = ["moon-mountain","violet-nebula","wet-forest","calm-wall-collection","wild-life","wedding-dress","flowers"];
   const LABELS = { en: "English", fr: "Français", es: "Español", pt: "Português", it: "Italiano" };
   const ROOMS = ["salon", "chambre", "cuisine"];
   const ROOM_IMAGES = {
@@ -33,6 +33,16 @@
   const ART_BASE_W = 240;
   const ART_BASE_H = 300;
   const viewerState = { room: "salon", collection: "moon-mountain", print: 0 };
+  const MOOD = {
+    "moon-mountain": "nature",
+    "violet-nebula": "nature",
+    "wet-forest": "nature",
+    "wild-life": "nature",
+    "wedding-dress": "curated",
+    "flowers": "curated",
+    "calm-wall-collection": "nature"
+  };
+  let filterState = "all";
   let roomsPreloaded = false;
   let projectionResizeBound = false;
 
@@ -44,6 +54,23 @@
   function setMeta(selector, value) {
     const el = document.querySelector(selector);
     if (el) el.setAttribute("content", value);
+  }
+
+  function track(name, data) {
+    const payload = Object.assign({ name: name }, data || {});
+    if (typeof window.va === "function") {
+      try { window.va("event", payload); return; } catch (e) { /* ignore */ }
+    }
+    if (window.vaq) window.vaq.push(["event", payload]);
+  }
+
+  function currentLang() {
+    const raw = document.documentElement.lang || "en";
+    return raw === "pt-PT" ? "pt" : raw;
+  }
+
+  function reassurance(t) {
+    return t.reassure || (t.hero && t.hero.reassure) || "";
   }
 
   function card(key, t, lang) {
@@ -65,27 +92,29 @@
         })
         .join("");
       return (
-        '<article class="bundle">' +
+        '<article class="bundle" data-mood="nature">' +
           '<div class="bundle-images">' + images + "</div>" +
           '<div class="bundle-body">' +
             '<p class="eyebrow">' + p.badge + "</p>" +
             '<h3><a href="/' + lang + '/collections/' + slug + '/">' + p.name + '</a></h3>' +
             "<p>" + p.description + "</p>" +
             '<div class="price"><strong>' + p.price.usd + "</strong><span>" + p.save + "</span></div>" +
-            '<button class="button" type="button" onclick="buy(\'' + key + '\')">' + p.buyBundle + "</button>" +
+            '<button class="button" type="button" onclick="buy(\'' + key + '\', \'card\')">' + p.buyBundle + "</button>" +
+            '<p class="reassure">' + reassurance(t) + "</p>" +
           "</div>" +
         "</article>"
       );
     }
 
     return (
-      '<article class="product">' +
+      '<article class="product" data-mood="' + (MOOD[key] || "nature") + '">' +
         '<div class="product-images">' + images + "</div>" +
         '<div class="product-body">' +
           '<h3><a href="/' + lang + '/collections/' + slug + '/">' + p.name + '</a></h3>' +
           "<p>" + p.description + "</p>" +
           '<div class="price"><strong>' + p.price.usd + "</strong><span>" + p.count + "</span></div>" +
-          '<button class="button" type="button" onclick="buy(\'' + key + '\')">' + p.buy + "</button>" +
+          '<button class="button" type="button" onclick="buy(\'' + key + '\', \'card\')">' + p.buy + "</button>" +
+          '<p class="reassure">' + reassurance(t) + "</p>" +
         "</div>" +
       "</article>"
     );
@@ -239,6 +268,19 @@
       artPrint.alt = product.alts[viewerState.print];
     }
 
+    const buyBtn = document.getElementById("artBuy");
+    if (buyBtn) {
+      buyBtn.textContent = "Shop " + product.name + " — " + product.price.usd;
+      buyBtn.onclick = function () {
+        buy(viewerState.collection, "room_viewer");
+      };
+    }
+    const details = document.getElementById("artDetails");
+    if (details) {
+      details.href = "/" + currentLang() + "/collections/" + viewerState.collection + "/";
+      details.textContent = (t.hero && t.hero.detailsLink) || "View collection details →";
+    }
+
     document.querySelectorAll("#roomTabs .room-tab").forEach(function (btn) {
       btn.setAttribute("aria-pressed", btn.dataset.room === viewerState.room ? "true" : "false");
     });
@@ -271,6 +313,11 @@
     tabs.querySelectorAll(".room-tab").forEach(function (btn) {
       btn.addEventListener("click", function () {
         viewerState.room = btn.dataset.room;
+        track("room_viewer_interact", {
+          room: viewerState.room,
+          collection: viewerState.collection,
+          print: viewerState.print
+        });
         updateRoomViewer(t);
       });
     });
@@ -282,6 +329,11 @@
     select.onchange = function () {
       viewerState.collection = select.value;
       viewerState.print = 0;
+      track("room_viewer_interact", {
+        room: viewerState.room,
+        collection: viewerState.collection,
+        print: 0
+      });
       renderRoomViewer(t);
     };
 
@@ -298,6 +350,11 @@
     thumbs.querySelectorAll(".art-thumb").forEach(function (btn) {
       btn.addEventListener("click", function () {
         viewerState.print = Number(btn.dataset.index);
+        track("room_viewer_interact", {
+          room: viewerState.room,
+          collection: viewerState.collection,
+          print: viewerState.print
+        });
         updateRoomViewer(t);
       });
     });
@@ -306,6 +363,53 @@
     bindProjectionResize();
     updateRoomViewer(t);
     preloadRooms();
+  }
+
+  function applyFilters() {
+    const items = document.querySelectorAll("#products > [data-mood]");
+    items.forEach(function (el) {
+      const mood = el.dataset.mood || "nature";
+      const show = filterState === "all" ||
+        (filterState === "nature" && mood === "nature") ||
+        (filterState === "curated" && mood === "curated");
+      el.hidden = !show;
+    });
+  }
+
+  function renderFilters(t) {
+    const bar = document.getElementById("filterBar");
+    if (!bar) return;
+    const f = t.filters || { all: "All", nature: "Nature & Space", curated: "Botanical & Editorial" };
+    bar.innerHTML = ["all", "nature", "curated"].map(function (key) {
+      return '<button type="button" data-filter="' + key + '" aria-pressed="' +
+        (key === filterState ? "true" : "false") + '">' + f[key] + "</button>";
+    }).join("");
+    bar.querySelectorAll("[data-filter]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        filterState = btn.dataset.filter;
+        bar.querySelectorAll("[data-filter]").forEach(function (b) {
+          b.setAttribute("aria-pressed", b.dataset.filter === filterState ? "true" : "false");
+        });
+        applyFilters();
+      });
+    });
+    applyFilters();
+  }
+
+  function renderSubscribe(t) {
+    const n = t.newsletter;
+    if (!n) return;
+    const set = function (id, value) {
+      const el = document.getElementById(id);
+      if (el) el.textContent = value;
+    };
+    set("subscribeEyebrow", n.eyebrow);
+    set("subscribeTitle", n.title);
+    set("subscribeText", n.text);
+    set("subscribeNote", n.note);
+    set("subscribeLabel", n.label || "Email address");
+    const btn = document.getElementById("subscribeButton");
+    if (btn) btn.textContent = n.button;
   }
 
   function render(lang) {
@@ -330,6 +434,8 @@
     text("heroShop", t.hero.shop);
     text("heroSizes", t.hero.sizes);
     text("heroNote", t.hero.note);
+    text("heroReassure", (t.hero && t.hero.reassure) || reassurance(t));
+    text("heroDisclaimer", (t.hero && t.hero.disclaimer) || t.hero.note);
     renderRoomViewer(t);
 
     text("collectionsEyebrow", t.collections.eyebrow);
@@ -338,6 +444,8 @@
     document.getElementById("products").innerHTML = ORDER.map(function (key) {
       return card(key, t, lang);
     }).join("");
+    renderFilters(t);
+    renderSubscribe(t);
 
     text("sizesEyebrow", t.sizes.eyebrow);
     text("sizesTitle", t.sizes.title);
@@ -368,8 +476,22 @@
     text("footerTagline", t.footer.tagline);
     text("footerCollections", t.footer.collections);
     text("footerSizes", t.footer.sizes);
+    const navGallery = document.getElementById("navGallery");
+    if (navGallery) navGallery.href = "/" + lang + "/gallery/";
+    const navJournal = document.getElementById("navJournal");
+    if (navJournal) navJournal.href = "/en/journal/";
     text("footerLicense", t.footer.license);
     text("footerContact", t.footer.contact);
+    text("footerGallery", t.footer.gallery);
+    text("footerJournal", t.footer.journal);
+    text("footerPrivacy", t.footer.privacy);
+    text("footerTerms", t.footer.terms);
+    text("footerRefund", t.footer.refund);
+    text("footerCookies", t.footer.cookies);
+    const galleryLink = document.getElementById("footerGalleryLink");
+    if (galleryLink) galleryLink.href = "/" + lang + "/gallery/";
+    const journalLink = document.getElementById("footerJournalLink");
+    if (journalLink) journalLink.href = "/en/journal/";
 
     const select = document.getElementById("langSelect");
     if (select) select.value = lang;

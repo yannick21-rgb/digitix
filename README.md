@@ -11,6 +11,7 @@ Boutique d'impressions numériques (art mural). Site statique multi-langues, dé
 
 - Accueil avec sélecteur de langue (EN, FR, ES, PT, IT), sans rechargement.
 - 6 collections : Moon & Mountain, Violet Nebula, Wet Forest, Wild Life (5 impressions), The Wedding Dress, Flowers (4 impressions).
+- Le Calm Wall (12 impressions, trois collections) : $24.99 — lien Chariow à renseigner dans `links.js`.
 - Une page statique par collection et par langue (`/<lang>/collections/<slug>/`) : galerie, prix, formats, licence, collections associées, partage (WhatsApp, Facebook, X, Telegram, Pinterest, LinkedIn).
 - `sitemap.xml` et `robots.txt` générés avec les pages de collection.
 
